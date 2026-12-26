@@ -1,0 +1,102 @@
+{
+  "id": "polyhedra",
+  "title": "Polyhedra",
+  "description": "Faces, edges, corners and duals. Turn the solid to count.",
+  "icon": "⬢",
+  "level": "secondary",
+  "tags": [
+    "maths",
+    "geometry",
+    "3d"
+  ],
+  "cards": [
+    {
+      "front": "How many edges does this tetrahedron have?",
+      "back": "6",
+      "model": "tetrahedron",
+      "note": "Euler: 4 corners − 6 edges + 4 faces = 2."
+    },
+    {
+      "front": "How many edges does this octahedron have?",
+      "back": "12",
+      "model": "octahedron",
+      "note": "6 − 12 + 8 = 2."
+    },
+    {
+      "front": "How many edges does this dodecahedron have?",
+      "back": "30",
+      "model": "dodecahedron",
+      "note": "20 − 30 + 12 = 2."
+    },
+    {
+      "front": "How many corners does this icosahedron have?",
+      "back": "12",
+      "model": "icosahedron",
+      "note": "12 − 30 + 20 = 2."
+    },
+    {
+      "front": "What is the dual of the cube?",
+      "back": "Octahedron",
+      "model": "cube",
+      "note": "Put a point in the middle of each of the 6 faces and join them."
+    },
+    {
+      "front": "What is the dual of the dodecahedron?",
+      "back": "Icosahedron",
+      "model": "dodecahedron",
+      "note": "12 faces become 12 corners."
+    },
+    {
+      "front": "What is the dual of the tetrahedron?",
+      "back": "Another tetrahedron",
+      "model": "tetrahedron",
+      "note": "It is the only self-dual Platonic solid.",
+      "alt": [
+        "tetrahedron",
+        "itself"
+      ]
+    },
+    {
+      "front": "Eight triangles and six squares meet two by two at each corner. Name it.",
+      "back": "Cuboctahedron",
+      "model": "cuboctahedron",
+      "note": "An Archimedean solid: cut a cube's corners off at the middles of its edges."
+    },
+    {
+      "front": "Twelve identical rhombic faces, and it fills space. Name it.",
+      "back": "Rhombic dodecahedron",
+      "model": "rhombic-dodecahedron",
+      "note": "The dual of the cuboctahedron."
+    },
+    {
+      "front": "The pattern of a classic football: name the solid.",
+      "back": "Truncated icosahedron",
+      "model": "truncated-icosahedron",
+      "note": "12 pentagons and 20 hexagons."
+    },
+    {
+      "front": "How many corners does this truncated icosahedron have?",
+      "back": "60",
+      "model": "truncated-icosahedron",
+      "note": "One for every carbon atom in buckminsterfullerene."
+    },
+    {
+      "front": "Two squares, one twisted 45° from the other, joined by triangles. Name it.",
+      "back": "Square antiprism",
+      "model": "square-antiprism",
+      "note": "10 faces: 2 squares and 8 triangles."
+    },
+    {
+      "front": "What does V − E + F equal for this solid, with a hole through it?",
+      "back": "0",
+      "model": "torus",
+      "note": "For any polyhedron drawn on a torus the Euler characteristic is 0, not 2."
+    },
+    {
+      "front": "How many of the regular convex solids (Platonic solids) are there?",
+      "back": "5",
+      "model": "icosahedron",
+      "note": "Tetrahedron, cube, octahedron, dodecahedron, icosahedron."
+    }
+  ]
+}

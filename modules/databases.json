@@ -1,0 +1,101 @@
+{
+  "id": "databases",
+  "title": "Databases",
+  "description": "The relational model, transactions, indexes and queries.",
+  "icon": "🗄️",
+  "level": "undergrad",
+  "tags": [
+    "computing"
+  ],
+  "cards": [
+    {
+      "front": "What does ACID stand for?",
+      "back": "Atomicity, consistency, isolation, durability"
+    },
+    {
+      "front": "What is a candidate key?",
+      "back": "A minimal set of columns that identifies each row"
+    },
+    {
+      "front": "What does a foreign key enforce?",
+      "back": "That a value matches a key in the referenced table"
+    },
+    {
+      "front": "First normal form?",
+      "back": "Every column holds single, atomic values"
+    },
+    {
+      "front": "Second normal form adds what?",
+      "back": "No non-key column depends on only part of a candidate key"
+    },
+    {
+      "front": "Third normal form adds what?",
+      "back": "No non-key column depends on another non-key column"
+    },
+    {
+      "front": "BCNF condition?",
+      "back": "For every non-trivial dependency X → Y, X is a superkey"
+    },
+    {
+      "front": "What does a LEFT JOIN keep that an INNER JOIN drops?",
+      "back": "Left rows with no match, filled with NULLs"
+    },
+    {
+      "front": "WHERE or HAVING: which filters groups?",
+      "back": "HAVING"
+    },
+    {
+      "front": "What does NULL = NULL evaluate to in SQL?",
+      "back": "Unknown, not true. Use IS NULL"
+    },
+    {
+      "front": "Why are B+ trees good for indexes on disk?",
+      "back": "High fan-out keeps them shallow, and linked leaves make range scans cheap"
+    },
+    {
+      "front": "What can a hash index not do?",
+      "back": "Range queries"
+    },
+    {
+      "front": "What does a covering index avoid?",
+      "back": "Going back to the table at all"
+    },
+    {
+      "front": "Cost of an index?",
+      "back": "Slower writes and extra space"
+    },
+    {
+      "front": "What is a dirty read?",
+      "back": "Reading another transaction's uncommitted change"
+    },
+    {
+      "front": "What is a phantom read?",
+      "back": "Rerunning a range query finds rows another transaction inserted"
+    },
+    {
+      "front": "Strongest standard isolation level?",
+      "back": "Serializable"
+    },
+    {
+      "front": "What does two-phase locking guarantee?",
+      "back": "Conflict-serializable schedules",
+      "note": "Not freedom from deadlock."
+    },
+    {
+      "front": "What does write-ahead logging require?",
+      "back": "The log record reaches disk before the changed page does"
+    },
+    {
+      "front": "What does MVCC let readers do?",
+      "back": "Read a consistent snapshot without blocking writers"
+    },
+    {
+      "front": "What does two-phase commit solve?",
+      "back": "All-or-nothing commit across several databases"
+    },
+    {
+      "front": "How do you prevent SQL injection?",
+      "back": "Parameterised queries"
+    }
+  ]
+}

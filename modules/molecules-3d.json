@@ -1,0 +1,220 @@
+{
+  "id": "molecules-3d",
+  "title": "Molecules in 3D",
+  "description": "Black or grey is carbon, white hydrogen, red oxygen, blue nitrogen, yellow sulfur. Turn it and name it.",
+  "icon": "🧪",
+  "level": "secondary",
+  "tags": [
+    "chemistry",
+    "molecules",
+    "3d"
+  ],
+  "cards": [
+    {
+      "front": "Which molecule is this?",
+      "back": "Water",
+      "model": "water",
+      "note": "H₂O. Bent, at about 104.5°.",
+      "alt": [
+        "h2o"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Carbon dioxide",
+      "model": "carbon-dioxide",
+      "note": "CO₂. A straight line, so its two polar bonds cancel.",
+      "alt": [
+        "co2"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Methane",
+      "model": "methane",
+      "note": "CH₄. The simplest hydrocarbon, a tetrahedron.",
+      "alt": [
+        "ch4"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Ammonia",
+      "model": "ammonia",
+      "note": "NH₃. A shallow pyramid, because of the lone pair on nitrogen.",
+      "alt": [
+        "nh3"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Hydrogen peroxide",
+      "model": "hydrogen-peroxide",
+      "note": "H₂O₂. Not flat: the two O–H bonds point different ways.",
+      "alt": [
+        "h2o2"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Ethane",
+      "model": "ethane",
+      "note": "C₂H₆. Free to spin about its single bond.",
+      "alt": [
+        "c2h6"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Ethene",
+      "model": "ethene",
+      "note": "C₂H₄. Flat, and locked by the double bond. Also called ethylene.",
+      "alt": [
+        "ethylene",
+        "c2h4"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Ethyne",
+      "model": "ethyne",
+      "note": "C₂H₂. Straight, with a triple bond. Also called acetylene.",
+      "alt": [
+        "acetylene",
+        "c2h2"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Propane",
+      "model": "propane",
+      "note": "C₃H₈. Bottled gas.",
+      "alt": [
+        "c3h8"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Ethanol",
+      "model": "ethanol",
+      "note": "C₂H₅OH. The alcohol in drinks.",
+      "alt": [
+        "alcohol",
+        "ethyl alcohol"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Formaldehyde",
+      "model": "formaldehyde",
+      "note": "CH₂O. The simplest aldehyde, also called methanal.",
+      "alt": [
+        "methanal"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Acetone",
+      "model": "acetone",
+      "note": "(CH₃)₂CO. The simplest ketone, also called propanone.",
+      "alt": [
+        "propanone"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Acetic acid",
+      "model": "acetic-acid",
+      "note": "CH₃COOH. The acid in vinegar, also called ethanoic acid.",
+      "alt": [
+        "ethanoic acid"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Benzene",
+      "model": "benzene",
+      "note": "C₆H₆. Flat, with all six C–C bonds really the same length.",
+      "alt": [
+        "c6h6"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Toluene",
+      "model": "toluene",
+      "note": "Benzene with one methyl group. Also called methylbenzene.",
+      "alt": [
+        "methylbenzene"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Naphthalene",
+      "model": "naphthalene",
+      "note": "C₁₀H₈. Two benzene rings sharing a side. The smell of old mothballs."
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Cyclohexane",
+      "model": "cyclohexane",
+      "note": "C₆H₁₂. Puckered into a chair, not flat."
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Glucose",
+      "model": "glucose",
+      "note": "C₆H₁₂O₆. A six-membered ring with one oxygen in it."
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Urea",
+      "model": "urea",
+      "note": "CO(NH₂)₂. How mammals get rid of nitrogen."
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Sulfuric acid",
+      "model": "sulfuric-acid",
+      "note": "H₂SO₄.",
+      "alt": [
+        "h2so4",
+        "sulphuric acid"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Nitric acid",
+      "model": "nitric-acid",
+      "note": "HNO₃.",
+      "alt": [
+        "hno3"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Caffeine",
+      "model": "caffeine",
+      "note": "C₈H₁₀N₄O₂. It blocks adenosine receptors."
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Aspirin",
+      "model": "aspirin",
+      "note": "C₉H₈O₄. Acetylsalicylic acid.",
+      "alt": [
+        "acetylsalicylic acid"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Paracetamol",
+      "model": "paracetamol",
+      "note": "C₈H₉NO₂. Called acetaminophen in North America.",
+      "alt": [
+        "acetaminophen",
+        "tylenol"
+      ]
+    }
+  ]
+}

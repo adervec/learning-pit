@@ -1,0 +1,181 @@
+{
+  "id": "inventions-timeline",
+  "title": "Inventions and Discoveries",
+  "description": "When we found it out, or made it work. Made for the Timeline game.",
+  "icon": "💡",
+  "level": "middle",
+  "tags": [
+    "history",
+    "science"
+  ],
+  "cards": [
+    {
+      "front": "Gutenberg's printing press",
+      "back": "About 1450",
+      "note": "Movable metal type was already in use in Korea.",
+      "year": 1450
+    },
+    {
+      "front": "Copernicus puts the Sun at the centre",
+      "back": "1543",
+      "note": "His book came out in the year he died.",
+      "year": 1543
+    },
+    {
+      "front": "Galileo sees Jupiter's moons",
+      "back": "1610",
+      "note": "Four of them, with a home-made telescope.",
+      "year": 1610
+    },
+    {
+      "front": "Newton publishes his laws of motion",
+      "back": "1687",
+      "note": "In a book usually called the Principia.",
+      "year": 1687
+    },
+    {
+      "front": "Watt patents his better steam engine",
+      "back": "1769",
+      "note": "A separate condenser saved a great deal of coal.",
+      "year": 1769
+    },
+    {
+      "front": "Jenner tests a smallpox vaccine",
+      "back": "1796",
+      "note": "Smallpox was declared gone in 1980.",
+      "year": 1796
+    },
+    {
+      "front": "Volta makes the first battery",
+      "back": "1800",
+      "note": "A pile of zinc and copper discs.",
+      "year": 1800
+    },
+    {
+      "front": "First public steam railway, Stockton to Darlington",
+      "back": "1825",
+      "note": "In the north of England.",
+      "year": 1825
+    },
+    {
+      "front": "Darwin publishes On the Origin of Species",
+      "back": "1859",
+      "note": "The first printing sold out to booksellers on day one.",
+      "year": 1859
+    },
+    {
+      "front": "Mendeleev's periodic table",
+      "back": "1869",
+      "note": "He left gaps for elements nobody had found.",
+      "year": 1869
+    },
+    {
+      "front": "Bell patents the telephone",
+      "back": "1876",
+      "note": "Elisha Gray filed papers for one on the same day.",
+      "year": 1876
+    },
+    {
+      "front": "Röntgen discovers X-rays",
+      "back": "1895",
+      "note": "One early picture shows his wife's hand and ring.",
+      "year": 1895
+    },
+    {
+      "front": "The Wright brothers fly",
+      "back": "1903",
+      "note": "Their first flight lasted 12 seconds.",
+      "year": 1903
+    },
+    {
+      "front": "Einstein publishes special relativity",
+      "back": "1905",
+      "note": "Along with three other great papers that year.",
+      "year": 1905
+    },
+    {
+      "front": "Wegener proposes continental drift",
+      "back": "1912",
+      "note": "It took about 50 years to be widely accepted.",
+      "year": 1912
+    },
+    {
+      "front": "Fleming notices penicillin",
+      "back": "1928",
+      "note": "Mould had killed the bacteria on a forgotten dish.",
+      "year": 1928
+    },
+    {
+      "front": "The transistor",
+      "back": "1947",
+      "note": "Made at Bell Labs, and in every chip today.",
+      "year": 1947
+    },
+    {
+      "front": "The double helix of DNA",
+      "back": "1953",
+      "note": "Watson and Crick used data from Rosalind Franklin and Maurice Wilkins.",
+      "year": 1953
+    },
+    {
+      "front": "Sputnik 1, the first satellite",
+      "back": "1957",
+      "note": "Launched by the Soviet Union on 4 October.",
+      "year": 1957
+    },
+    {
+      "front": "First human in space",
+      "back": "1961",
+      "note": "Yuri Gagarin, for 108 minutes.",
+      "year": 1961
+    },
+    {
+      "front": "First human heart transplant",
+      "back": "1967",
+      "note": "By Christiaan Barnard, in Cape Town.",
+      "year": 1967
+    },
+    {
+      "front": "First hand-held mobile phone call",
+      "back": "1973",
+      "note": "Martin Cooper rang a rival engineer.",
+      "year": 1973
+    },
+    {
+      "front": "The first web page",
+      "back": "1991",
+      "note": "Tim Berners-Lee, at CERN, opened the web to the public.",
+      "year": 1991
+    },
+    {
+      "front": "Dolly the sheep is born",
+      "back": "1996",
+      "note": "The first mammal cloned from an adult cell.",
+      "year": 1996
+    },
+    {
+      "front": "The human genome is declared complete",
+      "back": "2003",
+      "note": "The last gaps were not filled until 2022.",
+      "year": 2003
+    },
+    {
+      "front": "The Higgs boson is found",
+      "back": "2012",
+      "note": "At CERN, almost 50 years after it was predicted.",
+      "year": 2012
+    },
+    {
+      "front": "Gravitational waves are detected",
+      "back": "2015",
+      "note": "From two black holes merging over a billion years ago.",
+      "year": 2015
+    },
+    {
+      "front": "First picture of a black hole's shadow",
+      "back": "2019",
+      "note": "In the galaxy M87.",
+      "year": 2019
+    }
+  ]
+}

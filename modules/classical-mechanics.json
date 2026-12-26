@@ -1,0 +1,103 @@
+{
+  "id": "classical-mechanics",
+  "title": "Classical Mechanics",
+  "description": "From Newton to Lagrange and Hamilton.",
+  "icon": "🪀",
+  "level": "undergrad",
+  "tags": [
+    "physics",
+    "mechanics"
+  ],
+  "cards": [
+    {
+      "front": "Newton's second law in terms of momentum?",
+      "back": "F = dp/dt"
+    },
+    {
+      "front": "Work–energy theorem?",
+      "back": "Net work equals the change in kinetic energy"
+    },
+    {
+      "front": "When is a force conservative?",
+      "back": "When its work does not depend on the path, so F = −∇U"
+    },
+    {
+      "front": "Which symmetry gives conservation of momentum?",
+      "back": "Translation in space"
+    },
+    {
+      "front": "Which symmetry gives conservation of energy?",
+      "back": "Translation in time"
+    },
+    {
+      "front": "Which symmetry gives conservation of angular momentum?",
+      "back": "Rotation",
+      "note": "All three are cases of Noether's theorem."
+    },
+    {
+      "front": "Definition of the Lagrangian?",
+      "back": "L = T − V"
+    },
+    {
+      "front": "Euler–Lagrange equation?",
+      "back": "d/dt(∂L/∂q̇) = ∂L/∂q"
+    },
+    {
+      "front": "What does Hamilton's principle say?",
+      "back": "The actual path makes the action stationary"
+    },
+    {
+      "front": "What is a cyclic coordinate?",
+      "back": "One missing from L; its conjugate momentum is conserved"
+    },
+    {
+      "front": "Hamilton's equations?",
+      "back": "q̇ = ∂H/∂p and ṗ = −∂H/∂q"
+    },
+    {
+      "front": "Period of a small-angle pendulum of length L?",
+      "back": "2π√(L/g)"
+    },
+    {
+      "front": "Angular frequency of a mass on a spring?",
+      "back": "√(k/m)"
+    },
+    {
+      "front": "Moment of inertia of a uniform solid sphere about its centre?",
+      "back": "(2/5)MR²"
+    },
+    {
+      "front": "Moment of inertia of a uniform rod about its middle?",
+      "back": "ML²/12"
+    },
+    {
+      "front": "Parallel axis theorem?",
+      "back": "I = I_cm + Md²"
+    },
+    {
+      "front": "Torque in terms of angular momentum?",
+      "back": "τ = dL/dt"
+    },
+    {
+      "front": "Which force appears to deflect moving objects in a rotating frame?",
+      "back": "The Coriolis force, −2mΩ × v"
+    },
+    {
+      "front": "Which three laws did Kepler find?",
+      "back": "Elliptical orbits, equal areas in equal times, and T² proportional to a³"
+    },
+    {
+      "front": "Which conservation law is behind Kepler's equal areas?",
+      "back": "Angular momentum"
+    },
+    {
+      "front": "Escape speed from a planet of mass M and radius R?",
+      "back": "√(2GM/R)"
+    },
+    {
+      "front": "Which rotation axis of a rigid body is unstable?",
+      "back": "The one with the middle moment of inertia",
+      "note": "Spin a phone or a tennis racket to see it."
+    }
+  ]
+}

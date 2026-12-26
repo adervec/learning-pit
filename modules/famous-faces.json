@@ -1,0 +1,553 @@
+{
+  "id": "famous-faces",
+  "title": "Famous Faces",
+  "description": "Scientists, writers, rulers and campaigners, from portraits and early photographs.",
+  "icon": "👤",
+  "level": "middle",
+  "tags": [
+    "history",
+    "people",
+    "pictures"
+  ],
+  "cards": [
+    {
+      "front": "Who is this?",
+      "back": "Albert Einstein",
+      "note": "Physicist. Relativity, and light as packets of energy.",
+      "image": "pics/albert-einstein.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+      "alt": [
+        "Einstein"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Marie Curie",
+      "note": "Physicist and chemist, the first person to win two Nobel Prizes.",
+      "image": "pics/marie-curie.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg",
+      "alt": [
+        "Curie"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Isaac Newton",
+      "note": "Laws of motion, gravity, calculus and the colours in white light.",
+      "image": "pics/isaac-newton.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg",
+      "alt": [
+        "Newton"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Charles Darwin",
+      "note": "Evolution by natural selection.",
+      "image": "pics/charles-darwin.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg",
+      "alt": [
+        "Darwin"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Galileo Galilei",
+      "note": "He turned a telescope on Jupiter and found its moons.",
+      "image": "pics/galileo-galilei.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff",
+      "alt": [
+        "Galileo"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Ada Lovelace",
+      "note": "In 1843 she published a program for a machine that was never finished.",
+      "image": "pics/ada-lovelace.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+      "alt": [
+        "Lovelace"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Nikola Tesla",
+      "note": "Inventor behind much of alternating-current power.",
+      "image": "pics/nikola-tesla.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg",
+      "alt": [
+        "Tesla"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Abraham Lincoln",
+      "note": "US president through the Civil War.",
+      "image": "pics/abraham-lincoln.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+      "alt": [
+        "Lincoln"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "George Washington",
+      "note": "First president of the United States.",
+      "image": "pics/george-washington.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
+      "alt": [
+        "Washington"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Frederick Douglass",
+      "note": "Escaped slavery to become a leading abolitionist, writer and speaker.",
+      "image": "pics/frederick-douglass.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879)_(cropped).jpg",
+      "alt": [
+        "Douglass"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Harriet Tubman",
+      "note": "Led about 70 people out of slavery on the Underground Railroad.",
+      "image": "pics/harriet-tubman.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Carte-de-visite_portrait_of_Harriet_Tubman_(cropped).jpg",
+      "alt": [
+        "Tubman"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Mahatma Gandhi",
+      "note": "Led India's movement for independence by non-violent resistance.",
+      "image": "pics/mahatma-gandhi.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
+      "alt": [
+        "Gandhi"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Napoleon",
+      "note": "Emperor of the French, beaten for good at Waterloo in 1815.",
+      "image": "pics/napoleon.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+      "alt": [
+        "Napoleon Bonaparte"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Elizabeth I",
+      "note": "Queen of England from 1558 to 1603.",
+      "image": "pics/elizabeth-i.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Darnley_stage_3.jpg",
+      "alt": [
+        "Queen Elizabeth I"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Queen Victoria",
+      "note": "Queen of the United Kingdom from 1837 to 1901.",
+      "image": "pics/queen-victoria.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_by_Bassano.jpg",
+      "alt": [
+        "Victoria"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "William Shakespeare",
+      "note": "Playwright and poet. This may be the only portrait painted from life.",
+      "image": "pics/william-shakespeare.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor,_edited.jpg",
+      "alt": [
+        "Shakespeare"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Wolfgang Amadeus Mozart",
+      "note": "Composer. Over 600 works in 35 years.",
+      "image": "pics/wolfgang-amadeus-mozart.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg",
+      "alt": [
+        "Mozart"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Ludwig van Beethoven",
+      "note": "Composer. He wrote his Ninth Symphony when almost completely deaf.",
+      "image": "pics/ludwig-van-beethoven.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg",
+      "alt": [
+        "Beethoven"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Johann Sebastian Bach",
+      "note": "Composer of the Brandenburg Concertos and the Mass in B minor.",
+      "image": "pics/johann-sebastian-bach.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg",
+      "alt": [
+        "Bach"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Amelia Earhart",
+      "note": "First woman to fly solo across the Atlantic, in 1932.",
+      "image": "pics/amelia-earhart.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra,_small_(cropped).jpg",
+      "alt": [
+        "Earhart"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Susan B. Anthony",
+      "note": "Campaigned for women's right to vote in the United States.",
+      "image": "pics/susan-b-anthony.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:SB_Anthony_from_RoRaWW.jpg",
+      "alt": [
+        "Anthony"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Florence Nightingale",
+      "note": "Founder of modern nursing, and a pioneer of statistical charts.",
+      "image": "pics/florence-nightingale.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_(H_Hering_NPG_x82368).jpg",
+      "alt": [
+        "Nightingale"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Benjamin Franklin",
+      "note": "Printer, scientist, diplomat, and a founder of the United States.",
+      "image": "pics/benjamin-franklin.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+      "alt": [
+        "Franklin"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Vincent van Gogh",
+      "note": "Painter. This is one of his many self-portraits.",
+      "image": "pics/vincent-van-gogh.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg",
+      "alt": [
+        "Van Gogh"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Jane Austen",
+      "note": "Author of Pride and Prejudice. Her sister drew this.",
+      "image": "pics/jane-austen.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg",
+      "alt": [
+        "Austen"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Charles Dickens",
+      "note": "Author of Oliver Twist and Great Expectations.",
+      "image": "pics/charles-dickens.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg",
+      "alt": [
+        "Dickens"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Mark Twain",
+      "note": "Author of Adventures of Huckleberry Finn, born Samuel Clemens.",
+      "image": "pics/mark-twain.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley_(cropped_2).jpg",
+      "alt": [
+        "Twain",
+        "Samuel Clemens"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Oscar Wilde",
+      "note": "Author of The Importance of Being Earnest.",
+      "image": "pics/oscar-wilde.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated_(cropped).jpg",
+      "alt": [
+        "Wilde"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Karl Marx",
+      "note": "Author of Capital.",
+      "image": "pics/karl-marx.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png",
+      "alt": [
+        "Marx"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Sigmund Freud",
+      "note": "Founder of psychoanalysis.",
+      "image": "pics/sigmund-freud.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg",
+      "alt": [
+        "Freud"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Harry Houdini",
+      "note": "Escape artist, born Erik Weisz.",
+      "image": "pics/harry-houdini.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Harry_Handcuff_Houdini_Crop.jpg",
+      "alt": [
+        "Houdini"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Louis Pasteur",
+      "note": "Germ theory, pasteurisation, and a rabies vaccine.",
+      "image": "pics/louis-pasteur.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Louis_Pasteur,_foto_av_Paul_Nadar,_Crisco_edit.jpg",
+      "alt": [
+        "Pasteur"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Helen Keller",
+      "note": "Writer and campaigner, deaf and blind from early childhood.",
+      "image": "pics/helen-keller.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Helen_Keller_(circa_1904).jpg",
+      "alt": [
+        "Keller"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Emmeline Pankhurst",
+      "note": "Leader of the British suffragettes.",
+      "image": "pics/emmeline-pankhurst.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Emmeline_Pankhurst,_seated_(1913).jpg",
+      "alt": [
+        "Pankhurst"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Leo Tolstoy",
+      "note": "Author of War and Peace, in a rare colour photograph from 1908.",
+      "image": "pics/leo-tolstoy.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg",
+      "alt": [
+        "Tolstoy"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Thomas Edison",
+      "note": "Inventor of the phonograph, and of a light bulb that lasted.",
+      "image": "pics/thomas-edison.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg",
+      "alt": [
+        "Edison"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Alexander Graham Bell",
+      "note": "Patented the telephone in 1876.",
+      "image": "pics/alexander-graham-bell.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell_1895_NPG_77_363.jpg",
+      "alt": [
+        "Bell"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Sojourner Truth",
+      "note": "Abolitionist and women's rights campaigner, born into slavery.",
+      "image": "pics/sojourner-truth.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sojourner_Truth,_1870_(cropped,_restored).jpg",
+      "alt": [
+        "Truth"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Catherine the Great",
+      "note": "Empress of Russia from 1762 to 1796.",
+      "image": "pics/catherine-the-great.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg",
+      "alt": [
+        "Catherine II"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Simón Bolívar",
+      "note": "Led much of South America to independence from Spain.",
+      "image": "pics/simon-bolivar.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar._Toro_Moreno,_Luis._1922,_Legislative_Palace,_La_Paz.png",
+      "alt": [
+        "Bolivar",
+        "Simon Bolivar"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Toussaint Louverture",
+      "note": "Leader of the Haitian Revolution.",
+      "image": "pics/toussaint-louverture.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Toussaint_Louverture_-_Girardin.jpg",
+      "alt": [
+        "Louverture"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Sitting Bull",
+      "note": "Hunkpapa Lakota leader.",
+      "image": "pics/sitting-bull.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sitting_Bull_by_D_F_Barry_ca_1883_Dakota_Territory.jpg"
+    },
+    {
+      "front": "Who is this?",
+      "back": "Frida Kahlo",
+      "note": "Mexican painter, photographed by her father.",
+      "image": "pics/frida-kahlo.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Frida_Kahlo,_by_Guillermo_Kahlo.jpg",
+      "alt": [
+        "Kahlo"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Emily Dickinson",
+      "note": "Poet. Fewer than a dozen of her nearly 1,800 poems were printed in her lifetime.",
+      "image": "pics/emily-dickinson.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Black-white_photograph_of_Emily_Dickinson2.png",
+      "alt": [
+        "Dickinson"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Edgar Allan Poe",
+      "note": "Author of The Raven.",
+      "image": "pics/edgar-allan-poe.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Edgar_Allan_Poe,_circa_1849,_restored,_squared_off.jpg",
+      "alt": [
+        "Poe"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Rembrandt",
+      "note": "Dutch painter who left dozens of self-portraits.",
+      "image": "pics/rembrandt.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg",
+      "alt": [
+        "Rembrandt van Rijn"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Joan of Arc",
+      "note": "Led French troops to relieve Orléans in 1429. This was painted long after her death.",
+      "image": "pics/joan-of-arc.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Joan_of_Arc_miniature_graded.jpg",
+      "alt": [
+        "Jeanne d'Arc"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Genghis Khan",
+      "note": "Founder of the Mongol Empire.",
+      "image": "pics/genghis-khan.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg",
+      "alt": [
+        "Chinggis Khan"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Akbar",
+      "note": "Mughal emperor from 1556 to 1605.",
+      "image": "pics/akbar.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Govardhan._Akbar_With_Lion_and_Calf_ca._1630,_Metmuseum_(cropped).jpg",
+      "alt": [
+        "Akbar the Great"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Nicolaus Copernicus",
+      "note": "Put the Sun, not the Earth, at the centre.",
+      "image": "pics/nicolaus-copernicus.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nikolaus_Kopernikus_MOT.jpg",
+      "alt": [
+        "Copernicus"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Gregor Mendel",
+      "note": "The monk whose pea plants revealed the rules of heredity.",
+      "image": "pics/gregor-mendel.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gregor_Mendel_2.jpg",
+      "alt": [
+        "Mendel"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Emmy Noether",
+      "note": "Mathematician. Every symmetry of nature gives a conservation law.",
+      "image": "pics/emmy-noether.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Emmy_Noether_(3x4_cropped).jpg",
+      "alt": [
+        "Noether"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Theodore Roosevelt",
+      "note": "US president from 1901 to 1909, and a founder of its conservation movement.",
+      "image": "pics/theodore-roosevelt.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_by_the_Pach_Bros_(4x5_cropped)_(3).jpg",
+      "alt": [
+        "Teddy Roosevelt"
+      ]
+    },
+    {
+      "front": "Who is this?",
+      "back": "Rosa Luxemburg",
+      "note": "Marxist thinker and revolutionary, killed in Berlin in 1919.",
+      "image": "pics/rosa-luxemburg.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rosa_Luxemburg_(cropped).jpg",
+      "alt": [
+        "Luxemburg"
+      ]
+    }
+  ]
+}

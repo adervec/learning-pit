@@ -1,0 +1,102 @@
+{
+  "id": "game-theory",
+  "title": "Game Theory",
+  "description": "Strategy, equilibrium and why sensible people get stuck.",
+  "icon": "♟️",
+  "level": "undergrad",
+  "tags": [
+    "economics",
+    "maths"
+  ],
+  "cards": [
+    {
+      "front": "What is a Nash equilibrium?",
+      "back": "A set of strategies where no player gains by changing theirs alone"
+    },
+    {
+      "front": "What is a dominant strategy?",
+      "back": "One that is best whatever the others do"
+    },
+    {
+      "front": "Outcome of the one-shot prisoner's dilemma?",
+      "back": "Both defect, though both cooperating would be better for both"
+    },
+    {
+      "front": "What did Nash prove about finite games?",
+      "back": "Each has at least one equilibrium, perhaps in mixed strategies"
+    },
+    {
+      "front": "Equilibrium of rock, paper, scissors?",
+      "back": "Play each with probability 1/3"
+    },
+    {
+      "front": "What makes a mixed strategy an equilibrium?",
+      "back": "Each player is indifferent between the pure strategies they mix"
+    },
+    {
+      "front": "What is a Pareto-efficient outcome?",
+      "back": "One where nobody can do better without someone doing worse"
+    },
+    {
+      "front": "What is a zero-sum game?",
+      "back": "One player's gain is exactly the other's loss"
+    },
+    {
+      "front": "What does von Neumann's minimax theorem say?",
+      "back": "In a finite two-player zero-sum game with mixed strategies, maximin equals minimax"
+    },
+    {
+      "front": "How do you solve a finite game of perfect information?",
+      "back": "Backward induction"
+    },
+    {
+      "front": "What does subgame perfection rule out?",
+      "back": "Threats that would not be carried out"
+    },
+    {
+      "front": "Can cooperation last in a repeated prisoner's dilemma?",
+      "back": "Yes, if it repeats without a known end and players care enough about the future"
+    },
+    {
+      "front": "What does the folk theorem say?",
+      "back": "Patient players can sustain any feasible payoff better than their minmax"
+    },
+    {
+      "front": "Which simple strategy won Axelrod's tournaments?",
+      "back": "Tit for tat"
+    },
+    {
+      "front": "Best bid in a second-price sealed auction with private values?",
+      "back": "Your true value"
+    },
+    {
+      "front": "What is the winner's curse?",
+      "back": "In a common-value auction, the winner tends to have overestimated"
+    },
+    {
+      "front": "What does Akerlof's \"market for lemons\" show?",
+      "back": "Hidden quality can drive good products out of a market"
+    },
+    {
+      "front": "What is moral hazard?",
+      "back": "Taking more risk because someone else bears the cost"
+    },
+    {
+      "front": "What makes a signal credible, as in Spence's model of education?",
+      "back": "It costs less for the type it is meant to show"
+    },
+    {
+      "front": "What is an evolutionarily stable strategy?",
+      "back": "One that a small group of mutants cannot invade"
+    },
+    {
+      "front": "What does Arrow's theorem show?",
+      "back": "No ranked voting rule with three or more options meets a short list of fair conditions without a dictator"
+    },
+    {
+      "front": "What does the Gale–Shapley algorithm always find?",
+      "back": "A stable matching",
+      "note": "It is the best stable one for the side that proposes."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "weather-seasons",
+  "title": "Weather and Seasons",
+  "description": "Why it rains, and why summer comes back.",
+  "icon": "🌦️",
+  "level": "primary",
+  "tags": [
+    "science",
+    "kids",
+    "nature"
+  ],
+  "cards": [
+    {
+      "front": "What makes day and night?",
+      "back": "The Earth turning round once a day"
+    },
+    {
+      "front": "What makes the seasons?",
+      "back": "The Earth is tilted as it goes round the Sun"
+    },
+    {
+      "front": "How long does the Earth take to go round the Sun?",
+      "back": "About 365 and a quarter days"
+    },
+    {
+      "front": "Why do we have a leap year?",
+      "back": "To use up the extra quarter days, about every four years"
+    },
+    {
+      "front": "When it is summer in Canada, what season is it in Australia?",
+      "back": "Winter"
+    },
+    {
+      "front": "What are clouds made of?",
+      "back": "Tiny drops of water or bits of ice"
+    },
+    {
+      "front": "What is it called when water turns into vapour in the air?",
+      "back": "Evaporation"
+    },
+    {
+      "front": "What is it called when vapour turns back into drops?",
+      "back": "Condensation"
+    },
+    {
+      "front": "What do we call rain, snow, sleet and hail together?",
+      "back": "Precipitation"
+    },
+    {
+      "front": "What is fog?",
+      "back": "A cloud touching the ground"
+    },
+    {
+      "front": "What makes thunder?",
+      "back": "Lightning heats the air so fast that it bangs"
+    },
+    {
+      "front": "Why do we see lightning before we hear thunder?",
+      "back": "Light travels much faster than sound"
+    },
+    {
+      "front": "What do you need for a rainbow?",
+      "back": "Sunshine and raindrops, with the Sun behind you"
+    },
+    {
+      "front": "Fluffy white clouds like cotton wool are called",
+      "back": "Cumulus"
+    },
+    {
+      "front": "Thin, wispy clouds very high up are called",
+      "back": "Cirrus"
+    },
+    {
+      "front": "What does a thermometer measure?",
+      "back": "Temperature"
+    },
+    {
+      "front": "What does a rain gauge measure?",
+      "back": "How much rain has fallen"
+    },
+    {
+      "front": "What is wind?",
+      "back": "Air on the move"
+    },
+    {
+      "front": "A huge spinning storm that forms over warm sea",
+      "back": "A hurricane",
+      "note": "Also called a typhoon or a cyclone, depending on where it is."
+    },
+    {
+      "front": "At what temperature does water freeze?",
+      "back": "0 °C"
+    },
+    {
+      "front": "How many sides does a snowflake usually have?",
+      "back": "Six"
+    }
+  ]
+}

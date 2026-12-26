@@ -1,0 +1,138 @@
+{
+  "id": "surfaces-3d",
+  "title": "Surfaces in 3D",
+  "description": "Quadrics, minimal surfaces and one-sided oddities, to turn by hand.",
+  "icon": "🌀",
+  "level": "undergrad",
+  "tags": [
+    "maths",
+    "geometry",
+    "3d"
+  ],
+  "cards": [
+    {
+      "front": "Name this surface.",
+      "back": "Ellipsoid",
+      "model": "ellipsoid",
+      "note": "x²/a² + y²/b² + z²/c² = 1."
+    },
+    {
+      "front": "Name this surface.",
+      "back": "Elliptic paraboloid",
+      "model": "paraboloid",
+      "note": "z = x² + y² when it is circular. A dish antenna focuses to a point because of it.",
+      "alt": [
+        "paraboloid"
+      ]
+    },
+    {
+      "front": "Name this surface.",
+      "back": "Hyperbolic paraboloid",
+      "model": "saddle",
+      "note": "z = x² − y². Doubly ruled: two straight lines through every point.",
+      "alt": [
+        "saddle",
+        "saddle surface"
+      ]
+    },
+    {
+      "front": "Name this surface.",
+      "back": "Monkey saddle",
+      "model": "monkey-saddle",
+      "note": "z = x³ − 3xy². A degenerate critical point: the Hessian vanishes at the origin."
+    },
+    {
+      "front": "Name this surface.",
+      "back": "Hyperboloid of one sheet",
+      "model": "hyperboloid-one-sheet",
+      "note": "x² + y² − z² = 1. Connected and doubly ruled, so cooling towers can be built from straight beams."
+    },
+    {
+      "front": "Name this surface.",
+      "back": "Hyperboloid of two sheets",
+      "model": "hyperboloid-two-sheets",
+      "note": "x² + y² − z² = −1. One sheet is a model of the hyperbolic plane."
+    },
+    {
+      "front": "Name this surface.",
+      "back": "Double cone",
+      "model": "double-cone",
+      "note": "x² + y² = z². Its flat slices are the conic sections.",
+      "alt": [
+        "cone",
+        "elliptic cone"
+      ]
+    },
+    {
+      "front": "Name this surface.",
+      "back": "Torus",
+      "model": "torus",
+      "note": "S¹ × S¹. Gaussian curvature is positive outside, negative inside, and totals zero."
+    },
+    {
+      "front": "Name this surface.",
+      "back": "Catenoid",
+      "model": "catenoid",
+      "note": "The surface of revolution of a catenary, and a minimal surface: soap film between two rings."
+    },
+    {
+      "front": "Name this surface.",
+      "back": "Helicoid",
+      "model": "helicoid",
+      "note": "The other classic minimal surface. It bends into a catenoid without stretching."
+    },
+    {
+      "front": "Name this surface.",
+      "back": "Pseudosphere",
+      "model": "pseudosphere",
+      "note": "Constant negative Gaussian curvature: a tractrix spun about its axis.",
+      "alt": [
+        "tractricoid"
+      ]
+    },
+    {
+      "front": "Name this surface.",
+      "back": "Gabriel's horn",
+      "model": "gabriels-horn",
+      "note": "y = 1/x spun for x ≥ 1: finite volume π, infinite surface area.",
+      "alt": [
+        "torricelli's trumpet"
+      ]
+    },
+    {
+      "front": "Name this surface.",
+      "back": "Möbius strip",
+      "model": "mobius-strip",
+      "note": "One side, one edge, not orientable.",
+      "alt": [
+        "mobius strip",
+        "mobius band",
+        "möbius band"
+      ]
+    },
+    {
+      "front": "Name this surface.",
+      "back": "Klein bottle",
+      "model": "klein-bottle",
+      "note": "Closed, one-sided, and it cannot sit in three dimensions without crossing itself."
+    },
+    {
+      "front": "Name this knot.",
+      "back": "Trefoil knot",
+      "model": "trefoil-knot",
+      "note": "The simplest non-trivial knot, crossing number 3. Its mirror image is a different knot.",
+      "alt": [
+        "trefoil"
+      ]
+    },
+    {
+      "front": "Name this knot.",
+      "back": "Figure-eight knot",
+      "model": "figure-eight-knot",
+      "note": "Crossing number 4, and the same as its own mirror image.",
+      "alt": [
+        "figure eight knot"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "macroeconomics",
+  "title": "Macroeconomics",
+  "description": "Output, money, inflation and what governments do about them.",
+  "icon": "🏦",
+  "level": "undergrad",
+  "tags": [
+    "economics"
+  ],
+  "cards": [
+    {
+      "front": "GDP by spending?",
+      "back": "C + I + G + NX"
+    },
+    {
+      "front": "Why is a pension payment not counted in G?",
+      "back": "It is a transfer: nothing is produced in exchange"
+    },
+    {
+      "front": "Real versus nominal GDP?",
+      "back": "Real GDP holds prices constant"
+    },
+    {
+      "front": "Who counts as unemployed?",
+      "back": "People without a job who are available and looking for one"
+    },
+    {
+      "front": "Which unemployment remains at the natural rate?",
+      "back": "Frictional and structural"
+    },
+    {
+      "front": "The Fisher equation?",
+      "back": "Nominal interest rate ≈ real rate + expected inflation"
+    },
+    {
+      "front": "Quantity theory of money?",
+      "back": "MV = PY"
+    },
+    {
+      "front": "Simple spending multiplier for marginal propensity to consume c?",
+      "back": "1/(1 − c)"
+    },
+    {
+      "front": "What does the IS curve show?",
+      "back": "Interest rates and output that clear the goods market"
+    },
+    {
+      "front": "What does the LM curve show?",
+      "back": "Interest rates and output that clear the money market"
+    },
+    {
+      "front": "What does an expansionary open-market operation do?",
+      "back": "The central bank buys bonds, adding reserves and lowering interest rates"
+    },
+    {
+      "front": "What is crowding out?",
+      "back": "Government borrowing raises interest rates and lowers private investment"
+    },
+    {
+      "front": "What does the short-run Phillips curve relate?",
+      "back": "Lower unemployment to higher inflation"
+    },
+    {
+      "front": "What does the long-run Phillips curve look like?",
+      "back": "Vertical at the natural rate of unemployment"
+    },
+    {
+      "front": "What is stagflation?",
+      "back": "High inflation with high unemployment"
+    },
+    {
+      "front": "In the Solow model, what drives long-run growth per person?",
+      "back": "Technological progress"
+    },
+    {
+      "front": "Solow model steady state?",
+      "back": "Investment just covers depreciation, population growth and technology growth"
+    },
+    {
+      "front": "What does the golden rule saving rate maximise?",
+      "back": "Steady-state consumption per person"
+    },
+    {
+      "front": "What does the Taylor rule set?",
+      "back": "The policy interest rate, from inflation and the output gap"
+    },
+    {
+      "front": "What is Ricardian equivalence?",
+      "back": "People save a debt-financed tax cut to pay the future taxes, so demand does not change"
+    },
+    {
+      "front": "Which three things can a country not have at once (the trilemma)?",
+      "back": "A fixed exchange rate, free capital flows, and independent monetary policy"
+    },
+    {
+      "front": "What is the zero lower bound?",
+      "back": "Nominal rates cannot fall much below zero, which limits ordinary monetary policy"
+    }
+  ]
+}

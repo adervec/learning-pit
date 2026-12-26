@@ -1,0 +1,103 @@
+{
+  "id": "cognitive-psychology",
+  "title": "Psychology",
+  "description": "Classic findings, and how well they have held up.",
+  "icon": "💭",
+  "level": "undergrad",
+  "tags": [
+    "psychology"
+  ],
+  "cards": [
+    {
+      "front": "Classical conditioning: what did Pavlov's bell become?",
+      "back": "A conditioned stimulus"
+    },
+    {
+      "front": "What is negative reinforcement?",
+      "back": "Making behaviour more likely by taking away something unpleasant"
+    },
+    {
+      "front": "Which schedule makes behaviour hardest to extinguish?",
+      "back": "Variable ratio",
+      "note": "Slot machines use it."
+    },
+    {
+      "front": "Rough capacity of working memory for new items?",
+      "back": "About four chunks",
+      "note": "Miller's 1956 estimate was seven, plus or minus two."
+    },
+    {
+      "front": "The parts of Baddeley's working memory?",
+      "back": "Phonological loop, visuospatial sketchpad, central executive, episodic buffer"
+    },
+    {
+      "front": "What is the serial position effect?",
+      "back": "The first and last items in a list are remembered best"
+    },
+    {
+      "front": "What does the Stroop effect show?",
+      "back": "Reading is automatic enough to interfere with naming ink colours"
+    },
+    {
+      "front": "What did Loftus and Palmer's car crash study show?",
+      "back": "The wording of a question changes what witnesses remember"
+    },
+    {
+      "front": "What is the difference between episodic and semantic memory?",
+      "back": "Events you lived through, and facts you know"
+    },
+    {
+      "front": "What is Piaget's object permanence?",
+      "back": "Knowing that things still exist when out of sight"
+    },
+    {
+      "front": "What did Ainsworth's Strange Situation measure?",
+      "back": "How securely an infant is attached to a carer"
+    },
+    {
+      "front": "What did Asch's line experiments study?",
+      "back": "Conformity to a group that is plainly wrong"
+    },
+    {
+      "front": "In Milgram's best-known version, what share went to the maximum shock?",
+      "back": "About 65%"
+    },
+    {
+      "front": "What is the fundamental attribution error?",
+      "back": "Explaining others' behaviour by character and overlooking the situation"
+    },
+    {
+      "front": "What is cognitive dissonance?",
+      "back": "Discomfort when beliefs and actions clash, often eased by changing the belief"
+    },
+    {
+      "front": "The Big Five personality traits?",
+      "back": "Openness, conscientiousness, extraversion, agreeableness, neuroticism"
+    },
+    {
+      "front": "What is change blindness?",
+      "back": "Missing a large change in a scene when attention is elsewhere"
+    },
+    {
+      "front": "What is the replication crisis?",
+      "back": "Many published findings did not hold up when repeated with better methods"
+    },
+    {
+      "front": "What is test–retest reliability?",
+      "back": "Getting the same score when the same person is measured again"
+    },
+    {
+      "front": "What is construct validity?",
+      "back": "Whether a test measures the thing it claims to"
+    },
+    {
+      "front": "Why use a double-blind design?",
+      "back": "So neither participant nor researcher can bend the result by expectation"
+    },
+    {
+      "front": "What does heritability of 0.5 mean?",
+      "back": "Half the variation in that population goes with genetic differences",
+      "note": "It says nothing about any one person."
+    }
+  ]
+}

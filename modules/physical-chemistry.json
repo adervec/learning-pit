@@ -1,0 +1,104 @@
+{
+  "id": "physical-chemistry",
+  "title": "Physical Chemistry",
+  "description": "Equilibrium, kinetics, electrochemistry and spectra.",
+  "icon": "⚗️",
+  "level": "undergrad",
+  "tags": [
+    "chemistry"
+  ],
+  "cards": [
+    {
+      "front": "ΔG in terms of ΔH and ΔS?",
+      "back": "ΔG = ΔH − TΔS"
+    },
+    {
+      "front": "ΔG° in terms of the equilibrium constant?",
+      "back": "ΔG° = −RT ln K"
+    },
+    {
+      "front": "What does ΔG < 0 mean at constant T and P?",
+      "back": "The change is spontaneous"
+    },
+    {
+      "front": "What does Le Chatelier's principle say?",
+      "back": "A disturbed equilibrium shifts to oppose the disturbance"
+    },
+    {
+      "front": "Does a catalyst change K?",
+      "back": "No. It speeds both directions equally"
+    },
+    {
+      "front": "Arrhenius equation?",
+      "back": "k = A e^(−Ea/RT)"
+    },
+    {
+      "front": "Half-life of a first-order reaction?",
+      "back": "ln 2 / k"
+    },
+    {
+      "front": "Units of k for a second-order reaction?",
+      "back": "L mol⁻¹ s⁻¹"
+    },
+    {
+      "front": "Which plot is a straight line for a first-order reaction?",
+      "back": "ln[A] against time"
+    },
+    {
+      "front": "What is the rate-determining step?",
+      "back": "The slowest step in a mechanism"
+    },
+    {
+      "front": "Nernst equation?",
+      "back": "E = E° − (RT/nF) ln Q"
+    },
+    {
+      "front": "ΔG for an electrochemical cell?",
+      "back": "−nFE"
+    },
+    {
+      "front": "At which electrode does oxidation happen?",
+      "back": "The anode"
+    },
+    {
+      "front": "Henderson–Hasselbalch equation?",
+      "back": "pH = pKa + log([A⁻]/[HA])"
+    },
+    {
+      "front": "Where does a buffer work best?",
+      "back": "Within about one pH unit of its pKa"
+    },
+    {
+      "front": "Raoult's law?",
+      "back": "Partial vapour pressure = mole fraction in the liquid × pure vapour pressure"
+    },
+    {
+      "front": "Which properties depend only on how many solute particles there are?",
+      "back": "Colligative properties"
+    },
+    {
+      "front": "Gibbs phase rule?",
+      "back": "F = C − P + 2"
+    },
+    {
+      "front": "Beer–Lambert law?",
+      "back": "A = εcl"
+    },
+    {
+      "front": "What does infrared spectroscopy probe?",
+      "back": "Molecular vibrations that change the dipole moment"
+    },
+    {
+      "front": "Rotational spectra of molecules appear in which region?",
+      "back": "Microwave"
+    },
+    {
+      "front": "Energy levels of a particle in a box of length L?",
+      "back": "n²h²/(8mL²)"
+    },
+    {
+      "front": "What do the van der Waals constants a and b correct for?",
+      "back": "Attraction between molecules, and their own volume"
+    }
+  ]
+}

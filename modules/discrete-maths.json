@@ -1,0 +1,103 @@
+{
+  "id": "discrete-maths",
+  "title": "Discrete Mathematics",
+  "description": "Logic, counting, graphs and recurrences.",
+  "icon": "🕸️",
+  "level": "undergrad",
+  "tags": [
+    "maths",
+    "logic"
+  ],
+  "cards": [
+    {
+      "front": "Contrapositive of \"if P then Q\"?",
+      "back": "If not Q then not P",
+      "note": "Always equivalent to the original."
+    },
+    {
+      "front": "Negation of \"for all x, P(x)\"?",
+      "back": "There is an x with not P(x)"
+    },
+    {
+      "front": "When is \"P implies Q\" false?",
+      "back": "Only when P is true and Q is false"
+    },
+    {
+      "front": "Two parts of a proof by induction?",
+      "back": "A base case, and P(k) implies P(k + 1)"
+    },
+    {
+      "front": "How many subsets does an n-element set have?",
+      "back": "2ⁿ"
+    },
+    {
+      "front": "Ways to choose k from n, order ignored?",
+      "back": "n! / (k!(n − k)!)"
+    },
+    {
+      "front": "Ways to choose k from n types with repetition?",
+      "back": "C(n + k − 1, k)",
+      "note": "Stars and bars."
+    },
+    {
+      "front": "Pigeonhole principle?",
+      "back": "More than n objects in n boxes puts two in one box"
+    },
+    {
+      "front": "|A ∪ B| by inclusion–exclusion?",
+      "back": "|A| + |B| − |A ∩ B|"
+    },
+    {
+      "front": "Three properties of an equivalence relation?",
+      "back": "Reflexive, symmetric, transitive"
+    },
+    {
+      "front": "What does an equivalence relation do to a set?",
+      "back": "Partitions it into equivalence classes"
+    },
+    {
+      "front": "Three properties of a partial order?",
+      "back": "Reflexive, antisymmetric, transitive"
+    },
+    {
+      "front": "Sum of the degrees in a graph?",
+      "back": "Twice the number of edges"
+    },
+    {
+      "front": "How many edges does a tree on n vertices have?",
+      "back": "n − 1"
+    },
+    {
+      "front": "When does a connected graph have an Euler circuit?",
+      "back": "When every vertex has even degree"
+    },
+    {
+      "front": "How many colours are enough for any planar graph?",
+      "back": "Four"
+    },
+    {
+      "front": "Euler's formula for a connected planar graph?",
+      "back": "V − E + F = 2"
+    },
+    {
+      "front": "Which two graphs does Kuratowski's theorem forbid in planar graphs?",
+      "back": "Subdivisions of K₅ and K₃,₃"
+    },
+    {
+      "front": "What is a bipartite graph free of?",
+      "back": "Odd cycles"
+    },
+    {
+      "front": "What does Hall's marriage theorem ask of every set of k on one side?",
+      "back": "At least k neighbours between them on the other side"
+    },
+    {
+      "front": "Solution of T(n) = 2T(n/2) + n?",
+      "back": "Θ(n log n)"
+    },
+    {
+      "front": "Is the set of real numbers countable?",
+      "back": "No, by Cantor's diagonal argument"
+    }
+  ]
+}

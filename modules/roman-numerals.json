@@ -1,0 +1,109 @@
+{
+  "id": "roman-numerals",
+  "title": "Roman Numerals",
+  "description": "Seven letters that count.",
+  "icon": "🏺",
+  "level": "primary",
+  "tags": [
+    "maths",
+    "numbers",
+    "history"
+  ],
+  "cards": [
+    {
+      "front": "I",
+      "back": "1"
+    },
+    {
+      "front": "V",
+      "back": "5"
+    },
+    {
+      "front": "X",
+      "back": "10"
+    },
+    {
+      "front": "L",
+      "back": "50"
+    },
+    {
+      "front": "C",
+      "back": "100"
+    },
+    {
+      "front": "D",
+      "back": "500"
+    },
+    {
+      "front": "M",
+      "back": "1000"
+    },
+    {
+      "front": "IV",
+      "back": "4",
+      "note": "A smaller letter in front is taken away."
+    },
+    {
+      "front": "VI",
+      "back": "6",
+      "note": "A smaller letter after is added."
+    },
+    {
+      "front": "IX",
+      "back": "9"
+    },
+    {
+      "front": "XII",
+      "back": "12"
+    },
+    {
+      "front": "XIV",
+      "back": "14"
+    },
+    {
+      "front": "XIX",
+      "back": "19"
+    },
+    {
+      "front": "XL",
+      "back": "40"
+    },
+    {
+      "front": "XLV",
+      "back": "45"
+    },
+    {
+      "front": "LX",
+      "back": "60"
+    },
+    {
+      "front": "XC",
+      "back": "90"
+    },
+    {
+      "front": "XCIX",
+      "back": "99"
+    },
+    {
+      "front": "CD",
+      "back": "400"
+    },
+    {
+      "front": "CM",
+      "back": "900"
+    },
+    {
+      "front": "MM",
+      "back": "2000"
+    },
+    {
+      "front": "MCMLXIX",
+      "back": "1969",
+      "note": "The first Moon landing."
+    },
+    {
+      "front": "MMXXVI",
+      "back": "2026"
+    }
+  ]
+}

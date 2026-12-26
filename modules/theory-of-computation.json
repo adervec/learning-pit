@@ -1,0 +1,101 @@
+{
+  "id": "theory-of-computation",
+  "title": "Theory of Computation",
+  "description": "Automata, decidability and complexity.",
+  "icon": "⚙️",
+  "level": "advanced",
+  "tags": [
+    "computing",
+    "logic"
+  ],
+  "cards": [
+    {
+      "front": "Which languages do finite automata recognise?",
+      "back": "The regular languages"
+    },
+    {
+      "front": "Do nondeterministic finite automata recognise more than deterministic ones?",
+      "back": "No. The subset construction converts them, with up to 2ⁿ states"
+    },
+    {
+      "front": "What tool shows a language is not regular?",
+      "back": "The pumping lemma, or Myhill–Nerode"
+    },
+    {
+      "front": "Is {aⁿbⁿ} regular?",
+      "back": "No, but it is context-free"
+    },
+    {
+      "front": "Which machine recognises the context-free languages?",
+      "back": "A nondeterministic pushdown automaton"
+    },
+    {
+      "front": "Is {aⁿbⁿcⁿ} context-free?",
+      "back": "No"
+    },
+    {
+      "front": "Are context-free languages closed under intersection?",
+      "back": "No"
+    },
+    {
+      "front": "What does the Church–Turing thesis claim?",
+      "back": "Anything effectively computable can be computed by a Turing machine"
+    },
+    {
+      "front": "What is the halting problem?",
+      "back": "Deciding whether a given program halts on a given input. It is undecidable"
+    },
+    {
+      "front": "Is the halting problem recognisable?",
+      "back": "Yes: run the program and accept if it halts"
+    },
+    {
+      "front": "What does Rice's theorem say?",
+      "back": "Every non-trivial property of the language a program recognises is undecidable"
+    },
+    {
+      "front": "When is a language decidable, in terms of recognisability?",
+      "back": "When it and its complement are both recognisable"
+    },
+    {
+      "front": "What is P?",
+      "back": "Problems decidable in polynomial time by a deterministic machine"
+    },
+    {
+      "front": "What is NP?",
+      "back": "Problems whose yes-answers can be checked in polynomial time"
+    },
+    {
+      "front": "What does NP-complete mean?",
+      "back": "In NP, and every NP problem reduces to it in polynomial time"
+    },
+    {
+      "front": "Which problem was first shown NP-complete?",
+      "back": "Boolean satisfiability, SAT (Cook–Levin)"
+    },
+    {
+      "front": "To show problem B is NP-hard, which way do you reduce?",
+      "back": "From a known NP-hard problem to B"
+    },
+    {
+      "front": "Name a graph problem that is NP-complete.",
+      "back": "Hamiltonian cycle, clique, vertex cover or 3-colouring"
+    },
+    {
+      "front": "Is 2-SAT in P?",
+      "back": "Yes"
+    },
+    {
+      "front": "What does Savitch's theorem imply about PSPACE?",
+      "back": "PSPACE = NPSPACE"
+    },
+    {
+      "front": "Order P, EXP, NP, PSPACE by known containment.",
+      "back": "P ⊆ NP ⊆ PSPACE ⊆ EXP"
+    },
+    {
+      "front": "Which of those containments is known to be strict?",
+      "back": "P ≠ EXP, by the time hierarchy theorem"
+    }
+  ]
+}

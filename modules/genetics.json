@@ -1,0 +1,111 @@
+{
+  "id": "genetics",
+  "title": "Genetics",
+  "description": "Inheritance, mapping, populations and genomes.",
+  "icon": "🧬",
+  "level": "undergrad",
+  "tags": [
+    "biology",
+    "genetics"
+  ],
+  "cards": [
+    {
+      "front": "Mendel's law of segregation?",
+      "back": "The two alleles of a gene separate into different gametes"
+    },
+    {
+      "front": "Mendel's law of independent assortment?",
+      "back": "Alleles of unlinked genes separate independently"
+    },
+    {
+      "front": "Phenotype ratio of a dihybrid cross, AaBb × AaBb?",
+      "back": "9:3:3:1"
+    },
+    {
+      "front": "Phenotype ratio of a testcross Aa × aa?",
+      "back": "1:1"
+    },
+    {
+      "front": "What is epistasis?",
+      "back": "One gene masks or changes the effect of another"
+    },
+    {
+      "front": "What is incomplete dominance?",
+      "back": "The heterozygote is in between, as in pink snapdragons"
+    },
+    {
+      "front": "What is codominance?",
+      "back": "Both alleles show fully, as in blood group AB"
+    },
+    {
+      "front": "What does 1 centimorgan mean?",
+      "back": "A 1% chance of recombination between two loci per meiosis"
+    },
+    {
+      "front": "In which stage does crossing over happen?",
+      "back": "Prophase I of meiosis"
+    },
+    {
+      "front": "What is nondisjunction?",
+      "back": "Chromosomes failing to separate, which gives aneuploid cells"
+    },
+    {
+      "front": "Which karyotype causes most Down syndrome?",
+      "back": "Trisomy 21"
+    },
+    {
+      "front": "What is X-inactivation?",
+      "back": "One X in each cell of a female mammal is silenced early on",
+      "note": "Calico cats show it."
+    },
+    {
+      "front": "Hardy–Weinberg genotype frequencies?",
+      "back": "p², 2pq, q²"
+    },
+    {
+      "front": "A recessive disease affects 1 in 10,000. Roughly what share are carriers?",
+      "back": "About 1 in 50",
+      "note": "q = 0.01, so 2pq ≈ 0.02."
+    },
+    {
+      "front": "Which five things break Hardy–Weinberg equilibrium?",
+      "back": "Selection, mutation, migration, drift, and non-random mating"
+    },
+    {
+      "front": "What is genetic drift?",
+      "back": "Random change in allele frequency, strongest in small populations"
+    },
+    {
+      "front": "What is a founder effect?",
+      "back": "Drift from a new population being started by a few individuals"
+    },
+    {
+      "front": "Why does the sickle-cell allele persist where malaria is common?",
+      "back": "Carriers are partly protected from malaria (heterozygote advantage)"
+    },
+    {
+      "front": "What is a frameshift mutation?",
+      "back": "An insertion or deletion that is not a multiple of three bases"
+    },
+    {
+      "front": "What is a nonsense mutation?",
+      "back": "One that makes an early stop codon"
+    },
+    {
+      "front": "What is genomic imprinting?",
+      "back": "Expression depends on which parent the allele came from"
+    },
+    {
+      "front": "How are mitochondria inherited in humans?",
+      "back": "Almost always from the mother"
+    },
+    {
+      "front": "What does a GWAS look for?",
+      "back": "Statistical links between common variants across the genome and a trait"
+    },
+    {
+      "front": "What directs Cas9 to its target?",
+      "back": "A guide RNA matching the DNA, next to a PAM"
+    }
+  ]
+}

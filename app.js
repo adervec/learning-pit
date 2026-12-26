@@ -1,6 +1,6 @@
 import { STICKERS, auditModule, bestTime, bumpStreak, cardKey, cloze, counts, coverage, dayStr, deadlinePlan, decoys, distractors, dueAcross, duplicatesAcross, esc, examScore, examSet, fmt, forecast, growPrompt, hash, ident, judgeTyped,
   letterTiles, mergeConfusions, mergeState, minutesFor, newCards, parseImport, pickSession, rankFor, reminderIcs, schedule, sharpenPrompt, shuffle, slowAfter, spellable, spreadDue, tagTotals, starred, toMarkdown, stickerEarned, troubleSpots,
-  LEVELS, atLevel, distanceKm, kidSafe, placeGrade, placePoints, stickersFor, validateModule, weekSummary, weeklyTotals, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
+  LEVELS, atLevel, distanceKm, kidSafe, lineFits, placeGrade, placePoints, stickersFor, validateModule, weekSummary, weeklyTotals, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
 
 // Every word on screen is written in English straight into the code as t('…') or t.n(one, other, n);
 // font.js swaps in the reader's language from locales/ (machine translated, and it says so). Without
@@ -214,19 +214,25 @@ function say(msg) { live.textContent = msg; }
 
 let loadErrors = [];
 
+// The shipped files are fetched once a visit, and two callers at once share the one download.
+// What failed is asked for again next time.
+const once = new Map();
+const shipped = f => once.get(f) || once.set(f, fetch('modules/' + f, { cache: 'no-cache' })
+  .then(r => r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)))
+  .catch(e => { once.delete(f); throw e; })).get(f);
+
 async function loadModules() {
+  const errors = [];
   let files = [];
-  loadErrors = [];
   try {
-    const idx = await fetch('modules/index.json', { cache: 'no-cache' }).then(r => r.json());
+    const idx = await shipped('index.json');
     files = Array.isArray(idx) ? idx : idx.modules || [];
   } catch { /* offline or served from file:// — custom modules still work */ }
-  // Revalidate like the index: a bundled module that gains cards should not sit stale in a
+  // Revalidated like the index: a bundled module that gains cards should not sit stale in a
   // browser cache. The service worker still answers when there is no network.
   const fetched = await Promise.all(files.map(f =>
-    fetch('modules/' + f, { cache: 'no-cache' })
-      .then(r => r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)))
-      .catch(e => { loadErrors.push(`${f}: ${e.message}`); return null; })));
+    shipped(f).catch(e => { errors.push(`${f}: ${e.message}`); return null; })));
+  loadErrors = errors;
   const byId = new Map();
   for (const raw of [...fetched, ...(state.custom || [])]) {
     if (!raw) continue;
@@ -574,6 +580,7 @@ addEventListener('unhandledrejection', e => console.warn('unhandled:', e.reason?
 
 function render() {
   draw();
+  drawModels();
   // A pasted paragraph is a paragraph, not a poster: below poster size it stops shouting and
   // reads left-aligned. Done here rather than in sixteen game templates.
   for (const f of app.querySelectorAll('.face')) {
@@ -676,6 +683,11 @@ function tile(m) {
   </button>`;
 }
 
+// Which levels are folded open lasts as long as the visit to the home screen does.
+document.addEventListener('toggle', e => {
+  if (e.target.matches?.('details.shelf') && view.name === 'home') (view.open ||= {})[e.target.dataset.level] = e.target.open;
+}, true);
+
 function libraryHtml(q, tag) {
   const srs = P().srs, now = Date.now();
   const workload = m => { const c = counts(m.cards, srs, m.id, now); return c.due * 10 + c.fresh; };
@@ -684,12 +696,21 @@ function libraryHtml(q, tag) {
     // Alphabetical by default so the shelf stays where a child left it; by workload on request.
     .sort((a, b) => opt().sort === 'due' ? workload(b) - workload(a) || a.title.localeCompare(b.title) : 0);
   if (!q) {
+    // A long shelf folds away by level. What this learner has started, or wrote, stays on top.
+    const fold = !tag && !shelfLevel() && shown.length > 24;
+    const mine = m => !m.level || counts(m.cards, srs, m.id, now).fresh < m.cards.length
+      || (state.custom || []).some(c => c.id === m.id);
+    const front = fold ? shown.filter(mine) : shown;
+    const folded = fold ? LEVELS.map(l => [l, shown.filter(m => m.level === l && !mine(m))]).filter(([, ms]) => ms.length) : [];
     return `${tag && shown.length > 1
       ? `<button class="btn wide due-all" data-act="drilltag">${t('Drill everything tagged “{tag}”', { tag: esc(tag) })}</button>` : ''}
-      <div class="tiles">${shown.map(tile).join('')}
+      <div class="tiles">${front.map(tile).join('')}
       <button class="tile add" data-act="import">＋<span class="tile-sub">${t('Import module')}</span></button>
       <button class="tile add" data-act="newmodule">✎<span class="tile-sub">${t('Write one')}</span></button>
-    </div>`;
+    </div>
+    ${folded.map(([l, ms], i) => `<details class="shelf" data-level="${l}" ${view.open?.[l] ?? (opt().kid && !i) ? 'open' : ''}>
+      <summary><b>${LEVEL_NAMES()[l]}</b> <small>${t.n('{n} module', '{n} modules', ms.length)}</small></summary>
+      <div class="tiles">${ms.map(tile).join('')}</div></details>`).join('')}`;
   }
   const needle = norm(q);
   const mods = shown.filter(m => norm(m.title + ' ' + m.description + ' ' + m.tags.join(' ')).includes(needle));
@@ -730,6 +751,7 @@ function home() {
   const tags = Object.keys(uses).sort((a, b) => uses[b] - uses[a]).slice(0, 10);
   const levels = LEVELS.filter(l => visible().some(m => m.level === l));
   const { q = '', tag = '' } = view;
+  if (tag && !tags.includes(tag)) tags.unshift(tag);      // a filter that is on can always be turned off
   const doneToday = (P().stats.days || {})[today()] || 0;
   const goal = opt().goal || 0;
   app.innerHTML = `
@@ -2449,6 +2471,7 @@ function clearCardState(s) {
   s.sub = null;
   s.steps = null;
   s.pin = s.zoom = s.off = null;
+  s.look = 0;
 }
 
 function progress() {
@@ -2484,7 +2507,7 @@ function finish() {
 }
 
 // Exercise names and hints are shown through t(g.label) / t(g.hint).
-// i18n-keys: Recall | Flip the card, rate yourself | Study first | See a few, then be asked them | Identify | Pick the right answer | Write it | Type the answer from memory | Explain it | Write what you remember, then check yourself | Fill the blank | One word missing from the answer | Hands free | It asks aloud, you answer out loud | Say it | Hear it, then say it yourself | Ladder | Each card asked the way it has earned | Duel | Everyone on this device takes turns | Sort | Which module does this card belong to? | Number pad | Tap the digits, no keyboard | True or false | Is that really the answer? | Point at it | Hear the word, tap the picture | Find it on the map | Tap where it is, scored by distance | Write it out | Trace the word with a finger | Spell it | Build the answer from letters | Order it | Put the steps in the right order | Speed round | One minute, as many as you can | Match | Pair them up, no timer
+// i18n-keys: Recall | Flip the card, rate yourself | Study first | See a few, then be asked them | Identify | Pick the right answer | Write it | Type the answer from memory | Explain it | Write what you remember, then check yourself | Fill the blank | One word missing from the answer | Hands free | It asks aloud, you answer out loud | Say it | Hear it, then say it yourself | Ladder | Each card asked the way it has earned | Duel | Everyone on this device takes turns | Sort | Which module does this card belong to? | Number pad | Tap the digits, no keyboard | True or false | Is that really the answer? | Point at it | Hear the word, tap the picture | Find it on the map | Tap where it is, scored by distance | Memory | Turn over two and find the pairs | Zoom out | Name the picture from a tiny piece of it | Timeline | Put each event in its place | Write it out | Trace the word with a finger | Spell it | Build the answer from letters | Order it | Put the steps in the right order | Speed round | One minute, as many as you can | Match | Pair them up, no timer
 let world = null;       // the map's outlines, once the map game has asked for them
 const numText = n => window.appFont?.fmt?.number ? window.appFont.fmt.number(n, { max: 0 }) : String(n);
 const farText = km => window.appFont?.fmt?.distance ? window.appFont.fmt.distance(km * 1000, 0) : Math.round(km) + ' km';
@@ -2966,13 +2989,13 @@ const GAMES = {
 
   point: {
     label: 'Point at it', glyph: '👉', hint: 'Hear the word, tap the picture', min: 4, group: 'play',
-    filter: c => !!c.image,
+    filter: c => !!(c.image || c.model),
     start(s) { s.queue = s.cards.slice(); s.total = s.queue.length; s.tiles = null; s.picked = null; },
     frame() {
       const s = session, c = s.queue[0];
       if (!c) return finish();
       // The options are whole cards, so the answer is given by looking, not by reading.
-      if (!s.tiles) s.tiles = shuffle([c, ...decoys(c, s.pool.filter(x => x.image), 3)]);
+      if (!s.tiles) s.tiles = shuffle([c, ...decoys(c, s.pool.filter(x => x.image || x.model), 3)]);
       app.innerHTML = `
         ${progress()}
         <div class="asking">
@@ -3037,6 +3060,92 @@ const GAMES = {
         });
         map.focus({ preventScroll: true });
       }
+    },
+  },
+
+  // Memory with meaning: the pair is a question and its answer. Turning over a card you have
+  // already seen, and being wrong, is what counts as a miss; first looks are free.
+  memory: {
+    label: 'Memory', glyph: '🂠', hint: 'Turn over two and find the pairs', min: 4, group: 'play',
+    start(s) {
+      s.pairs = distinctPairs(s.cards);
+      s.total = s.pairs.length;
+      s.tiles = shuffle(s.pairs.flatMap((c, i) => [{ i, side: 'front', c }, { i, side: 'back', c }]));
+      s.up = []; s.seen = new Set(); s.matched = new Set(); s.misses = {};
+    },
+    frame() {
+      const s = session;
+      if (s.matched.size === s.pairs.length) {
+        for (const [i, c] of s.pairs.entries()) grade(c, (s.misses[i] || 0) > 1 ? 'again' : 'good');
+        return finish();
+      }
+      const wrong = s.up.length === 2;
+      app.innerHTML = `
+        ${progress()}
+        <p class="lede center" role="status">${wrong ? t('Not a pair. Tap to turn them back.') : t('Find each question and its answer.')}</p>
+        <div class="grid memory">${s.tiles.map((x, n) => {
+          const done = s.matched.has(x.i), open = done || s.up.includes(n);
+          return `<button class="mtile ${open ? x.side : 'down'} ${done ? 'found' : ''} ${wrong && open && !done ? 'miss' : ''}"
+            data-act="turnup" data-n="${n}" ${done ? 'disabled' : ''}
+            aria-label="${esc(open ? x.c[x.side] : t('Face down card {n}', { n: n + 1 }))}">${open ? tileFace(x.c, x.side) : '◎'}</button>`;
+        }).join('')}</div>`;
+    },
+  },
+
+  // The picture starts as a small patch of itself. The sooner it is named, the better it is known.
+  zoomout: {
+    label: 'Zoom out', glyph: '🔍', hint: 'Name the picture from a tiny piece of it', min: 4, group: 'play',
+    filter: c => !!c.image,
+    start(s) { s.queue = s.cards.slice(); s.total = s.queue.length; s.opts = null; s.picked = null; s.look = 0; },
+    frame() {
+      const s = session, c = s.queue[0];
+      if (!c) return finish();
+      if (!s.opts) s.opts = shuffle([c.back, ...distractors(c, s.pool)]);
+      const done = s.picked != null, scale = done ? 1 : [6, 4, 2.7, 1.8, 1][s.look];
+      app.innerHTML = `
+        ${progress()}
+        <div class="porthole"><img src="${esc(c.image)}" alt=""></div>
+        ${done ? '' : `<div class="row"><button class="ghost" data-act="lookmore" ${s.look > 3 ? 'disabled' : ''}>${t('Show more')}</button></div>`}
+        <div class="options">${s.opts.map((o, i) => {
+          const cls = !done ? '' : o === c.back ? 'right' : (i === s.picked ? 'wrong' : 'faded');
+          return `<button class="opt ${cls}" data-act="nameit" data-i="${i}" ${done ? 'disabled' : ''}>${fmt(o)}</button>`;
+        }).join('')}</div>
+        ${done ? `${note(c)}<div class="row"><button class="btn wide" data-act="next">${t('Continue')}</button></div>` : ''}`;
+      const img = app.querySelector('.porthole img');
+      const aim = () => {
+        if (!spots.has(c.image)) spots.set(c.image, bestSpot(img));
+        img.style.transformOrigin = spots.get(c.image).map(n => n + '%').join(' ');
+        img.style.transform = `scale(${scale})`;
+        img.style.visibility = 'visible';        // never a flash of the whole picture first
+      };
+      if (img.complete && img.naturalWidth) aim(); else img.onload = aim;
+    },
+  },
+
+  // Where does it go? Dates learnt against each other hold better than dates learnt alone.
+  timeline: {
+    label: 'Timeline', glyph: '⏳', hint: 'Put each event in its place', min: 4, group: 'play', kid: false,
+    filter: c => !!c.year,
+    start(s) {
+      s.queue = s.cards.slice(); s.total = s.queue.length; s.picked = null;
+      // One event is on the line already, from outside this sitting when there is one to spare.
+      const spare = s.pool.filter(c => c.year && !s.cards.includes(c));
+      if (!spare.length && s.queue.length > 1) { spare.push(s.queue.pop()); s.total--; }
+      s.line = s.placed = [shuffle(spare)[0]];
+    },
+    frame() {
+      const s = session, c = s.queue[0];
+      if (!c) return finish();
+      const done = s.picked != null, gap = n => done ? '' : `<li><button class="gap" data-act="placeyear" data-n="${n}"
+        aria-label="${esc(n === 0 ? t('Before {event}', { event: s.line[0].front }) : t('After {event}', { event: s.line[n - 1].front }))}">＋</button></li>`;
+      app.innerHTML = `
+        ${progress()}
+        <div class="place-clue">${pic(c)}<b>${fmt(c.front)}</b></div>
+        ${done ? `<div class="verdict ${s.verdict}" role="status"><b>${yearText(c.year)}</b>${note(c)}</div>
+          <div class="row"><button class="btn wide" data-act="next">${t('Continue')}</button></div>`
+        : `<p class="lede center">${t('Tap where it belongs, earliest at the top.')}</p>`}
+        <ol class="years">${gap(0)}${s.line.map((x, n) => `<li class="${x === c ? (s.verdict === 'exact' ? 'right' : 'wrong') : ''}">
+          <b>${yearText(x.year)}</b> <span>${fmt(x.front)}</span></li>${gap(n + 1)}`).join('')}</ol>`;
     },
   },
 
@@ -3189,10 +3298,10 @@ const GAMES = {
   match: {
     label: 'Match', glyph: '⬡', hint: 'Pair them up, no timer', min: 6, group: 'play',
     start(s) {
-      s.pairs = s.cards.slice(0, 6);
+      s.pairs = distinctPairs(s.cards);
       s.total = s.pairs.length;
       s.tiles = shuffle(s.pairs.flatMap((c, i) => [
-        { i, side: 'front', text: c.front }, { i, side: 'back', text: c.back }]));
+        { i, side: 'front', text: c.front, c }, { i, side: 'back', text: c.back, c }]));
       s.sel = null; s.matched = new Set(); s.wrongPairs = new Set();
     },
     frame() {
@@ -3207,7 +3316,7 @@ const GAMES = {
         <div class="grid">${s.tiles.map((t, n) => {
           const done = s.matched.has(t.i);
           return `<button class="mtile ${done ? 'done' : ''} ${s.sel === n ? 'sel' : ''} ${t.side}"
-            data-act="match" data-n="${n}" aria-pressed="${s.sel === n}" ${done ? 'disabled' : ''}>${fmt(t.text)}</button>`;
+            data-act="match" data-n="${n}" aria-pressed="${s.sel === n}" ${done ? 'disabled' : ''}>${tileFace(t.c, t.side)}</button>`;
         }).join('')}</div>`;
     },
   },
@@ -3228,7 +3337,7 @@ function startGame(id, key) {
   // than the usual five.
   const plan = planFor(m);
   const newPerSession = plan && !plan.passed ? Math.max(5, plan.perDay) : 5;
-  const sizes = { match: { size: 6, newPerSession: 6 }, speed: { size: 40, newPerSession: 40 } };
+  const sizes = { match: { size: 12, newPerSession: 12 }, memory: { size: 12, newPerSession: 12 }, speed: { size: 40, newPerSession: 40 } };
   // Sample from the cards this game can actually use, or a game that suits only part of a
   // module keeps drawing sessions it has to throw away.
   const eligible = g.filter ? m.cards.filter(g.filter) : m.cards;
@@ -3237,7 +3346,7 @@ function startGame(id, key) {
   // ones the schedule had pushed past the date would otherwise never be seen before it.
   const now = plan?.sweep ? Infinity : Date.now();
   const cards = view.exam
-    ? shuffle(eligible).slice(0, key === 'match' ? 6 : 100)
+    ? shuffle(eligible).slice(0, key === 'match' ? 12 : 100)
     : pickSession(eligible, P().srs, m.id,
         { ...(sizes[key] || { size: Math.max(opt().size, newPerSession), newPerSession }), now });
   launch(m, key, view.rev ? cards.map(flip) : cards, view.rev ? m.cards.map(flip) : m.cards, view.exam,
@@ -3326,7 +3435,54 @@ const note = c => (c.note ? `<p class="note">${fmt(c.note)}</p>` : '')
 // The picture belongs to the prompt, so it shows with the front and stays for the answer.
 // Just the host: the whole URL is unreadable on a phone, and the title attribute has it.
 const host = u => { try { return new URL(u).host; } catch { return 'the source'; } };
-const pic = c => c.image ? `<img class="cardimg" src="${esc(c.image)}" alt="" loading="lazy">` : '';
+const pic = c => c.image ? `<img class="cardimg" src="${esc(c.image)}" alt="" loading="lazy">`
+  : c.model ? `<canvas class="cardimg model" data-model="${esc(c.model)}" role="img" aria-label="${esc(t('3D model. Drag it, or use the arrow keys, to turn it.'))}"></canvas>` : '';
+// Four pictures that all say "What is this?" need the picture on the tile, not the question.
+const tileFace = (c, side) => (side === 'front' && pic(c)) || fmt(c[side]);
+// Six pairs with six different answers: two tiles that both say "Vincent van Gogh" cannot be told apart.
+const distinctPairs = cs => { const seen = new Set(); return cs.filter(c => !seen.has(c.back) && seen.add(c.back)).slice(0, 6); };
+// The part of a picture worth looking at closely: of nine patches, the one with the most going on.
+const spots = new Map();
+function bestSpot(img) {
+  const at = [24, 50, 76].flatMap(x => [24, 50, 76].map(y => [x, y]));
+  let best = [50, 50], most = -1;
+  try {
+    const c = document.createElement('canvas'), n = c.width = c.height = 60, x = c.getContext('2d', { willReadFrequently: true });
+    x.drawImage(img, 0, 0, n, n);
+    for (const [px, py] of at) {
+      const d = x.getImageData(px * n / 100 - 6, py * n / 100 - 6, 12, 12).data;
+      let sum = 0, sq = 0;
+      for (let i = 0; i < d.length; i += 4) { const v = d[i] + d[i + 1] + d[i + 2]; sum += v; sq += v * v; }
+      const spread = sq / 144 - (sum / 144) ** 2;
+      if (spread > most) { most = spread; best = [px, py]; }
+    }
+  } catch { /* a picture from another site cannot be read: the middle will do */ }
+  return best;
+}
+const byYear = cs => [...cs].sort((a, b) => a.year - b.year);
+const yearText = y => y < 0 ? t('{n} BC', { n: -y }) : String(y);
+// Models are drawn after the screen is, and the code for them is fetched only when one is needed.
+let models = null, turnModel = null;
+function drawModels() {
+  turnModel = null;
+  const at = [...app.querySelectorAll('canvas.model')];
+  if (!at.length) return;
+  if (!models) {
+    import('./models.js').then(m => { models = m; drawModels(); })
+      .catch(() => toast(t('The 3D model could not be loaded. Try again online.')));
+    return;
+  }
+  // A list of them holds still, and draws each only as it scrolls into sight.
+  const still = view.name !== 'session' || at.length > 1;
+  const seen = new IntersectionObserver(hits => hits.forEach(h => {
+    if (!h.isIntersecting) return;
+    seen.unobserve(h.target);
+    const turn = models.mount(h.target, h.target.dataset.model, { still });
+    if (at.length === 1) turnModel = turn;
+    if (!turn) h.target.remove();
+  }));
+  at.forEach(el => seen.observe(el));
+}
 
 // What each grade would do to the card — "3 days" under Good — so the buttons say what they
 // mean. Not in an exam, where nothing is scheduled; a child gets two big buttons instead.
@@ -3366,7 +3522,7 @@ const ACT = {
       + '1–4 — pick an option or a picture · t / f — true or false · '
       + 'digits and enter — the number pad · '
       + 'ctrl/⌘ + enter — check a write-up · s — star this card · u — undo the last answer · '
-      + 'arrows, + and enter — the map · 1–8 — place the next step · swipe a revealed card left or right · '
+      + 'arrows — turn a 3D model · - — zoom out · 1–6 — a gap on the timeline · arrows, + and enter — the map · 1–8 — place the next step · swipe a revealed card left or right · '
       + '/ — search the library · esc — back · ? — this list',
     ok: 'Got it',
   }),
@@ -3385,8 +3541,13 @@ const ACT = {
   },
   kidplay: () => {
     const srs = P().srs;
-    const load = m => { const c = counts(m.cards, srs, m.id); return c.due * 10 + c.fresh; };
-    const pick = shelf().sort((a, b) => load(b) - load(a))[0];
+    // Due cards first; then the youngest level with anything unseen, or a big module for
+    // fourteen-year-olds would beat every small one for four-year-olds.
+    const load = m => {
+      const c = counts(m.cards, srs, m.id), age = m.level ? LEVELS.indexOf(m.level) : 1;
+      return c.due || c.fresh ? c.due * 1000 - age * 100 + Math.min(c.fresh, 99) : -Infinity;
+    };
+    const pick = shelf().map(m => [load(m), m]).sort((a, b) => b[0] - a[0] || 0)[0]?.[1];
     if (!pick) return;
     ACT.surprise({ dataset: { id: pick.id } });
   },
@@ -3956,8 +4117,7 @@ ${toMarkdown(visible())}`;
     });
     if (!intoId) return;
     const into = editable(intoId);
-    const have = new Set(into.cards.map(c => c.front.toLowerCase() + ' ' + (c.image || '')));
-    const added = from.cards.filter(c => !have.has(c.front.toLowerCase() + ' ' + (c.image || '')));
+    const added = newCards(into.cards, from.cards);
     into.cards.push(...added.map(c => ({ ...c })));
     // The source is only removed if it was a local copy; a bundled file stays on disk and is
     // hidden for this learner instead, so nothing is destroyed that cannot be got back.
@@ -4252,7 +4412,8 @@ ${toMarkdown(visible())}`;
     if (u.queue) s.queue = u.queue;
     if (u.missed) s.missed = u.missed; else delete s.missed;
     s.flipped = false; s.opts = null; s.picked = null; s.verdict = null; s.guess = ''; s.sub = null; s.peek = false;
-    s.pin = s.zoom = s.off = null;
+    s.pin = s.zoom = s.off = null; s.look = 0;
+    if (u.placed) { s.placed = u.placed; s.line = byYear(u.placed); }
     if (u.points != null) s.points = u.points;
     save();
     render();
@@ -4500,6 +4661,45 @@ ${toMarkdown(visible())}`;
     s.points += placePoints(s.off);
     render();
   },
+  turnup: el => {
+    const s = session, n = +el.dataset.n;
+    if (s.up.length === 2) { s.up = []; return render(); }
+    if (s.up.includes(n)) return;
+    const x = s.tiles[n];
+    speak(x.c[x.side]);
+    if (s.up.length) {
+      const y = s.tiles[s.up[0]];
+      if (x.i === y.i) { s.matched.add(x.i); s.done++; s.up = []; blip('good'); }
+      else {
+        if (s.seen.has(n)) s.misses[y.i] = (s.misses[y.i] || 0) + 1;
+        s.up.push(n);
+      }
+    } else s.up.push(n);
+    s.seen.add(n);
+    render();
+    document.querySelector(`[data-act="turnup"][data-n="${n}"]`)?.focus({ preventScroll: true });
+  },
+  lookmore: () => { session.look = Math.min(4, session.look + 1); render(); },
+  nameit: el => {
+    const s = session, c = s.queue[0];
+    if (s.picked != null) return;
+    s.picked = +el.dataset.i;
+    grade(c, s.opts[s.picked] !== c.back ? 'again' : s.look < 2 ? 'easy' : 'good');
+    render();
+  },
+  placeyear: el => {
+    const s = session, c = s.queue[0], n = +el.dataset.n;
+    if (s.picked != null) return;
+    const years = s.line.map(x => x.year), ok = lineFits(years, n, c.year);
+    s.picked = n;
+    s.verdict = ok ? 'exact' : 'wrong';
+    grade(c, ok ? 'good' : 'again');
+    if (s.undo) s.undo.placed = s.placed;
+    // Wrong or right it goes where it belongs. Five is as long as the line gets: the oldest guess leaves.
+    s.placed = [...s.placed, c].slice(-5);
+    s.line = byYear(s.placed);
+    render();
+  },
   next: () => {
     const s = session;
     s.queue.shift();
@@ -4658,6 +4858,8 @@ document.addEventListener('keydown', e => {
     return ACT.undo();
   }
   const hit = sel => { const el = document.querySelector(sel); if (el && !el.disabled) { e.preventDefault(); el.click(); } };
+  const nudge = { ArrowLeft: [-.2, 0], ArrowRight: [.2, 0], ArrowUp: [0, -.2], ArrowDown: [0, .2] }[k];
+  if (nudge && turnModel && !typing) { e.preventDefault(); return turnModel(...nudge); }
   if (mode === 'recall') {
     if (typing) return;
     if (k === ' ' || k === 'Enter') return hit(s.flipped ? '[data-g="good"]' : '[data-act="flip"]');
@@ -4686,6 +4888,15 @@ document.addEventListener('keydown', e => {
     if (typing) return;
     if ('1234'.includes(k)) return hit(`[data-act="point"][data-i="${+k - 1}"]`);
     if (k === 'Enter' || k === ' ') return hit('[data-act="next"]');
+  } else if (s.key === 'zoomout') {
+    if (typing) return;
+    if ('1234'.includes(k)) return hit(`[data-act="nameit"][data-i="${+k - 1}"]`);
+    if (k === '-') return hit('[data-act="lookmore"]');
+    if (k === 'Enter' || k === ' ') return hit(s.picked == null ? '[data-act="lookmore"]' : '[data-act="next"]');
+  } else if (s.key === 'timeline') {
+    if (typing) return;
+    if ('123456'.includes(k)) return hit(`[data-act="placeyear"][data-n="${+k - 1}"]`);
+    if ((k === 'Enter' || k === ' ') && s.picked != null) return hit('[data-act="next"]');
   } else if (s.key === 'place') {
     if (typing) return;
     const by = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[k];

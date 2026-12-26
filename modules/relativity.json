@@ -1,0 +1,102 @@
+{
+  "id": "relativity",
+  "title": "Special and General Relativity",
+  "description": "Space, time and gravity after 1905 and 1915.",
+  "icon": "🛰️",
+  "level": "undergrad",
+  "tags": [
+    "physics",
+    "relativity"
+  ],
+  "cards": [
+    {
+      "front": "Einstein's two postulates of special relativity?",
+      "back": "Physics is the same in every inertial frame, and so is the speed of light in vacuum"
+    },
+    {
+      "front": "Lorentz factor γ?",
+      "back": "1/√(1 − v²/c²)"
+    },
+    {
+      "front": "How does a moving clock run, seen from rest?",
+      "back": "Slow, by a factor of γ"
+    },
+    {
+      "front": "Length of a moving rod along its motion?",
+      "back": "Shorter: L₀/γ"
+    },
+    {
+      "front": "γ at v = 0.6c?",
+      "back": "1.25"
+    },
+    {
+      "front": "γ at v = 0.8c?",
+      "back": "5/3"
+    },
+    {
+      "front": "What happens to simultaneity between frames?",
+      "back": "Events at once in one frame at different places are not at once in another"
+    },
+    {
+      "front": "What quantity between two events do all inertial frames agree on?",
+      "back": "The spacetime interval, c²Δt² − Δx² − Δy² − Δz²"
+    },
+    {
+      "front": "Energy, momentum and mass?",
+      "back": "E² = (pc)² + (mc²)²"
+    },
+    {
+      "front": "Combining velocities u and v along a line?",
+      "back": "(u + v)/(1 + uv/c²)"
+    },
+    {
+      "front": "Energy of a photon in terms of its momentum?",
+      "back": "E = pc"
+    },
+    {
+      "front": "Why do muons made high in the atmosphere reach the ground?",
+      "back": "Time dilation: their decay runs slow in our frame"
+    },
+    {
+      "front": "In the twin paradox, which twin is younger on reuniting?",
+      "back": "The one who turned round, and so changed inertial frames"
+    },
+    {
+      "front": "What does the equivalence principle say?",
+      "back": "Free fall is locally the same as having no gravity"
+    },
+    {
+      "front": "In general relativity, what paths do free-falling bodies follow?",
+      "back": "Geodesics of curved spacetime"
+    },
+    {
+      "front": "What sources spacetime curvature?",
+      "back": "Energy and momentum, through the stress–energy tensor"
+    },
+    {
+      "front": "Clocks lower in a gravitational field run how?",
+      "back": "Slower"
+    },
+    {
+      "front": "Schwarzschild radius of mass M?",
+      "back": "2GM/c²",
+      "note": "About 3 km for the Sun."
+    },
+    {
+      "front": "Which planet's orbit was the first success of general relativity?",
+      "back": "Mercury: 43 arcseconds a century of unexplained precession"
+    },
+    {
+      "front": "What did the 1919 eclipse expeditions measure?",
+      "back": "Starlight bending round the Sun"
+    },
+    {
+      "front": "What did LIGO first detect in 2015?",
+      "back": "Gravitational waves from two merging black holes"
+    },
+    {
+      "front": "Why must GPS correct for relativity?",
+      "back": "Satellite clocks gain about 38 microseconds a day on ground clocks"
+    }
+  ]
+}

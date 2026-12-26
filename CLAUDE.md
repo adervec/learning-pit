@@ -59,7 +59,7 @@ only passes `node --check` has not been tested.
 
 ```js
 module = { id, title, description, icon, tags[], level?, src?,
-           cards: [{ id?, front, back, hint?, note?, image?, audio?, source?, at?: [lat, lon], alt?[], options?[] }] }
+           cards: [{ id?, front, back, hint?, note?, image?, audio?, source?, at?: [lat, lon], year?, model?, alt?[], options?[] }] }
 state  = { active, settings: {clientId, lastSync, lastBackup, nudged}, custom: [module…],
            profiles: { name: { srs: { "moduleId:cardId": {reps,lapses,ease,interval,due,t,susp?,log?} },
                                stats: {reviews,correct,streak,bestStreak,lastDay,rested,stars,rank,
@@ -79,6 +79,10 @@ state  = { active, settings: {clientId, lastSync, lastBackup, nudged}, custom: [
   `hydrate()` swaps them back at boot before anything computes a key. `card.mid`
   overrides the module id for mixed sessions — that is how a mock exam, a tag drill or a
   sticking-points drill grades each card back into its own module.
+- `image` is a `data:` URI, a link, or `pics/<name>.webp`: pictures shipped with the app, every one public
+  domain or CC0 and listed in `pics/credits.json` (`core.test.js` fails on one that is not). `model` names a
+  shape in `models.js` (`MODELS`), drawn on a canvas by `drawModels()` after each render. Both are part of
+  the card key, so adding one to an existing card needs a pinned `id` or its history is lost.
 - A module may carry `src`: the URL it was fetched from. *Check for new cards* refetches it
   and appends only what `newCards()` says is missing. `ident()` is the one definition of
   "the same question" and both the deduper and the refresher use it.

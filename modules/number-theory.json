@@ -1,0 +1,101 @@
+{
+  "id": "number-theory",
+  "title": "Number Theory",
+  "description": "Divisibility, congruences, primes and what they made possible.",
+  "icon": "🔑",
+  "level": "undergrad",
+  "tags": [
+    "maths",
+    "numbers"
+  ],
+  "cards": [
+    {
+      "front": "What does Bézout's identity say?",
+      "back": "gcd(a, b) = ax + by for some integers x and y"
+    },
+    {
+      "front": "Which algorithm finds the gcd by repeated remainders?",
+      "back": "Euclid's algorithm"
+    },
+    {
+      "front": "When does a have an inverse modulo n?",
+      "back": "When gcd(a, n) = 1"
+    },
+    {
+      "front": "Fermat's little theorem?",
+      "back": "a^(p−1) ≡ 1 (mod p) for p prime and p not dividing a"
+    },
+    {
+      "front": "Euler's generalisation of Fermat's little theorem?",
+      "back": "a^φ(n) ≡ 1 (mod n) when gcd(a, n) = 1"
+    },
+    {
+      "front": "What does φ(n) count?",
+      "back": "The numbers from 1 to n coprime to n"
+    },
+    {
+      "front": "φ(p) for a prime p?",
+      "back": "p − 1"
+    },
+    {
+      "front": "φ(12)?",
+      "back": "4",
+      "note": "1, 5, 7 and 11."
+    },
+    {
+      "front": "What does the Chinese remainder theorem guarantee?",
+      "back": "A unique solution modulo the product, when the moduli are pairwise coprime"
+    },
+    {
+      "front": "Wilson's theorem?",
+      "back": "(p − 1)! ≡ −1 (mod p) exactly when p is prime"
+    },
+    {
+      "front": "How did Euclid prove there are infinitely many primes?",
+      "back": "Multiply any finite list and add 1: a prime factor of that is not on the list"
+    },
+    {
+      "front": "Roughly how many primes are there below x?",
+      "back": "x / ln x",
+      "note": "The prime number theorem, proved in 1896."
+    },
+    {
+      "front": "Which primes are sums of two squares?",
+      "back": "2 and the primes that are 1 mod 4"
+    },
+    {
+      "front": "How many squares are enough to write any natural number?",
+      "back": "Four (Lagrange)"
+    },
+    {
+      "front": "When is ax ≡ b (mod n) solvable?",
+      "back": "When gcd(a, n) divides b"
+    },
+    {
+      "front": "What does the Legendre symbol (a/p) = −1 mean?",
+      "back": "a is not a square modulo p"
+    },
+    {
+      "front": "What does quadratic reciprocity relate?",
+      "back": "Whether p is a square mod q and whether q is a square mod p"
+    },
+    {
+      "front": "What is a Carmichael number?",
+      "back": "A composite n with aⁿ⁻¹ ≡ 1 (mod n) for every a coprime to n",
+      "note": "The smallest is 561."
+    },
+    {
+      "front": "What hard problem protects RSA?",
+      "back": "Factoring the product of two large primes"
+    },
+    {
+      "front": "In RSA, how is the private exponent d related to e?",
+      "back": "ed ≡ 1 (mod φ(n))"
+    },
+    {
+      "front": "What does Fermat's Last Theorem say?",
+      "back": "xⁿ + yⁿ = zⁿ has no positive integer solutions for n > 2",
+      "note": "Andrew Wiles's proof was published in 1995."
+    }
+  ]
+}

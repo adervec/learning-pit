@@ -1,0 +1,121 @@
+{
+  "id": "world-literature",
+  "title": "World Literature",
+  "description": "Who wrote it?",
+  "icon": "📚",
+  "level": "secondary",
+  "tags": [
+    "literature",
+    "english"
+  ],
+  "cards": [
+    {
+      "front": "The Epic of Gilgamesh",
+      "back": "Unknown poets of ancient Mesopotamia",
+      "note": "Among the oldest long stories we have."
+    },
+    {
+      "front": "The Odyssey",
+      "back": "Homer"
+    },
+    {
+      "front": "The Aeneid",
+      "back": "Virgil"
+    },
+    {
+      "front": "The Divine Comedy",
+      "back": "Dante Alighieri"
+    },
+    {
+      "front": "The Tale of Genji",
+      "back": "Murasaki Shikibu",
+      "note": "A lady of the Japanese court, about 1010. Often called the first novel."
+    },
+    {
+      "front": "The Canterbury Tales",
+      "back": "Geoffrey Chaucer"
+    },
+    {
+      "front": "Don Quixote",
+      "back": "Miguel de Cervantes"
+    },
+    {
+      "front": "Hamlet",
+      "back": "William Shakespeare"
+    },
+    {
+      "front": "Paradise Lost",
+      "back": "John Milton"
+    },
+    {
+      "front": "Candide",
+      "back": "Voltaire"
+    },
+    {
+      "front": "Faust",
+      "back": "Johann Wolfgang von Goethe"
+    },
+    {
+      "front": "Pride and Prejudice",
+      "back": "Jane Austen"
+    },
+    {
+      "front": "Frankenstein",
+      "back": "Mary Shelley",
+      "note": "She began it at 18."
+    },
+    {
+      "front": "Jane Eyre",
+      "back": "Charlotte Brontë"
+    },
+    {
+      "front": "Wuthering Heights",
+      "back": "Emily Brontë"
+    },
+    {
+      "front": "Moby-Dick",
+      "back": "Herman Melville"
+    },
+    {
+      "front": "Les Misérables",
+      "back": "Victor Hugo"
+    },
+    {
+      "front": "Middlemarch",
+      "back": "George Eliot",
+      "note": "The pen name of Mary Ann Evans."
+    },
+    {
+      "front": "Crime and Punishment",
+      "back": "Fyodor Dostoevsky"
+    },
+    {
+      "front": "War and Peace",
+      "back": "Leo Tolstoy"
+    },
+    {
+      "front": "The Metamorphosis",
+      "back": "Franz Kafka"
+    },
+    {
+      "front": "Ulysses",
+      "back": "James Joyce"
+    },
+    {
+      "front": "Mrs Dalloway",
+      "back": "Virginia Woolf"
+    },
+    {
+      "front": "One Hundred Years of Solitude",
+      "back": "Gabriel García Márquez"
+    },
+    {
+      "front": "Things Fall Apart",
+      "back": "Chinua Achebe"
+    },
+    {
+      "front": "Beloved",
+      "back": "Toni Morrison"
+    }
+  ]
+}

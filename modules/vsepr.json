@@ -1,0 +1,87 @@
+{
+  "id": "vsepr",
+  "title": "Molecular Shapes (VSEPR)",
+  "description": "Name the shape the atoms make. Pale blobs are lone pairs.",
+  "icon": "🔺",
+  "level": "secondary",
+  "tags": [
+    "chemistry",
+    "molecules",
+    "3d"
+  ],
+  "cards": [
+    {
+      "front": "What is the shape of this molecule?",
+      "back": "Linear",
+      "model": "shape-linear",
+      "note": "180°. AX₂, like CO₂."
+    },
+    {
+      "front": "What is the shape of this molecule?",
+      "back": "Trigonal planar",
+      "model": "shape-trigonal-planar",
+      "note": "120°. AX₃, like BF₃."
+    },
+    {
+      "front": "What is the shape of this molecule?",
+      "back": "Bent",
+      "model": "shape-bent",
+      "note": "AX₂E₂, like water. Two lone pairs squeeze the angle to about 104.5°.",
+      "alt": [
+        "v-shaped",
+        "angular"
+      ]
+    },
+    {
+      "front": "What is the shape of this molecule?",
+      "back": "Tetrahedral",
+      "model": "shape-tetrahedral",
+      "note": "109.5°. AX₄, like CH₄."
+    },
+    {
+      "front": "What is the shape of this molecule?",
+      "back": "Trigonal pyramidal",
+      "model": "shape-trigonal-pyramidal",
+      "note": "AX₃E, like NH₃. About 107°."
+    },
+    {
+      "front": "What is the shape of this molecule?",
+      "back": "Trigonal bipyramidal",
+      "model": "shape-trigonal-bipyramidal",
+      "note": "90° and 120°. AX₅, like PCl₅."
+    },
+    {
+      "front": "What is the shape of this molecule?",
+      "back": "Seesaw",
+      "model": "shape-seesaw",
+      "note": "AX₄E, like SF₄. The lone pair takes an equatorial place.",
+      "alt": [
+        "see-saw"
+      ]
+    },
+    {
+      "front": "What is the shape of this molecule?",
+      "back": "T-shaped",
+      "model": "shape-t",
+      "note": "AX₃E₂, like ClF₃."
+    },
+    {
+      "front": "What is the shape of this molecule?",
+      "back": "Octahedral",
+      "model": "shape-octahedral",
+      "note": "90°. AX₆, like SF₆."
+    },
+    {
+      "front": "What is the shape of this molecule?",
+      "back": "Square pyramidal",
+      "model": "shape-square-pyramidal",
+      "note": "AX₅E, like BrF₅."
+    },
+    {
+      "front": "What is the shape of this molecule?",
+      "back": "Square planar",
+      "model": "shape-square-planar",
+      "note": "AX₄E₂, like XeF₄. The two lone pairs sit opposite each other."
+    }
+  ]
+}

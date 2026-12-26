@@ -1,0 +1,106 @@
+{
+  "id": "formal-logic",
+  "title": "Formal Logic",
+  "description": "Proof, truth and the limits of both.",
+  "icon": "∴",
+  "level": "advanced",
+  "tags": [
+    "logic",
+    "philosophy",
+    "maths"
+  ],
+  "cards": [
+    {
+      "front": "When is an argument valid?",
+      "back": "When its premises cannot all be true with its conclusion false"
+    },
+    {
+      "front": "When is an argument sound?",
+      "back": "When it is valid and its premises are true"
+    },
+    {
+      "front": "What is modus ponens?",
+      "back": "From P and P → Q, infer Q"
+    },
+    {
+      "front": "What is modus tollens?",
+      "back": "From P → Q and not Q, infer not P"
+    },
+    {
+      "front": "Name the fallacy: P → Q, Q, therefore P.",
+      "back": "Affirming the consequent"
+    },
+    {
+      "front": "De Morgan: ¬(P ∧ Q)?",
+      "back": "¬P ∨ ¬Q"
+    },
+    {
+      "front": "What follows from a contradiction in classical logic?",
+      "back": "Everything (ex falso quodlibet)"
+    },
+    {
+      "front": "What does ⊢ mean, and what does ⊨ mean?",
+      "back": "Provable from; true in every model of"
+    },
+    {
+      "front": "What does soundness of a proof system say?",
+      "back": "Whatever is provable is valid"
+    },
+    {
+      "front": "What does completeness of a proof system say?",
+      "back": "Whatever is valid is provable"
+    },
+    {
+      "front": "Who proved first-order logic complete?",
+      "back": "Kurt Gödel, 1929"
+    },
+    {
+      "front": "Compactness theorem?",
+      "back": "A set of sentences has a model if every finite subset has one"
+    },
+    {
+      "front": "Löwenheim–Skolem, downward?",
+      "back": "A countable first-order theory with an infinite model has a countable one"
+    },
+    {
+      "front": "Gödel's first incompleteness theorem?",
+      "back": "A consistent, effectively axiomatised theory with enough arithmetic leaves some sentence neither provable nor refutable"
+    },
+    {
+      "front": "Gödel's second incompleteness theorem?",
+      "back": "Such a theory cannot prove its own consistency"
+    },
+    {
+      "front": "Is first-order validity decidable?",
+      "back": "No (Church and Turing, 1936)"
+    },
+    {
+      "front": "Is propositional validity decidable?",
+      "back": "Yes, with truth tables"
+    },
+    {
+      "front": "Which law do intuitionists refuse to assume?",
+      "back": "The excluded middle, P ∨ ¬P"
+    },
+    {
+      "front": "What does □P mean in alethic modal logic?",
+      "back": "Necessarily P: true in every accessible world"
+    },
+    {
+      "front": "Which frame condition matches axiom T, □P → P?",
+      "back": "Reflexive accessibility"
+    },
+    {
+      "front": "Which frame condition matches axiom 4, □P → □□P?",
+      "back": "Transitive accessibility"
+    },
+    {
+      "front": "Russell's paradox?",
+      "back": "The set of all sets that are not members of themselves"
+    },
+    {
+      "front": "What does Tarski's undefinability theorem say?",
+      "back": "Arithmetic cannot define its own truth predicate"
+    }
+  ]
+}

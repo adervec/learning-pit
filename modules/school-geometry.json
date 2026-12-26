@@ -1,0 +1,118 @@
+{
+  "id": "school-geometry",
+  "title": "Geometry and Trigonometry",
+  "description": "Angles, areas, circles and the first trigonometry.",
+  "icon": "📐",
+  "level": "secondary",
+  "tags": [
+    "maths",
+    "geometry"
+  ],
+  "cards": [
+    {
+      "front": "Angles in a triangle add up to",
+      "back": "180°"
+    },
+    {
+      "front": "Angles in a quadrilateral add up to",
+      "back": "360°"
+    },
+    {
+      "front": "Sum of the interior angles of a polygon with n sides",
+      "back": "(n − 2) × 180°"
+    },
+    {
+      "front": "Each interior angle of a regular hexagon",
+      "back": "120°"
+    },
+    {
+      "front": "Pythagoras' theorem",
+      "back": "a² + b² = c², with c the longest side"
+    },
+    {
+      "front": "The shortest whole-number right triangle",
+      "back": "3, 4, 5"
+    },
+    {
+      "front": "Area of a triangle",
+      "back": "½ × base × height"
+    },
+    {
+      "front": "Area of a trapezium with parallel sides a and b",
+      "back": "½(a + b)h"
+    },
+    {
+      "front": "Circumference of a circle",
+      "back": "2πr"
+    },
+    {
+      "front": "Area of a circle",
+      "back": "πr²"
+    },
+    {
+      "front": "Volume of a cylinder",
+      "back": "πr²h"
+    },
+    {
+      "front": "Volume of a cone",
+      "back": "⅓πr²h"
+    },
+    {
+      "front": "Volume of a sphere",
+      "back": "(4/3)πr³"
+    },
+    {
+      "front": "Surface area of a sphere",
+      "back": "4πr²"
+    },
+    {
+      "front": "sin θ in a right triangle",
+      "back": "Opposite ÷ hypotenuse"
+    },
+    {
+      "front": "cos θ in a right triangle",
+      "back": "Adjacent ÷ hypotenuse"
+    },
+    {
+      "front": "tan θ in a right triangle",
+      "back": "Opposite ÷ adjacent"
+    },
+    {
+      "front": "sin 30°",
+      "back": "1/2"
+    },
+    {
+      "front": "cos 60°",
+      "back": "1/2"
+    },
+    {
+      "front": "tan 45°",
+      "back": "1"
+    },
+    {
+      "front": "sin²θ + cos²θ",
+      "back": "1"
+    },
+    {
+      "front": "Sine rule",
+      "back": "a/sin A = b/sin B = c/sin C"
+    },
+    {
+      "front": "Cosine rule",
+      "back": "a² = b² + c² − 2bc cos A"
+    },
+    {
+      "front": "The angle in a semicircle",
+      "back": "90°",
+      "note": "Thales' theorem."
+    },
+    {
+      "front": "A shape is made 3 times as long. How much bigger is its area?",
+      "back": "9 times"
+    },
+    {
+      "front": "A shape is made 3 times as long. How much bigger is its volume?",
+      "back": "27 times"
+    }
+  ]
+}

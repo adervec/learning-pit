@@ -1,0 +1,107 @@
+{
+  "id": "neuroscience",
+  "title": "Neuroscience",
+  "description": "Neurons, synapses, and what the parts of the brain do.",
+  "icon": "🧠",
+  "level": "undergrad",
+  "tags": [
+    "biology",
+    "brain"
+  ],
+  "cards": [
+    {
+      "front": "Typical resting potential of a neuron?",
+      "back": "About −70 mV"
+    },
+    {
+      "front": "Which ion rushing in causes the rising phase of an action potential?",
+      "back": "Sodium"
+    },
+    {
+      "front": "Which ion leaving causes the falling phase?",
+      "back": "Potassium"
+    },
+    {
+      "front": "What maintains the sodium and potassium gradients?",
+      "back": "The Na⁺/K⁺ pump: 3 sodium out, 2 potassium in"
+    },
+    {
+      "front": "What is the Nernst potential of an ion?",
+      "back": "The voltage at which it has no net flow"
+    },
+    {
+      "front": "Why does an action potential travel one way?",
+      "back": "The membrane just behind it is refractory"
+    },
+    {
+      "front": "What does myelin do?",
+      "back": "Speeds conduction by making the signal jump between nodes of Ranvier"
+    },
+    {
+      "front": "Which ion triggers neurotransmitter release?",
+      "back": "Calcium"
+    },
+    {
+      "front": "Main excitatory transmitter in the brain?",
+      "back": "Glutamate"
+    },
+    {
+      "front": "Main inhibitory transmitter in the brain?",
+      "back": "GABA"
+    },
+    {
+      "front": "What makes the NMDA receptor a coincidence detector?",
+      "back": "It needs glutamate and a depolarised membrane, which clears its Mg²⁺ block"
+    },
+    {
+      "front": "What is long-term potentiation?",
+      "back": "A lasting strengthening of synapses after strong activity"
+    },
+    {
+      "front": "\"Cells that fire together wire together\" sums up whose rule?",
+      "back": "Hebb's"
+    },
+    {
+      "front": "Which structure is essential for forming new declarative memories?",
+      "back": "The hippocampus",
+      "note": "Patient H.M. lost his in surgery in 1953."
+    },
+    {
+      "front": "Damage to Broca's area causes what?",
+      "back": "Halting speech with fairly good understanding"
+    },
+    {
+      "front": "Damage to Wernicke's area causes what?",
+      "back": "Fluent speech that makes little sense, and poor understanding"
+    },
+    {
+      "front": "Which cells are lost in Parkinson's disease?",
+      "back": "Dopamine neurons in the substantia nigra"
+    },
+    {
+      "front": "Where is the primary visual cortex?",
+      "back": "The occipital lobe"
+    },
+    {
+      "front": "What did Hubel and Wiesel find cells in visual cortex respond to?",
+      "back": "Edges and bars at particular angles"
+    },
+    {
+      "front": "What does the cerebellum do?",
+      "back": "Coordinates and fine-tunes movement"
+    },
+    {
+      "front": "Which cells make myelin in the central nervous system?",
+      "back": "Oligodendrocytes",
+      "note": "Schwann cells do it outside the brain and spinal cord."
+    },
+    {
+      "front": "What does fMRI measure?",
+      "back": "Blood oxygenation, an indirect sign of neural activity"
+    },
+    {
+      "front": "Which structure keeps the body's daily clock?",
+      "back": "The suprachiasmatic nucleus"
+    }
+  ]
+}

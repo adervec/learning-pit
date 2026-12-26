@@ -124,6 +124,12 @@ Other ways in:
 - **Write one** from the home screen and type cards in.
 - **Ship it with the app** — drop a file in `modules/` and list it in `modules/index.json`.
 
+A card can carry a **`model`**: a 3D shape to turn with a finger or the arrow keys, by name from
+`models.js` (solids, surfaces, knots, orbitals, crystals, molecules with coordinates from PubChem, and
+Earth, the Moon, Mars and Jupiter as globes). It can also carry a **`year`** (negative for BC) for the
+timeline. The pictures in `pics/` are all public domain or CC0; `pics/credits.json` names each one's
+author and source.
+
 A module can carry a **`level`** — `early` (3–6), `primary` (6–11), `middle` (11–14), `secondary`
 (14–18), `undergrad` (university years 1–2) or `advanced` (years 3–4). It drives the level picker on
 the home screen, and kid mode never shows the last two.
@@ -176,6 +182,9 @@ running, and never one that kid mode hides — so studying is one tap rather tha
 | **Duel** | everyone on the device (up to four) takes turns, each answer scored to whoever gave it, ending on a table of who got what |
 | **Sort** | which of two modules does this card belong to? |
 | **True or false** | a question paired with an answer that is right half the time and borrowed from another card the rest; the real answer is always shown afterwards |
+| **Memory** | turn over two at a time and pair each question with its answer |
+| **Zoom out** | name a picture from a small patch of it; the sooner, the better the grade |
+| **Timeline** | put each event in its place among the others; cards need a `year` |
 | **Find it on the map** | tap where a place is on a world map, scored by how far off you were; cards need an `at` |
 | **Point at it** | hear the word, tap the right picture — the one game a child who cannot read yet can play alone |
 | **Number pad** | tap a numeric answer in on big keys, no keyboard covering half a tablet |

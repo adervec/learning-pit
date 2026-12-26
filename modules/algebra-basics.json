@@ -1,0 +1,110 @@
+{
+  "id": "algebra-basics",
+  "title": "Algebra Basics",
+  "description": "Letters for numbers, and how to find them.",
+  "icon": "𝑥",
+  "level": "middle",
+  "tags": [
+    "maths",
+    "algebra"
+  ],
+  "cards": [
+    {
+      "front": "Solve x + 7 = 12",
+      "back": "x = 5"
+    },
+    {
+      "front": "Solve 3x = 21",
+      "back": "x = 7"
+    },
+    {
+      "front": "Solve 2x − 5 = 9",
+      "back": "x = 7"
+    },
+    {
+      "front": "Solve x/4 = 6",
+      "back": "x = 24"
+    },
+    {
+      "front": "Solve 5x + 2 = 3x + 10",
+      "back": "x = 4"
+    },
+    {
+      "front": "Collect like terms: 3a + 2b + 4a",
+      "back": "7a + 2b"
+    },
+    {
+      "front": "Expand 3(x + 4)",
+      "back": "3x + 12"
+    },
+    {
+      "front": "Expand (x + 2)(x + 3)",
+      "back": "x² + 5x + 6"
+    },
+    {
+      "front": "Factorise 6x + 9",
+      "back": "3(2x + 3)"
+    },
+    {
+      "front": "Factorise x² − 9",
+      "back": "(x + 3)(x − 3)",
+      "note": "The difference of two squares."
+    },
+    {
+      "front": "a³ × a²",
+      "back": "a⁵",
+      "note": "Add the powers."
+    },
+    {
+      "front": "a⁶ ÷ a²",
+      "back": "a⁴",
+      "note": "Subtract the powers."
+    },
+    {
+      "front": "(a²)³",
+      "back": "a⁶",
+      "note": "Multiply the powers."
+    },
+    {
+      "front": "What is a⁰, when a is not 0?",
+      "back": "1"
+    },
+    {
+      "front": "What is x⁻¹?",
+      "back": "1/x"
+    },
+    {
+      "front": "If x = −3, what is x²?",
+      "back": "9"
+    },
+    {
+      "front": "If x = 2, what is 5 − 3x?",
+      "back": "−1"
+    },
+    {
+      "front": "In y = 3x + 2, what is the slope?",
+      "back": "3"
+    },
+    {
+      "front": "In y = 3x + 2, where does the line cross the y-axis?",
+      "back": "At 2"
+    },
+    {
+      "front": "Solve x + y = 10 and x − y = 4",
+      "back": "x = 7, y = 3",
+      "note": "Add the two equations: 2x = 14."
+    },
+    {
+      "front": "What happens to < when you multiply both sides by a negative number?",
+      "back": "It turns round to >"
+    },
+    {
+      "front": "Next number: 5, 8, 11, 14, …",
+      "back": "17"
+    },
+    {
+      "front": "Formula for the nth term of 5, 8, 11, 14, …",
+      "back": "3n + 2"
+    }
+  ]
+}

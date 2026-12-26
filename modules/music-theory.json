@@ -1,0 +1,114 @@
+{
+  "id": "music-theory",
+  "title": "Music Theory",
+  "description": "Notes, keys, chords and time.",
+  "icon": "🎼",
+  "level": "secondary",
+  "tags": [
+    "music"
+  ],
+  "cards": [
+    {
+      "front": "How many semitones in an octave?",
+      "back": "12"
+    },
+    {
+      "front": "Pattern of whole and half steps in a major scale?",
+      "back": "Whole, whole, half, whole, whole, whole, half"
+    },
+    {
+      "front": "Pattern of steps in a natural minor scale?",
+      "back": "Whole, half, whole, whole, half, whole, whole"
+    },
+    {
+      "front": "Which major key has no sharps or flats?",
+      "back": "C major"
+    },
+    {
+      "front": "Which minor key has no sharps or flats?",
+      "back": "A minor",
+      "note": "The relative minor of C."
+    },
+    {
+      "front": "Which major key has one sharp?",
+      "back": "G major"
+    },
+    {
+      "front": "Which major key has one flat?",
+      "back": "F major"
+    },
+    {
+      "front": "Order of the first four sharps?",
+      "back": "F, C, G, D"
+    },
+    {
+      "front": "Lines of the treble clef, from the bottom?",
+      "back": "E, G, B, D, F"
+    },
+    {
+      "front": "Spaces of the treble clef, from the bottom?",
+      "back": "F, A, C, E"
+    },
+    {
+      "front": "Lines of the bass clef, from the bottom?",
+      "back": "G, B, D, F, A"
+    },
+    {
+      "front": "Notes in a C major chord?",
+      "back": "C, E, G"
+    },
+    {
+      "front": "What changes a major triad into a minor one?",
+      "back": "Lower the third by a semitone"
+    },
+    {
+      "front": "Notes in G7?",
+      "back": "G, B, D, F"
+    },
+    {
+      "front": "How many semitones in a perfect fifth?",
+      "back": "7"
+    },
+    {
+      "front": "How many semitones in a major third?",
+      "back": "4"
+    },
+    {
+      "front": "What does 3/4 time mean?",
+      "back": "Three quarter-note beats in a bar",
+      "note": "The time of a waltz."
+    },
+    {
+      "front": "How many quarter notes last as long as a whole note?",
+      "back": "4"
+    },
+    {
+      "front": "What does a dot after a note do?",
+      "back": "Makes it half as long again"
+    },
+    {
+      "front": "Which chords are I, IV and V in C major?",
+      "back": "C, F and G"
+    },
+    {
+      "front": "Allegro means",
+      "back": "Fast and lively"
+    },
+    {
+      "front": "Adagio means",
+      "back": "Slow"
+    },
+    {
+      "front": "Piano (p) in a score means",
+      "back": "Soft"
+    },
+    {
+      "front": "Crescendo means",
+      "back": "Getting louder"
+    },
+    {
+      "front": "Frequency of concert A?",
+      "back": "440 hertz"
+    }
+  ]
+}

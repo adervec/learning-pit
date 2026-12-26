@@ -1,0 +1,110 @@
+{
+  "id": "machine-learning",
+  "title": "Machine Learning",
+  "description": "The ideas under the models: loss, generalisation and architecture.",
+  "icon": "🤖",
+  "level": "undergrad",
+  "tags": [
+    "computing",
+    "ai",
+    "statistics"
+  ],
+  "cards": [
+    {
+      "front": "What is overfitting?",
+      "back": "Fitting noise in the training data, so new data is predicted worse"
+    },
+    {
+      "front": "What is a validation set for?",
+      "back": "Choosing models and settings without touching the test set"
+    },
+    {
+      "front": "Bias–variance decomposition of squared error?",
+      "back": "Bias² + variance + irreducible noise"
+    },
+    {
+      "front": "What does L2 regularisation do to weights?",
+      "back": "Shrinks them towards zero"
+    },
+    {
+      "front": "What does L1 regularisation tend to do that L2 does not?",
+      "back": "Set some weights to exactly zero"
+    },
+    {
+      "front": "Which loss goes with a softmax classifier?",
+      "back": "Cross-entropy"
+    },
+    {
+      "front": "Least-squares solution of linear regression?",
+      "back": "(XᵀX)⁻¹Xᵀy, when XᵀX is invertible"
+    },
+    {
+      "front": "What does gradient descent step along?",
+      "back": "The negative gradient of the loss"
+    },
+    {
+      "front": "What does backpropagation compute, and how?",
+      "back": "Gradients of the loss for every weight, by the chain rule from output to input"
+    },
+    {
+      "front": "Why do deep sigmoid networks suffer vanishing gradients?",
+      "back": "Many derivatives below 1 multiply together"
+    },
+    {
+      "front": "Precision?",
+      "back": "True positives ÷ all predicted positives"
+    },
+    {
+      "front": "Recall?",
+      "back": "True positives ÷ all actual positives"
+    },
+    {
+      "front": "What does the area under a ROC curve mean?",
+      "back": "The chance a random positive scores above a random negative"
+    },
+    {
+      "front": "What does a support vector machine maximise?",
+      "back": "The margin between the classes"
+    },
+    {
+      "front": "What does the kernel trick avoid?",
+      "back": "Computing the high-dimensional features themselves"
+    },
+    {
+      "front": "How does a random forest reduce variance?",
+      "back": "It averages many trees grown on bootstrap samples with random feature subsets"
+    },
+    {
+      "front": "How does boosting build its ensemble?",
+      "back": "One weak learner at a time, each correcting the ones before"
+    },
+    {
+      "front": "What does k-means minimise?",
+      "back": "Squared distance from each point to its cluster centre"
+    },
+    {
+      "front": "What does PCA find?",
+      "back": "Orthogonal directions of greatest variance"
+    },
+    {
+      "front": "What do convolutional layers share?",
+      "back": "The same weights at every position"
+    },
+    {
+      "front": "Why do residual connections help?",
+      "back": "Gradients can flow straight through the skip path"
+    },
+    {
+      "front": "Scaled dot-product attention?",
+      "back": "softmax(QKᵀ/√d) V"
+    },
+    {
+      "front": "Why divide by √d in attention?",
+      "back": "To keep the dot products from growing with dimension and saturating the softmax"
+    },
+    {
+      "front": "What is data leakage?",
+      "back": "Information from outside the training data slipping in, which makes results look too good"
+    }
+  ]
+}

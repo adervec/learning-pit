@@ -1,0 +1,204 @@
+{
+  "id": "world-history-timeline",
+  "title": "World History Timeline",
+  "description": "When it happened, from the Great Pyramid to Nelson Mandela's election. Made for the Timeline game.",
+  "icon": "⏳",
+  "level": "secondary",
+  "tags": [
+    "history"
+  ],
+  "cards": [
+    {
+      "front": "Great Pyramid of Giza finished",
+      "back": "About 2560 BC",
+      "note": "Built for the pharaoh Khufu.",
+      "year": -2560
+    },
+    {
+      "front": "Hammurabi's law code",
+      "back": "About 1754 BC",
+      "note": "Babylon, in what is now Iraq.",
+      "year": -1754
+    },
+    {
+      "front": "First recorded Olympic Games",
+      "back": "776 BC",
+      "note": "At Olympia, in Greece.",
+      "year": -776
+    },
+    {
+      "front": "Death of Confucius",
+      "back": "479 BC",
+      "note": "His pupils wrote down his sayings in the Analects.",
+      "year": -479
+    },
+    {
+      "front": "Death of Alexander the Great",
+      "back": "323 BC",
+      "note": "He was 32, in Babylon.",
+      "year": -323
+    },
+    {
+      "front": "Qin Shi Huang unites China",
+      "back": "221 BC",
+      "note": "The Terracotta Army was made for his tomb.",
+      "year": -221
+    },
+    {
+      "front": "Julius Caesar is assassinated",
+      "back": "44 BC",
+      "note": "On the Ides of March, 15 March.",
+      "year": -44
+    },
+    {
+      "front": "Vesuvius buries Pompeii",
+      "back": "AD 79",
+      "note": "Pliny the Younger watched and wrote about it.",
+      "year": 79
+    },
+    {
+      "front": "Fall of the Western Roman Empire",
+      "back": "476",
+      "note": "The eastern empire lasted almost another thousand years.",
+      "year": 476
+    },
+    {
+      "front": "The Hijra, Muhammad's move to Medina",
+      "back": "622",
+      "note": "Year 1 of the Islamic calendar.",
+      "year": 622
+    },
+    {
+      "front": "Charlemagne is crowned emperor",
+      "back": "800",
+      "note": "By the Pope, in Rome, on Christmas Day.",
+      "year": 800
+    },
+    {
+      "front": "Battle of Hastings",
+      "back": "1066",
+      "note": "William of Normandy takes England.",
+      "year": 1066
+    },
+    {
+      "front": "Genghis Khan unites the Mongols",
+      "back": "1206",
+      "note": "It became the largest land empire in one piece.",
+      "year": 1206
+    },
+    {
+      "front": "Magna Carta",
+      "back": "1215",
+      "note": "King John agrees that the king is under the law.",
+      "year": 1215
+    },
+    {
+      "front": "The Black Death reaches Europe",
+      "back": "1347",
+      "note": "It killed perhaps a third or more of Europe's people.",
+      "year": 1347
+    },
+    {
+      "front": "Constantinople falls to the Ottomans",
+      "back": "1453",
+      "note": "The end of the Byzantine Empire.",
+      "year": 1453
+    },
+    {
+      "front": "Columbus reaches the Americas",
+      "back": "1492",
+      "note": "He landed in the Bahamas.",
+      "year": 1492
+    },
+    {
+      "front": "Luther's Ninety-five Theses",
+      "back": "1517",
+      "note": "The start of the Reformation.",
+      "year": 1517
+    },
+    {
+      "front": "The Taj Mahal is begun",
+      "back": "About 1632",
+      "note": "Shah Jahan built it for Mumtaz Mahal.",
+      "year": 1632
+    },
+    {
+      "front": "American Declaration of Independence",
+      "back": "1776",
+      "note": "Adopted on 4 July.",
+      "year": 1776
+    },
+    {
+      "front": "The French Revolution begins",
+      "back": "1789",
+      "note": "The Bastille fell on 14 July.",
+      "year": 1789
+    },
+    {
+      "front": "Haiti becomes independent",
+      "back": "1804",
+      "note": "Founded by people who had freed themselves from slavery.",
+      "year": 1804
+    },
+    {
+      "front": "Battle of Waterloo",
+      "back": "1815",
+      "note": "Napoleon's last defeat.",
+      "year": 1815
+    },
+    {
+      "front": "Slavery is abolished across the United States",
+      "back": "1865",
+      "note": "By the Thirteenth Amendment.",
+      "year": 1865
+    },
+    {
+      "front": "New Zealand gives women the vote",
+      "back": "1893",
+      "note": "The first self-governing country to do so in national elections.",
+      "year": 1893
+    },
+    {
+      "front": "The First World War begins",
+      "back": "1914",
+      "note": "It ended in 1918.",
+      "year": 1914
+    },
+    {
+      "front": "The Russian Revolution",
+      "back": "1917",
+      "note": "The Bolsheviks took power in the second revolution of that year.",
+      "year": 1917
+    },
+    {
+      "front": "The Second World War begins in Europe",
+      "back": "1939",
+      "note": "Germany invaded Poland on 1 September.",
+      "year": 1939
+    },
+    {
+      "front": "India and Pakistan become independent",
+      "back": "1947",
+      "note": "Partition moved around 15 million people.",
+      "year": 1947
+    },
+    {
+      "front": "First person walks on the Moon",
+      "back": "1969",
+      "note": "Neil Armstrong, on 20 July.",
+      "year": 1969
+    },
+    {
+      "front": "The Berlin Wall falls",
+      "back": "1989",
+      "note": "On 9 November.",
+      "year": 1989
+    },
+    {
+      "front": "Nelson Mandela is elected president",
+      "back": "1994",
+      "note": "South Africa's first election open to all adults.",
+      "year": 1994
+    }
+  ]
+}

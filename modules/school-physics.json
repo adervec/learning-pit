@@ -1,0 +1,122 @@
+{
+  "id": "school-physics",
+  "title": "Physics Essentials",
+  "description": "Forces, energy, electricity and waves, with the units.",
+  "icon": "🧲",
+  "level": "secondary",
+  "tags": [
+    "physics",
+    "science"
+  ],
+  "cards": [
+    {
+      "front": "Speed",
+      "back": "Distance ÷ time",
+      "note": "Metres per second, m/s."
+    },
+    {
+      "front": "Acceleration",
+      "back": "Change in velocity ÷ time",
+      "note": "m/s²."
+    },
+    {
+      "front": "Newton's first law",
+      "back": "An object keeps still or keeps moving steadily unless a net force acts on it"
+    },
+    {
+      "front": "Newton's second law",
+      "back": "Force = mass × acceleration"
+    },
+    {
+      "front": "Newton's third law",
+      "back": "Every force has an equal and opposite force on the other object"
+    },
+    {
+      "front": "Weight",
+      "back": "Mass × gravitational field strength",
+      "note": "On Earth about 9.8 newtons for each kilogram."
+    },
+    {
+      "front": "Difference between mass and weight",
+      "back": "Mass is how much matter; weight is the pull of gravity on it"
+    },
+    {
+      "front": "Momentum",
+      "back": "Mass × velocity"
+    },
+    {
+      "front": "Work done",
+      "back": "Force × distance moved in the direction of the force"
+    },
+    {
+      "front": "Kinetic energy",
+      "back": "½mv²"
+    },
+    {
+      "front": "Gravitational potential energy",
+      "back": "mgh"
+    },
+    {
+      "front": "Power",
+      "back": "Energy ÷ time",
+      "note": "In watts: one joule a second."
+    },
+    {
+      "front": "Pressure",
+      "back": "Force ÷ area",
+      "note": "In pascals."
+    },
+    {
+      "front": "Density",
+      "back": "Mass ÷ volume"
+    },
+    {
+      "front": "Ohm's law",
+      "back": "Voltage = current × resistance"
+    },
+    {
+      "front": "Electrical power",
+      "back": "Voltage × current"
+    },
+    {
+      "front": "Resistances in series",
+      "back": "Add them up"
+    },
+    {
+      "front": "What is the same for every branch of a parallel circuit?",
+      "back": "The voltage"
+    },
+    {
+      "front": "Wave speed",
+      "back": "Frequency × wavelength"
+    },
+    {
+      "front": "Unit of frequency",
+      "back": "Hertz"
+    },
+    {
+      "front": "Which travels faster in air, light or sound?",
+      "back": "Light, nearly a million times faster"
+    },
+    {
+      "front": "Speed of light in a vacuum",
+      "back": "About 300,000 km a second"
+    },
+    {
+      "front": "Three ways heat travels",
+      "back": "Conduction, convection, radiation"
+    },
+    {
+      "front": "Absolute zero",
+      "back": "−273.15 °C"
+    },
+    {
+      "front": "What does half-life mean?",
+      "back": "The time for half of a radioactive sample to decay"
+    },
+    {
+      "front": "Light bends going from air into glass. What is that called?",
+      "back": "Refraction"
+    }
+  ]
+}

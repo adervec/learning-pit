@@ -24,6 +24,7 @@ Turn what we have covered into a **Learning Pit module**. Reply with only a JSON
       "note": "Optional why, shown after answering",
       "lang": "optional BCP-47 tag like fr — the app reads the cards aloud as that language",
       "at": [48.86, 2.35],
+      "year": 1789,
       "alt": ["other wordings that should count as right"],
       "options": ["optional", "plausible", "wrong answers"]
     }
@@ -51,6 +52,8 @@ Turn what we have covered into a **Learning Pit module**. Reply with only a JSON
   United States". Typing exercises accept them; without it, a right answer is marked wrong.
 - **Use `options` when the mistakes are predictable.** Three wrong answers that are the errors
   someone actually makes are worth far more than three obviously wrong ones.
+- **Give dated events a `year`**: a whole number, negative for BC. It turns on the Timeline game. The front
+  is then the event's name, and must not contain the date.
 - **Give places an `at`**: latitude, then longitude, as two numbers. It turns on the map game, where
   the front is the clue and the learner taps the spot. Leave it out for anything that is not a place.
 - **15–40 cards.** Below 15 it isn't a module; above 40 it's usually two.

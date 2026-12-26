@@ -1,0 +1,180 @@
+{
+  "id": "crystals-orbitals",
+  "title": "Crystals and Orbitals",
+  "description": "Unit cells, forms of carbon, and the shapes of atomic orbitals.",
+  "icon": "💎",
+  "level": "undergrad",
+  "tags": [
+    "chemistry",
+    "physics",
+    "3d"
+  ],
+  "cards": [
+    {
+      "front": "Name this crystal structure.",
+      "back": "Simple cubic",
+      "model": "crystal-simple-cubic",
+      "note": "1 atom per cell, 52% filled. Polonium is the only element that chooses it at ordinary conditions.",
+      "alt": [
+        "primitive cubic"
+      ]
+    },
+    {
+      "front": "Name this crystal structure.",
+      "back": "Body-centred cubic",
+      "model": "crystal-bcc",
+      "note": "2 atoms per cell, 68% filled, 8 nearest neighbours. Iron at room temperature.",
+      "alt": [
+        "bcc",
+        "body-centered cubic"
+      ]
+    },
+    {
+      "front": "Name this crystal structure.",
+      "back": "Face-centred cubic",
+      "model": "crystal-fcc",
+      "note": "4 atoms per cell, 74% filled, 12 nearest neighbours. Copper, gold, aluminium.",
+      "alt": [
+        "fcc",
+        "cubic close-packed",
+        "face-centered cubic"
+      ]
+    },
+    {
+      "front": "Name this crystal structure.",
+      "back": "Diamond cubic",
+      "model": "crystal-diamond",
+      "note": "8 atoms per cell, only 34% filled. Carbon, silicon, germanium.",
+      "alt": [
+        "diamond"
+      ]
+    },
+    {
+      "front": "Name this crystal structure.",
+      "back": "Zinc blende",
+      "model": "crystal-zincblende",
+      "note": "Diamond with two kinds of atom in turn. ZnS, GaAs.",
+      "alt": [
+        "zincblende",
+        "sphalerite"
+      ]
+    },
+    {
+      "front": "Name this crystal structure.",
+      "back": "Rock salt",
+      "model": "crystal-rock-salt",
+      "note": "NaCl: two interlocking face-centred lattices, 6:6 coordination.",
+      "alt": [
+        "sodium chloride",
+        "nacl",
+        "halite"
+      ]
+    },
+    {
+      "front": "Name this crystal structure.",
+      "back": "Caesium chloride",
+      "model": "crystal-caesium-chloride",
+      "note": "8:8 coordination. It looks body-centred, but the middle ion is a different kind, so the lattice is simple cubic.",
+      "alt": [
+        "cesium chloride",
+        "cscl"
+      ]
+    },
+    {
+      "front": "Name this crystal structure.",
+      "back": "Fluorite",
+      "model": "crystal-fluorite",
+      "note": "CaF₂: calcium 8-coordinate, fluoride 4-coordinate.",
+      "alt": [
+        "calcium fluoride",
+        "caf2"
+      ]
+    },
+    {
+      "front": "Name this crystal structure.",
+      "back": "Graphite",
+      "model": "graphite",
+      "note": "Strong flat sheets, 3.35 Å apart, held together only weakly."
+    },
+    {
+      "front": "Which form of carbon is this?",
+      "back": "Buckminsterfullerene, C₆₀",
+      "model": "buckyball",
+      "note": "Found in 1985. Its 1996 Nobel Prize went to Curl, Kroto and Smalley.",
+      "alt": [
+        "buckyball",
+        "c60",
+        "fullerene",
+        "buckminsterfullerene"
+      ]
+    },
+    {
+      "front": "Which form of carbon is this?",
+      "back": "Carbon nanotube",
+      "model": "nanotube",
+      "note": "A rolled sheet of graphene. How it is rolled decides whether it conducts like a metal.",
+      "alt": [
+        "nanotube"
+      ]
+    },
+    {
+      "front": "Which orbital has this shape?",
+      "back": "An s orbital",
+      "model": "orbital-s",
+      "note": "l = 0. No angular nodes.",
+      "alt": [
+        "s"
+      ]
+    },
+    {
+      "front": "Which orbital has this shape? The two colours are opposite signs.",
+      "back": "A p orbital",
+      "model": "orbital-p",
+      "note": "l = 1. One nodal plane through the nucleus.",
+      "alt": [
+        "p"
+      ]
+    },
+    {
+      "front": "Which orbital has this shape, two lobes and a ring?",
+      "back": "d(z²)",
+      "model": "orbital-dz2",
+      "note": "l = 2, m = 0. Its two angular nodes are cones.",
+      "alt": [
+        "dz2",
+        "dz²",
+        "d"
+      ]
+    },
+    {
+      "front": "Which kind of orbital has this four-leaf shape?",
+      "back": "A d orbital, such as d(xy)",
+      "model": "orbital-dxy",
+      "note": "l = 2. Two nodal planes.",
+      "alt": [
+        "d",
+        "dxy"
+      ]
+    },
+    {
+      "front": "Eight lobes of alternating sign: which kind of orbital?",
+      "back": "An f orbital, f(xyz)",
+      "model": "orbital-fxyz",
+      "note": "l = 3. Three nodal planes.",
+      "alt": [
+        "f",
+        "fxyz"
+      ]
+    },
+    {
+      "front": "Three angular nodes along one axis: which orbital?",
+      "back": "f(z³)",
+      "model": "orbital-fz3",
+      "note": "l = 3, m = 0.",
+      "alt": [
+        "f",
+        "fz3"
+      ]
+    }
+  ]
+}

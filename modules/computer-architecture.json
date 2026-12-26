@@ -1,0 +1,100 @@
+{
+  "id": "computer-architecture",
+  "title": "Computer Architecture",
+  "description": "Pipelines, caches and how a processor really spends its time.",
+  "icon": "🖥️",
+  "level": "undergrad",
+  "tags": [
+    "computing"
+  ],
+  "cards": [
+    {
+      "front": "The processor performance equation?",
+      "back": "Time = instructions × cycles per instruction × cycle time"
+    },
+    {
+      "front": "Amdahl's law for a fraction p sped up s times?",
+      "back": "Speedup = 1/((1 − p) + p/s)"
+    },
+    {
+      "front": "Best possible speedup if 90% of a program is parallel?",
+      "back": "10 times"
+    },
+    {
+      "front": "Classic five pipeline stages?",
+      "back": "Fetch, decode, execute, memory, write back"
+    },
+    {
+      "front": "What three kinds of hazard stall a pipeline?",
+      "back": "Structural, data, control"
+    },
+    {
+      "front": "What does forwarding do?",
+      "back": "Sends a result straight to a later instruction before it is written back"
+    },
+    {
+      "front": "Which data hazard can forwarding not fully remove in the classic pipeline?",
+      "back": "Load-use: one stall is still needed"
+    },
+    {
+      "front": "What does a branch predictor save?",
+      "back": "The cycles lost waiting to know where a branch goes"
+    },
+    {
+      "front": "Two kinds of locality caches rely on?",
+      "back": "Temporal and spatial"
+    },
+    {
+      "front": "Average memory access time?",
+      "back": "Hit time + miss rate × miss penalty"
+    },
+    {
+      "front": "The three Cs of cache misses?",
+      "back": "Compulsory, capacity, conflict"
+    },
+    {
+      "front": "What does higher associativity reduce?",
+      "back": "Conflict misses"
+    },
+    {
+      "front": "Write-back or write-through: which writes memory only on eviction?",
+      "back": "Write-back"
+    },
+    {
+      "front": "What happens on a TLB miss?",
+      "back": "The page table is walked to find the translation"
+    },
+    {
+      "front": "What does the MESI protocol keep coherent?",
+      "back": "Copies of a cache line in several cores' caches"
+    },
+    {
+      "front": "What is false sharing?",
+      "back": "Cores fighting over one cache line while using different variables in it"
+    },
+    {
+      "front": "What does register renaming remove?",
+      "back": "False dependencies: write-after-write and write-after-read"
+    },
+    {
+      "front": "What keeps out-of-order execution looking in order?",
+      "back": "The reorder buffer, which commits in program order"
+    },
+    {
+      "front": "SIMD?",
+      "back": "One instruction working on several data items at once"
+    },
+    {
+      "front": "Two's complement range of an 8-bit integer?",
+      "back": "−128 to 127"
+    },
+    {
+      "front": "Bits in an IEEE 754 double: sign, exponent, fraction?",
+      "back": "1, 11, 52"
+    },
+    {
+      "front": "Why is 0.1 + 0.2 not exactly 0.3 in binary floating point?",
+      "back": "None of them has a finite binary expansion"
+    }
+  ]
+}

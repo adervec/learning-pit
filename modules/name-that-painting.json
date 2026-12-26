@@ -1,0 +1,363 @@
+{
+  "id": "name-that-painting",
+  "title": "Name That Painting",
+  "description": "The same famous pictures, by title. Good with Zoom out.",
+  "icon": "🖼️",
+  "level": "secondary",
+  "tags": [
+    "art",
+    "pictures"
+  ],
+  "cards": [
+    {
+      "front": "What is this picture called?",
+      "back": "Mona Lisa",
+      "note": "Leonardo da Vinci, c. 1503–1506. The Louvre, Paris.",
+      "image": "pics/mona-lisa.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Lady with an Ermine",
+      "note": "Leonardo da Vinci, c. 1490. Kraków. The sitter is Cecilia Gallerani.",
+      "image": "pics/lady-with-an-ermine.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lady_with_an_Ermine_-_Leonardo_da_Vinci_(adjusted_levels).jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Starry Night",
+      "note": "Vincent van Gogh, 1889. Painted at the asylum in Saint-Rémy.",
+      "image": "pics/the-starry-night.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Sunflowers",
+      "note": "Vincent van Gogh, 1888. One of a series made to decorate Gauguin's room in Arles.",
+      "image": "pics/sunflowers.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Café Terrace at Night",
+      "note": "Vincent van Gogh, 1888. Arles, painted on the spot, at night.",
+      "image": "pics/cafe-terrace-at-night.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_(Place_du_Forum)_1888.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Girl with a Pearl Earring",
+      "note": "Johannes Vermeer, c. 1665. The Mauritshuis, The Hague. Nobody knows who she was.",
+      "image": "pics/girl-with-a-pearl-earring.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Milkmaid",
+      "note": "Johannes Vermeer, c. 1660. The Rijksmuseum, Amsterdam.",
+      "image": "pics/the-milkmaid.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Great Wave off Kanagawa",
+      "note": "Katsushika Hokusai, c. 1831. A woodblock print. The small peak in the distance is Mount Fuji.",
+      "image": "pics/the-great-wave-off-kanagawa.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Scream",
+      "note": "Edvard Munch, 1893. Oslo. Munch made several versions.",
+      "image": "pics/the-scream.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Birth of Venus",
+      "note": "Sandro Botticelli, c. 1485. The Uffizi, Florence.",
+      "image": "pics/the-birth-of-venus.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Primavera",
+      "note": "Sandro Botticelli, c. 1480. The Uffizi, Florence. The title means \"spring\".",
+      "image": "pics/primavera.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Night Watch",
+      "note": "Rembrandt, 1642. Dirt and dark varnish gave it the name: the scene is in daylight.",
+      "image": "pics/the-night-watch.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Anatomy Lesson of Dr. Nicolaes Tulp",
+      "note": "Rembrandt, 1632. The Mauritshuis, The Hague.",
+      "image": "pics/the-anatomy-lesson-of-dr-nicolaes-tulp.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Las Meninas",
+      "note": "Diego Velázquez, 1656. The painter put himself in the picture, at work on the canvas.",
+      "image": "pics/las-meninas.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Kiss",
+      "note": "Gustav Klimt, 1907–1908. Gold leaf on canvas, in Vienna.",
+      "image": "pics/the-kiss.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Portrait of Adele Bloch-Bauer I",
+      "note": "Gustav Klimt, 1907. Stolen by the Nazis and returned to her family in 2006.",
+      "image": "pics/portrait-of-adele-bloch-bauer-i.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt,_1907,_Adele_Bloch-Bauer_I,_Neue_Galerie_New_York.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Creation of Adam",
+      "note": "Michelangelo, c. 1512. A fresco on the ceiling of the Sistine Chapel.",
+      "image": "pics/the-creation-of-adam.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The School of Athens",
+      "note": "Raphael, 1509–1511. Plato points up and Aristotle reaches out, in the Vatican.",
+      "image": "pics/the-school-of-athens.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Arnolfini Portrait",
+      "note": "Jan van Eyck, 1434. Look for the painter in the round mirror at the back.",
+      "image": "pics/arnolfini-portrait.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Arnolfini_portrait_(1434).jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Garden of Earthly Delights",
+      "note": "Hieronymus Bosch, c. 1500. A three-panel painting in the Prado, Madrid.",
+      "image": "pics/the-garden-of-earthly-delights.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Garden_of_earthly_delights.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Hunters in the Snow",
+      "note": "Pieter Bruegel the Elder, 1565. One of a series on the seasons.",
+      "image": "pics/the-hunters-in-the-snow.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Tower of Babel",
+      "note": "Pieter Bruegel the Elder, 1563. Modelled partly on the Colosseum in Rome.",
+      "image": "pics/the-tower-of-babel.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Impression, Sunrise",
+      "note": "Claude Monet, 1872. A critic mocked the title, and Impressionism had its name.",
+      "image": "pics/impression-sunrise.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "A Sunday Afternoon on the Island of La Grande Jatte",
+      "note": "Georges Seurat, 1884–1886. Built from tiny dots of colour: pointillism.",
+      "image": "pics/a-sunday-afternoon-on-the-island-of-la-grande-jatte.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Bal du moulin de la Galette",
+      "note": "Pierre-Auguste Renoir, 1876. A dance garden in Montmartre, Paris.",
+      "image": "pics/bal-du-moulin-de-la-galette.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Renoir,_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette,_1876.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Luncheon of the Boating Party",
+      "note": "Pierre-Auguste Renoir, 1880–1881. The woman with the dog is Aline Charigot, whom he later married.",
+      "image": "pics/luncheon-of-the-boating-party.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Wanderer above the Sea of Fog",
+      "note": "Caspar David Friedrich, c. 1818. German Romanticism in one figure, seen from behind.",
+      "image": "pics/wanderer-above-the-sea-of-fog.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Liberty Leading the People",
+      "note": "Eugène Delacroix, 1830. It marks the July Revolution of 1830, not the revolution of 1789.",
+      "image": "pics/liberty-leading-the-people.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Raft of the Medusa",
+      "note": "Théodore Géricault, 1818–1819. Based on a real shipwreck in 1816.",
+      "image": "pics/the-raft-of-the-medusa.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Third of May 1808",
+      "note": "Francisco Goya, 1814. Napoleon's soldiers shoot people of Madrid who had risen against them.",
+      "image": "pics/the-third-of-may-1808.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Whistler's Mother",
+      "note": "James McNeill Whistler, 1871. He called it Arrangement in Grey and Black No. 1.",
+      "image": "pics/whistler-s-mother.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "American Gothic",
+      "note": "Grant Wood, 1930. The models were his sister and his dentist.",
+      "image": "pics/american-gothic.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_(1930).jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Fighting Temeraire",
+      "note": "J. M. W. Turner, 1839. A sailing warship towed to the breakers by a steam tug.",
+      "image": "pics/the-fighting-temeraire.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Rain, Steam and Speed",
+      "note": "J. M. W. Turner, 1844. A hare runs ahead of the train.",
+      "image": "pics/rain-steam-and-speed-the-great-western-railway.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rain_Steam_and_Speed_the_Great_Western_Railway.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Hay Wain",
+      "note": "John Constable, 1821. The river Stour in Suffolk.",
+      "image": "pics/the-hay-wain.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:John_Constable_-_The_Hay_Wain_(1821)_-_National_Gallery.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Card Players",
+      "note": "Paul Cézanne, 1890s. One of five versions.",
+      "image": "pics/the-card-players.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Les_Joueurs_de_cartes,_par_Paul_C%C3%A9zanne.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Mont Sainte-Victoire",
+      "note": "Paul Cézanne, c. 1890. He painted this mountain near Aix dozens of times.",
+      "image": "pics/mont-sainte-victoire.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Montagne_Saint-victoire_-_Google_Art_Project.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Dance Class",
+      "note": "Edgar Degas, 1874. More than half of his works show dancers.",
+      "image": "pics/the-dance-class.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_The_Dance_Class.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Death of Marat",
+      "note": "Jacques-Louis David, 1793. A revolutionary journalist, murdered in his bath.",
+      "image": "pics/the-death-of-marat.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Sleeping Gypsy",
+      "note": "Henri Rousseau, 1897. Self-taught, he never left France.",
+      "image": "pics/the-sleeping-gypsy.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Boh%C3%A9mienne_endormie.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Swing",
+      "note": "Jean-Honoré Fragonard, c. 1767. Rococo at its most playful.",
+      "image": "pics/the-swing.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Swing_(P430).jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Ambassadors",
+      "note": "Hans Holbein the Younger, 1533. The smear at the bottom is a skull: look from the side.",
+      "image": "pics/the-ambassadors.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Washington Crossing the Delaware",
+      "note": "Emanuel Leutze, 1851. Painted in Germany, 75 years after the event.",
+      "image": "pics/washington-crossing-the-delaware.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Washington_Crossing_the_Delaware_by_Emanuel_Leutze,_MMA-NYC,_1851.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Gleaners",
+      "note": "Jean-François Millet, 1857. Poor women gathering what the harvest left.",
+      "image": "pics/the-gleaners.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "A Bar at the Folies-Bergère",
+      "note": "Édouard Manet, 1882. The reflection in the mirror does not add up, on purpose.",
+      "image": "pics/a-bar-at-the-folies-bergere.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_(1882).jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Paris Street; Rainy Day",
+      "note": "Gustave Caillebotte, 1877. The new, wide streets of rebuilt Paris.",
+      "image": "pics/paris-street-rainy-day.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Paris_Street;_Rainy_Day_-_Google_Art_Project.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "The Calling of Saint Matthew",
+      "note": "Caravaggio, 1599–1600. The light comes from the same side as Christ's hand.",
+      "image": "pics/the-calling-of-saint-matthew.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Black Square",
+      "note": "Kazimir Malevich, 1915. Shown high in the corner of the room, where Russian homes hung an icon.",
+      "image": "pics/black-square.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kazimir_Malevich,_1915,_Black_Suprematic_Square,_oil_on_linen_canvas,_79.5_x_79.5_cm,_Tretyakov_Gallery,_Moscow.jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Where Do We Come From? What Are We? Where Are We Going?",
+      "note": "Paul Gauguin, 1897–1898. Painted in Tahiti, and read from right to left.",
+      "image": "pics/where-do-we-come-from-what-are-we-where-are-we-going.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_(1897-98).jpg"
+    },
+    {
+      "front": "What is this picture called?",
+      "back": "Woman with a Hat",
+      "note": "Henri Matisse, 1905. It helped give the Fauves, \"wild beasts\", their name.",
+      "image": "pics/woman-with-a-hat.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Matisse-Woman-with-a-Hat.jpg"
+    }
+  ]
+}

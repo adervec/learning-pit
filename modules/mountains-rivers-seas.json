@@ -1,0 +1,229 @@
+{
+  "id": "mountains-rivers-seas",
+  "title": "Mountains, Rivers and Seas",
+  "description": "The longest, highest and biggest, with a pin for each. Play it on the map.",
+  "icon": "🏔️",
+  "level": "middle",
+  "tags": [
+    "geography",
+    "places"
+  ],
+  "cards": [
+    {
+      "front": "Highest mountain in Africa",
+      "back": "Kilimanjaro",
+      "note": "Tanzania, 5,895 m.",
+      "at": [
+        -3.07,
+        37.36
+      ]
+    },
+    {
+      "front": "Highest mountain in South America",
+      "back": "Aconcagua",
+      "note": "Argentina, 6,961 m.",
+      "at": [
+        -32.65,
+        -70.01
+      ]
+    },
+    {
+      "front": "Highest mountain in North America",
+      "back": "Denali",
+      "note": "Alaska, 6,190 m.",
+      "at": [
+        63.07,
+        -151.01
+      ]
+    },
+    {
+      "front": "Highest mountain in Europe",
+      "back": "Mount Elbrus",
+      "note": "Russia, in the Caucasus, 5,642 m.",
+      "at": [
+        43.35,
+        42.44
+      ]
+    },
+    {
+      "front": "Highest mountain in Antarctica",
+      "back": "Vinson Massif",
+      "note": "4,892 m.",
+      "at": [
+        -78.53,
+        -85.62
+      ]
+    },
+    {
+      "front": "Highest mountain in Japan",
+      "back": "Mount Fuji",
+      "note": "3,776 m, a volcano.",
+      "at": [
+        35.36,
+        138.73
+      ]
+    },
+    {
+      "front": "Second-highest mountain in the world",
+      "back": "K2",
+      "note": "8,611 m, on the border of Pakistan and China.",
+      "at": [
+        35.88,
+        76.51
+      ]
+    },
+    {
+      "front": "Highest mountain in the Alps",
+      "back": "Mont Blanc",
+      "note": "About 4,806 m, on the border of France and Italy.",
+      "at": [
+        45.83,
+        6.87
+      ]
+    },
+    {
+      "front": "Active volcano on Sicily",
+      "back": "Mount Etna",
+      "note": "Europe's tallest active volcano outside the Caucasus.",
+      "at": [
+        37.75,
+        14.99
+      ]
+    },
+    {
+      "front": "The river that flows through Egypt: where does it reach the sea?",
+      "back": "The Nile Delta",
+      "note": "The Nile is usually called the world's longest river.",
+      "at": [
+        31.4,
+        30.8
+      ]
+    },
+    {
+      "front": "The river that carries the most water: where is its mouth?",
+      "back": "The mouth of the Amazon",
+      "note": "Brazil. It carries about a fifth of all river water.",
+      "at": [
+        0,
+        -50
+      ]
+    },
+    {
+      "front": "The river that flows past New Orleans: where is its delta?",
+      "back": "The Mississippi Delta",
+      "note": "Louisiana, United States.",
+      "at": [
+        29.2,
+        -89.3
+      ]
+    },
+    {
+      "front": "The longest river in Asia: where does it reach the sea?",
+      "back": "The mouth of the Yangtze, by Shanghai",
+      "note": "About 6,300 km long.",
+      "at": [
+        31.4,
+        121.9
+      ]
+    },
+    {
+      "front": "The Danube ends in which sea?",
+      "back": "The Black Sea",
+      "note": "It passes through or along ten countries.",
+      "at": [
+        43.4,
+        34.3
+      ]
+    },
+    {
+      "front": "The world's largest hot desert",
+      "back": "The Sahara",
+      "note": "About the size of the United States.",
+      "at": [
+        23.4,
+        13
+      ]
+    },
+    {
+      "front": "One of the driest deserts on Earth, in Chile",
+      "back": "The Atacama",
+      "note": "Some weather stations there have gone years without rain.",
+      "at": [
+        -23.9,
+        -69.1
+      ]
+    },
+    {
+      "front": "The desert across southern Mongolia and northern China",
+      "back": "The Gobi",
+      "note": "Winters there fall below −30 °C.",
+      "at": [
+        42.6,
+        103.4
+      ]
+    },
+    {
+      "front": "The largest lake by area, though it is called a sea",
+      "back": "The Caspian Sea",
+      "note": "Salty, and shared by five countries.",
+      "at": [
+        41.7,
+        50.7
+      ]
+    },
+    {
+      "front": "The largest lake in Africa",
+      "back": "Lake Victoria",
+      "note": "Shared by Tanzania, Uganda and Kenya.",
+      "at": [
+        -1,
+        33
+      ]
+    },
+    {
+      "front": "The largest freshwater lake by area",
+      "back": "Lake Superior",
+      "note": "Between Canada and the United States.",
+      "at": [
+        47.7,
+        -87.5
+      ]
+    },
+    {
+      "front": "The deepest place in the ocean",
+      "back": "The Challenger Deep, Mariana Trench",
+      "note": "Almost 11 km down.",
+      "at": [
+        11.37,
+        142.59
+      ]
+    },
+    {
+      "front": "The largest island",
+      "back": "Greenland",
+      "note": "Most of it is under ice.",
+      "at": [
+        72,
+        -40
+      ]
+    },
+    {
+      "front": "The large island off south-east Africa, home of lemurs",
+      "back": "Madagascar",
+      "note": "Most of its wildlife lives nowhere else.",
+      "at": [
+        -19.4,
+        46.7
+      ]
+    },
+    {
+      "front": "The narrow land that joins North and South America",
+      "back": "The Isthmus of Panama",
+      "note": "Only about 50 km wide at its narrowest.",
+      "at": [
+        9,
+        -79.6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "econometrics",
+  "title": "Statistics and Econometrics",
+  "description": "Regression, inference and what can go wrong with both.",
+  "icon": "📊",
+  "level": "advanced",
+  "tags": [
+    "statistics",
+    "economics"
+  ],
+  "cards": [
+    {
+      "front": "What does a p-value of 0.03 mean?",
+      "back": "Data this extreme would turn up 3% of the time if the null hypothesis were true"
+    },
+    {
+      "front": "Type I error?",
+      "back": "Rejecting a true null hypothesis"
+    },
+    {
+      "front": "Type II error?",
+      "back": "Failing to reject a false null hypothesis"
+    },
+    {
+      "front": "Power of a test?",
+      "back": "The probability of rejecting the null when it is false"
+    },
+    {
+      "front": "What does a 95% confidence interval promise?",
+      "back": "Intervals built this way contain the true value 95% of the time"
+    },
+    {
+      "front": "Under Gauss–Markov assumptions, what is OLS?",
+      "back": "The best linear unbiased estimator"
+    },
+    {
+      "front": "Which assumption makes OLS unbiased?",
+      "back": "The errors have mean zero given the regressors"
+    },
+    {
+      "front": "When does an omitted variable bias a coefficient?",
+      "back": "When it affects the outcome and is correlated with the included regressor"
+    },
+    {
+      "front": "What does heteroskedasticity break in OLS?",
+      "back": "The usual standard errors, not unbiasedness"
+    },
+    {
+      "front": "Fix for heteroskedasticity in the standard errors?",
+      "back": "Robust (White) standard errors"
+    },
+    {
+      "front": "What does multicollinearity do?",
+      "back": "Inflates the variance of the coefficients"
+    },
+    {
+      "front": "Two conditions for a valid instrument?",
+      "back": "Relevant to the regressor, and affects the outcome only through it"
+    },
+    {
+      "front": "What does difference-in-differences assume?",
+      "back": "Parallel trends without the treatment"
+    },
+    {
+      "front": "What does regression discontinuity compare?",
+      "back": "Units just either side of a cutoff"
+    },
+    {
+      "front": "What do fixed effects remove in panel data?",
+      "back": "Anything about each unit that does not change over time"
+    },
+    {
+      "front": "What does measurement error in a regressor do to its OLS coefficient?",
+      "back": "Pulls it towards zero (attenuation), in the classical case"
+    },
+    {
+      "front": "What is a spurious regression?",
+      "back": "Two unrelated trending series that look strongly related"
+    },
+    {
+      "front": "What does it mean for two series to be cointegrated?",
+      "back": "Each wanders, but some combination of them is stationary"
+    },
+    {
+      "front": "What does testing 20 true nulls at 5% give you on average?",
+      "back": "One false positive"
+    },
+    {
+      "front": "Bonferroni correction for m tests?",
+      "back": "Use α/m for each"
+    },
+    {
+      "front": "What does maximum likelihood choose?",
+      "back": "The parameters that make the observed data most probable"
+    },
+    {
+      "front": "Interpretation of β in ln y = α + β ln x?",
+      "back": "An elasticity: a 1% rise in x goes with about a β% rise in y"
+    }
+  ]
+}

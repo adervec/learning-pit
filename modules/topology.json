@@ -1,0 +1,106 @@
+{
+  "id": "topology",
+  "title": "Topology",
+  "description": "Open sets, compactness, connectedness and the first ideas of homotopy.",
+  "icon": "🍩",
+  "level": "advanced",
+  "tags": [
+    "maths",
+    "topology"
+  ],
+  "cards": [
+    {
+      "front": "Which three things define a topology on X?",
+      "back": "It contains ∅ and X, all unions, and finite intersections of open sets"
+    },
+    {
+      "front": "Definition of continuity in terms of open sets?",
+      "back": "The preimage of every open set is open"
+    },
+    {
+      "front": "What is a homeomorphism?",
+      "back": "A continuous bijection with a continuous inverse"
+    },
+    {
+      "front": "Example of a continuous bijection that is not a homeomorphism?",
+      "back": "[0, 2π) wrapped round the circle by t ↦ (cos t, sin t)"
+    },
+    {
+      "front": "What is a Hausdorff space?",
+      "back": "One where any two distinct points have disjoint neighbourhoods"
+    },
+    {
+      "front": "Definition of a compact space?",
+      "back": "Every open cover has a finite subcover"
+    },
+    {
+      "front": "What does Heine–Borel say about subsets of ℝⁿ?",
+      "back": "Compact exactly when closed and bounded"
+    },
+    {
+      "front": "Continuous image of a compact space?",
+      "back": "Compact"
+    },
+    {
+      "front": "A compact subset of a Hausdorff space is always what?",
+      "back": "Closed"
+    },
+    {
+      "front": "What does Tychonoff's theorem say?",
+      "back": "Any product of compact spaces is compact",
+      "note": "It is equivalent to the axiom of choice."
+    },
+    {
+      "front": "Definition of a connected space?",
+      "back": "It is not the union of two disjoint non-empty open sets"
+    },
+    {
+      "front": "Does connected imply path-connected?",
+      "back": "No: the topologist's sine curve is the standard counterexample"
+    },
+    {
+      "front": "What is the coarsest topology on a set?",
+      "back": "The indiscrete one: only ∅ and the whole set are open"
+    },
+    {
+      "front": "Is an infinite intersection of open sets always open?",
+      "back": "No. The intersection of (−1/n, 1/n) is {0}"
+    },
+    {
+      "front": "In a metric space, what is sequential compactness equivalent to?",
+      "back": "Compactness"
+    },
+    {
+      "front": "What is the fundamental group of the circle?",
+      "back": "ℤ"
+    },
+    {
+      "front": "What is the fundamental group of the torus?",
+      "back": "ℤ × ℤ"
+    },
+    {
+      "front": "What is the fundamental group of the sphere S²?",
+      "back": "Trivial"
+    },
+    {
+      "front": "What is the fundamental group of a figure eight?",
+      "back": "The free group on two generators"
+    },
+    {
+      "front": "What makes a space simply connected?",
+      "back": "It is path-connected with a trivial fundamental group"
+    },
+    {
+      "front": "Brouwer's fixed point theorem?",
+      "back": "Every continuous map of a closed ball to itself has a fixed point"
+    },
+    {
+      "front": "What tool computes the fundamental group of a union from its pieces?",
+      "back": "The Seifert–van Kampen theorem"
+    },
+    {
+      "front": "Euler characteristic of a closed orientable surface of genus g?",
+      "back": "2 − 2g"
+    }
+  ]
+}

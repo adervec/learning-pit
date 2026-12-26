@@ -1,0 +1,101 @@
+{
+  "id": "multivariable-calculus",
+  "title": "Multivariable Calculus",
+  "description": "Gradients, multiple integrals, and the big theorems of vector calculus.",
+  "icon": "∇",
+  "level": "undergrad",
+  "tags": [
+    "maths",
+    "calculus"
+  ],
+  "cards": [
+    {
+      "front": "What does the gradient ∇f point towards?",
+      "back": "The direction of steepest increase of f",
+      "note": "Its length is the rate of increase in that direction."
+    },
+    {
+      "front": "How is ∇f placed relative to a level set of f?",
+      "back": "Perpendicular to it"
+    },
+    {
+      "front": "Directional derivative of f along unit vector u?",
+      "back": "∇f · u"
+    },
+    {
+      "front": "What does Clairaut's theorem say about f_xy and f_yx?",
+      "back": "They are equal when both are continuous"
+    },
+    {
+      "front": "Tangent plane to z = f(x, y) at (a, b)?",
+      "back": "z = f(a,b) + f_x(a,b)(x − a) + f_y(a,b)(y − b)"
+    },
+    {
+      "front": "Second derivative test: what does D = f_xx f_yy − f_xy² < 0 mean at a critical point?",
+      "back": "A saddle point"
+    },
+    {
+      "front": "Second derivative test: D > 0 and f_xx > 0?",
+      "back": "A local minimum"
+    },
+    {
+      "front": "What condition do Lagrange multipliers solve for f subject to g = c?",
+      "back": "∇f = λ∇g, together with g = c",
+      "note": "At the best point the level sets of f and g are tangent."
+    },
+    {
+      "front": "What does the multiplier λ measure?",
+      "back": "How fast the best value of f changes as the constraint constant c changes",
+      "note": "Economists call it the shadow price."
+    },
+    {
+      "front": "Area element in polar coordinates?",
+      "back": "r dr dθ"
+    },
+    {
+      "front": "Volume element in spherical coordinates (φ measured from the z axis)?",
+      "back": "ρ² sin φ dρ dφ dθ"
+    },
+    {
+      "front": "Volume element in cylindrical coordinates?",
+      "back": "r dz dr dθ"
+    },
+    {
+      "front": "What corrects volume when you change variables in an integral?",
+      "back": "The absolute value of the Jacobian determinant"
+    },
+    {
+      "front": "When does Fubini's theorem let you swap the order of integration?",
+      "back": "When the function is absolutely integrable over the region"
+    },
+    {
+      "front": "What is the curl of a gradient?",
+      "back": "Zero"
+    },
+    {
+      "front": "What is the divergence of a curl?",
+      "back": "Zero"
+    },
+    {
+      "front": "Which fields have path-independent line integrals?",
+      "back": "Conservative ones, F = ∇f",
+      "note": "On a simply connected region, zero curl is enough."
+    },
+    {
+      "front": "What does Green's theorem turn a closed line integral into?",
+      "back": "A double integral of ∂Q/∂x − ∂P/∂y over the region inside"
+    },
+    {
+      "front": "What does Stokes' theorem equate?",
+      "back": "Circulation round a boundary curve and the flux of curl through the surface"
+    },
+    {
+      "front": "What does the divergence theorem equate?",
+      "back": "Outward flux through a closed surface and the integral of divergence inside"
+    },
+    {
+      "front": "Physical meaning of divergence?",
+      "back": "Net outflow per unit volume at a point"
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "id": "where-was-this-taken",
+  "title": "Where Was This Taken?",
+  "description": "A photograph, a map, and how far off you were. Made for Find it on the map.",
+  "icon": "📷",
+  "level": "middle",
+  "tags": [
+    "geography",
+    "places",
+    "pictures"
+  ],
+  "cards": [
+    {
+      "front": "Where was this picture taken?",
+      "back": "Machu Picchu, Peru",
+      "note": "An Inca estate in the Andes, about 2,430 m up.",
+      "image": "pics/machu-picchu.webp",
+      "at": [
+        -13.16,
+        -72.55
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Machu_Picchu_clouds.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Taj Mahal, India",
+      "note": "Agra, seen from across the Yamuna river.",
+      "image": "pics/taj-mahal.webp",
+      "at": [
+        27.18,
+        78.04
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:The_Taj_Mahal_viewed_from_Agra_Fort.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Pompeii, Italy",
+      "note": "The volcano behind it is Vesuvius, which buried the town in AD 79.",
+      "image": "pics/pompeii.webp",
+      "at": [
+        40.75,
+        14.49
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Pompeii_Ruins_Forum_(City_Business_Center)_%26_Mt._Vesuvius_(48440863097).jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Great Barrier Reef, Australia",
+      "note": "Photographed from the International Space Station.",
+      "image": "pics/great-barrier-reef.webp",
+      "at": [
+        -18.3,
+        147.7
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:ISS-45_StoryOfWater,_Great_Barrier_Reef,_Australia.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Eiffel Tower, France",
+      "note": "Built for the 1889 World's Fair in Paris.",
+      "image": "pics/eiffel-tower.webp",
+      "at": [
+        48.86,
+        2.29
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower,_full-view_looking_toward_the_Trocadero,_Exposition_Universal,_1900,_Paris,_France.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Niagara Falls, Canada and the United States",
+      "note": "The Horseshoe Falls is the largest of the three.",
+      "image": "pics/niagara.webp",
+      "at": [
+        43.08,
+        -79.07
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Canadian_Horseshoe_Falls_with_city_of_Niagara_Falls,_Ontario_in_background.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Giant's Causeway, Northern Ireland",
+      "note": "Lava cooled and cracked into some 40,000 columns.",
+      "image": "pics/giants-causeway.webp",
+      "at": [
+        55.24,
+        -6.51
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:The_Giant%27s_Causeway_landscape.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Mount Rushmore, United States",
+      "note": "South Dakota. Washington, Jefferson, Roosevelt and Lincoln.",
+      "image": "pics/mount-rushmore.webp",
+      "at": [
+        43.88,
+        -103.46
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_Rushmore_maintenance.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Moraine Lake, Canada",
+      "note": "Banff, Alberta. Rock dust from glaciers makes it this blue.",
+      "image": "pics/moraine-lake.webp",
+      "at": [
+        51.32,
+        -116.19
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Teotihuacan, Mexico",
+      "note": "The Pyramid of the Sun, near Mexico City.",
+      "image": "pics/teotihuacan.webp",
+      "at": [
+        19.69,
+        -98.84
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Teotihuacan_Pyramid_of_the_Sun_(15867895603).jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Hạ Long Bay, Vietnam",
+      "note": "Well over a thousand limestone islands.",
+      "image": "pics/halong-bay.webp",
+      "at": [
+        20.9,
+        107.1
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Ha_Long_bay_tourism_9.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Great Wall of China",
+      "note": "North of Beijing, most of what stands here is from the Ming dynasty.",
+      "image": "pics/great-wall.webp",
+      "at": [
+        40.44,
+        116.56
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Mount Fuji, Japan",
+      "note": "3,776 m, seen across a lake at its foot.",
+      "image": "pics/mount-fuji.webp",
+      "at": [
+        35.36,
+        138.73
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_at_sunset,_March_2025.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Yellowstone, United States",
+      "note": "Grand Prismatic Spring. The colours are heat-loving microbes.",
+      "image": "pics/yellowstone.webp",
+      "at": [
+        44.53,
+        -110.84
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:People_explore_the_boardwalks_at_Grand_Prismatic_Spring_(54642491836).jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Table Mountain, South Africa",
+      "note": "It stands over Cape Town.",
+      "image": "pics/table-mountain.webp",
+      "at": [
+        -33.96,
+        18.41
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Cape_Town_from_halfway_up_the_Table_Mountain_02.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Bagan, Myanmar",
+      "note": "More than 2,000 temples and pagodas are still standing.",
+      "image": "pics/bagan.webp",
+      "at": [
+        21.17,
+        94.86
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Temples_and_hot_air_balloons._(Unsplash).jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Monument Valley, United States",
+      "note": "On the border of Arizona and Utah, in the Navajo Nation.",
+      "image": "pics/monument-valley.webp",
+      "at": [
+        36.98,
+        -110.1
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Mittens_at_monument_valley.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Petra, Jordan",
+      "note": "The Treasury, carved into the cliff by the Nabataeans.",
+      "image": "pics/petra.webp",
+      "at": [
+        30.33,
+        35.44
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:PetraAymx.JPG"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Angkor Wat, Cambodia",
+      "note": "The largest religious monument in the world.",
+      "image": "pics/angkor-wat.webp",
+      "at": [
+        13.41,
+        103.87
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_a_Buddhist_temple_complex_in_Cambodia.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Easter Island, Chile",
+      "note": "Fifteen moai standing at Ahu Tongariki.",
+      "image": "pics/moai.webp",
+      "at": [
+        -27.13,
+        -109.28
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:The_Fifteen_(226227915).jpeg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Kilimanjaro, Tanzania",
+      "note": "5,895 m, the highest mountain in Africa.",
+      "image": "pics/kilimanjaro.webp",
+      "at": [
+        -3.07,
+        37.36
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_mountain_from_a_far.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Victoria Falls, Zambia and Zimbabwe",
+      "note": "Mosi-oa-Tunya, \"the smoke that thunders\".",
+      "image": "pics/victoria-falls.webp",
+      "at": [
+        -17.92,
+        25.86
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Victoriaf%C3%A4lle.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Grand Canyon, United States",
+      "note": "The Colorado River cut it, about 1,600 m deep.",
+      "image": "pics/grand-canyon.webp",
+      "at": [
+        36.1,
+        -112.1
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Rain_over_Grand_Canyon.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Statue of Liberty, United States",
+      "note": "New York Harbour. A gift from France, unveiled in 1886.",
+      "image": "pics/statue-of-liberty.webp",
+      "at": [
+        40.69,
+        -74.04
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Denali, United States",
+      "note": "Alaska. 6,190 m, the highest mountain in North America.",
+      "image": "pics/denali.webp",
+      "at": [
+        63.07,
+        -151.01
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Wonder_Lake_and_Denali.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Stonehenge, England",
+      "note": "Wiltshire. Raised in stages from about 3000 BC.",
+      "image": "pics/stonehenge.webp",
+      "at": [
+        51.18,
+        -1.83
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:TJDW_Stonehenge_20111107.tif"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Hagia Sophia, Turkey",
+      "note": "Istanbul. Completed in 537 as a cathedral.",
+      "image": "pics/hagia-sophia.webp",
+      "at": [
+        41.01,
+        28.98
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:The_Hagia_Sophia_Grand_Mosque,_Istanbul,_T%C3%BCrkiye_(53807697806).jpg"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "solids-3d",
+  "title": "Solids in 3D",
+  "description": "Turn each solid with a finger and name it.",
+  "icon": "🧊",
+  "level": "primary",
+  "tags": [
+    "maths",
+    "kids",
+    "shapes",
+    "3d"
+  ],
+  "cards": [
+    {
+      "front": "What is this solid?",
+      "back": "Cube",
+      "model": "cube",
+      "note": "6 square faces, 12 edges, 8 corners."
+    },
+    {
+      "front": "What is this solid?",
+      "back": "Cuboid",
+      "model": "cuboid",
+      "note": "6 rectangular faces. A cube is a special cuboid.",
+      "alt": [
+        "rectangular prism",
+        "rectangular box"
+      ]
+    },
+    {
+      "front": "What is this solid?",
+      "back": "Sphere",
+      "model": "sphere",
+      "note": "Every point on it is the same distance from the middle.",
+      "alt": [
+        "ball"
+      ]
+    },
+    {
+      "front": "What is this solid?",
+      "back": "Hemisphere",
+      "model": "hemisphere",
+      "note": "Half a sphere, with a flat round face."
+    },
+    {
+      "front": "What is this solid?",
+      "back": "Cylinder",
+      "model": "cylinder",
+      "note": "Two flat circles joined by a curved side."
+    },
+    {
+      "front": "What is this solid?",
+      "back": "Cone",
+      "model": "cone",
+      "note": "A circle at the bottom, one point at the top."
+    },
+    {
+      "front": "What is this solid?",
+      "back": "Torus",
+      "model": "torus",
+      "note": "The shape of a ring doughnut.",
+      "alt": [
+        "doughnut",
+        "donut",
+        "ring"
+      ]
+    },
+    {
+      "front": "What is this solid?",
+      "back": "Square-based pyramid",
+      "model": "square-pyramid",
+      "note": "5 faces: a square and four triangles.",
+      "alt": [
+        "square pyramid",
+        "pyramid"
+      ]
+    },
+    {
+      "front": "What is this solid?",
+      "back": "Triangular prism",
+      "model": "triangular-prism",
+      "note": "5 faces: two triangles and three rectangles."
+    },
+    {
+      "front": "What is this solid?",
+      "back": "Pentagonal prism",
+      "model": "pentagonal-prism",
+      "note": "7 faces: two pentagons and five rectangles."
+    },
+    {
+      "front": "What is this solid?",
+      "back": "Hexagonal prism",
+      "model": "hexagonal-prism",
+      "note": "8 faces. Many pencils are this shape."
+    },
+    {
+      "front": "What is this solid?",
+      "back": "Tetrahedron",
+      "model": "tetrahedron",
+      "note": "4 triangular faces. The first Platonic solid."
+    },
+    {
+      "front": "What is this solid?",
+      "back": "Octahedron",
+      "model": "octahedron",
+      "note": "8 triangular faces, 6 corners."
+    },
+    {
+      "front": "What is this solid?",
+      "back": "Dodecahedron",
+      "model": "dodecahedron",
+      "note": "12 pentagonal faces, 20 corners."
+    },
+    {
+      "front": "What is this solid?",
+      "back": "Icosahedron",
+      "model": "icosahedron",
+      "note": "20 triangular faces, 12 corners. The usual 20-sided die."
+    }
+  ]
+}

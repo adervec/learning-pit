@@ -1,0 +1,112 @@
+{
+  "id": "nature-facts",
+  "title": "Animals and Plants",
+  "description": "How living things live.",
+  "icon": "🌿",
+  "level": "primary",
+  "tags": [
+    "science",
+    "kids",
+    "nature",
+    "animals"
+  ],
+  "cards": [
+    {
+      "front": "What do we call an animal that eats only plants?",
+      "back": "A herbivore"
+    },
+    {
+      "front": "What do we call an animal that eats only meat?",
+      "back": "A carnivore"
+    },
+    {
+      "front": "What do we call an animal that eats both?",
+      "back": "An omnivore"
+    },
+    {
+      "front": "What makes an animal a mammal?",
+      "back": "It has hair and feeds its young with milk"
+    },
+    {
+      "front": "What covers a bird?",
+      "back": "Feathers"
+    },
+    {
+      "front": "How many legs does an insect have?",
+      "back": "Six"
+    },
+    {
+      "front": "How many legs does a spider have?",
+      "back": "Eight"
+    },
+    {
+      "front": "Is a whale a fish?",
+      "back": "No, it is a mammal and breathes air"
+    },
+    {
+      "front": "Is a bat a bird?",
+      "back": "No, it is a mammal"
+    },
+    {
+      "front": "What does a caterpillar turn into?",
+      "back": "A butterfly or a moth"
+    },
+    {
+      "front": "What does a tadpole turn into?",
+      "back": "A frog or a toad"
+    },
+    {
+      "front": "What is sleeping through the winter called?",
+      "back": "Hibernation"
+    },
+    {
+      "front": "What is a long journey made every year by birds called?",
+      "back": "Migration"
+    },
+    {
+      "front": "What do plants need to grow?",
+      "back": "Light, water, air and warmth"
+    },
+    {
+      "front": "Which part of a plant takes in water?",
+      "back": "The roots"
+    },
+    {
+      "front": "Which part of a plant makes food from sunlight?",
+      "back": "The leaves"
+    },
+    {
+      "front": "What does a bee carry from flower to flower?",
+      "back": "Pollen"
+    },
+    {
+      "front": "Which trees keep their leaves all year?",
+      "back": "Evergreens"
+    },
+    {
+      "front": "How can you tell the age of a cut tree?",
+      "back": "Count its rings"
+    },
+    {
+      "front": "What is the largest animal ever known?",
+      "back": "The blue whale"
+    },
+    {
+      "front": "What is the fastest land animal?",
+      "back": "The cheetah"
+    },
+    {
+      "front": "What is the tallest animal?",
+      "back": "The giraffe"
+    },
+    {
+      "front": "Which bird is the largest?",
+      "back": "The ostrich",
+      "note": "It cannot fly, but it can run at 70 km/h."
+    },
+    {
+      "front": "What do we call animals that are awake at night?",
+      "back": "Nocturnal"
+    }
+  ]
+}

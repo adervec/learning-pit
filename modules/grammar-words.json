@@ -1,0 +1,111 @@
+{
+  "id": "grammar-words",
+  "title": "Words About Words",
+  "description": "Nouns, clauses, commas and the rest.",
+  "icon": "✏️",
+  "level": "middle",
+  "tags": [
+    "language",
+    "english",
+    "words"
+  ],
+  "cards": [
+    {
+      "front": "What is a noun?",
+      "back": "A word for a person, place, thing or idea"
+    },
+    {
+      "front": "What is a verb?",
+      "back": "A word for doing or being"
+    },
+    {
+      "front": "What does an adjective describe?",
+      "back": "A noun"
+    },
+    {
+      "front": "What does an adverb describe?",
+      "back": "A verb, an adjective or another adverb"
+    },
+    {
+      "front": "What is a pronoun?",
+      "back": "A word that stands in for a noun, such as \"she\" or \"it\""
+    },
+    {
+      "front": "What does a preposition show?",
+      "back": "How things relate in place or time, such as \"under\" or \"before\""
+    },
+    {
+      "front": "What is a conjunction?",
+      "back": "A joining word, such as \"and\" or \"because\""
+    },
+    {
+      "front": "What are the three articles in English?",
+      "back": "A, an, the"
+    },
+    {
+      "front": "Find the subject: \"The cat chased the ball.\"",
+      "back": "The cat"
+    },
+    {
+      "front": "Find the object: \"The cat chased the ball.\"",
+      "back": "The ball"
+    },
+    {
+      "front": "Active or passive: \"The window was broken by Sam.\"",
+      "back": "Passive"
+    },
+    {
+      "front": "What is a main clause?",
+      "back": "One that can stand alone as a sentence"
+    },
+    {
+      "front": "What is a subordinate clause?",
+      "back": "One that needs a main clause to make sense"
+    },
+    {
+      "front": "What is wrong with \"I was late, I missed the bus.\"?",
+      "back": "A comma cannot join two sentences: use a full stop, a semicolon or \"because\""
+    },
+    {
+      "front": "Whose or who's: \"___ coat is this?\"",
+      "back": "Whose"
+    },
+    {
+      "front": "Fewer or less: \"___ cars\"",
+      "back": "Fewer",
+      "note": "Fewer for things you can count."
+    },
+    {
+      "front": "What is a synonym?",
+      "back": "A word that means nearly the same"
+    },
+    {
+      "front": "What is an antonym?",
+      "back": "A word that means the opposite"
+    },
+    {
+      "front": "What is a homophone?",
+      "back": "A word that sounds like another, such as \"sea\" and \"see\""
+    },
+    {
+      "front": "\"As brave as a lion\" is a",
+      "back": "Simile"
+    },
+    {
+      "front": "\"The classroom was a zoo\" is a",
+      "back": "Metaphor"
+    },
+    {
+      "front": "\"Buzz\" and \"splash\" are examples of",
+      "back": "Onomatopoeia"
+    },
+    {
+      "front": "\"Peter Piper picked\" is an example of",
+      "back": "Alliteration"
+    },
+    {
+      "front": "\"The wind whispered\" is an example of",
+      "back": "Personification"
+    }
+  ]
+}

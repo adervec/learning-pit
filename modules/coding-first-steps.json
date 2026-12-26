@@ -1,0 +1,115 @@
+{
+  "id": "coding-first-steps",
+  "title": "Coding: First Steps",
+  "description": "Python, one small idea at a time.",
+  "icon": "🐣",
+  "level": "middle",
+  "tags": [
+    "computing"
+  ],
+  "cards": [
+    {
+      "front": "What does print(\"hi\") do?",
+      "back": "Shows hi on the screen"
+    },
+    {
+      "front": "What is a variable?",
+      "back": "A name for a value the program remembers"
+    },
+    {
+      "front": "What does x = 5 do?",
+      "back": "Stores 5 under the name x"
+    },
+    {
+      "front": "= or ==: which one checks if two things are equal?",
+      "back": "=="
+    },
+    {
+      "front": "What is a string?",
+      "back": "Text, written inside quotes"
+    },
+    {
+      "front": "What does \"a\" + \"b\" give?",
+      "back": "\"ab\""
+    },
+    {
+      "front": "What does len(\"cat\") give?",
+      "back": "3"
+    },
+    {
+      "front": "What does 7 // 2 give in Python?",
+      "back": "3",
+      "note": "Division with the remainder thrown away."
+    },
+    {
+      "front": "What does 7 % 2 give?",
+      "back": "1",
+      "note": "The remainder."
+    },
+    {
+      "front": "What does 2 ** 3 give?",
+      "back": "8"
+    },
+    {
+      "front": "What is an integer?",
+      "back": "A whole number"
+    },
+    {
+      "front": "What does an if statement do?",
+      "back": "Runs code only when something is true"
+    },
+    {
+      "front": "What does a for loop do?",
+      "back": "Repeats code once for each item"
+    },
+    {
+      "front": "What numbers does range(3) give?",
+      "back": "0, 1, 2"
+    },
+    {
+      "front": "When does a while loop stop?",
+      "back": "When its condition is no longer true"
+    },
+    {
+      "front": "What is a function?",
+      "back": "A named piece of code you can use again"
+    },
+    {
+      "front": "What does return do?",
+      "back": "Sends a value back and ends the function"
+    },
+    {
+      "front": "What is a list?",
+      "back": "Several values in order, such as [3, 1, 2]"
+    },
+    {
+      "front": "For nums = [3, 1, 2], what is nums[0]?",
+      "back": "3",
+      "note": "Counting starts at 0."
+    },
+    {
+      "front": "What does nums.append(9) do?",
+      "back": "Adds 9 to the end of the list"
+    },
+    {
+      "front": "What is a dictionary for?",
+      "back": "Looking up a value by its key"
+    },
+    {
+      "front": "What is a bug?",
+      "back": "A mistake that makes a program go wrong"
+    },
+    {
+      "front": "What does # start in Python?",
+      "back": "A comment, which the computer ignores"
+    },
+    {
+      "front": "int(\"5\") + 1 gives",
+      "back": "6"
+    },
+    {
+      "front": "\"5\" + 1 gives",
+      "back": "An error: you cannot add text and a number"
+    }
+  ]
+}

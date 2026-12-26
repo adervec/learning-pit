@@ -1,0 +1,97 @@
+{
+  "id": "complex-analysis",
+  "title": "Complex Analysis",
+  "description": "Holomorphic functions, contour integrals and residues.",
+  "icon": "ℂ",
+  "level": "advanced",
+  "tags": [
+    "maths",
+    "analysis"
+  ],
+  "cards": [
+    {
+      "front": "What are the Cauchy–Riemann equations for f = u + iv?",
+      "back": "u_x = v_y and u_y = −v_x"
+    },
+    {
+      "front": "What does Cauchy's theorem say about ∮f dz?",
+      "back": "It is 0 when f is holomorphic on and inside the closed curve"
+    },
+    {
+      "front": "Cauchy's integral formula for f(a)?",
+      "back": "f(a) = (1/2πi) ∮ f(z)/(z − a) dz"
+    },
+    {
+      "front": "How many times is a holomorphic function differentiable?",
+      "back": "Infinitely many, and it equals its Taylor series locally"
+    },
+    {
+      "front": "What does Liouville's theorem say?",
+      "back": "A bounded entire function is constant"
+    },
+    {
+      "front": "Which theorem about polynomials follows quickly from Liouville's?",
+      "back": "The fundamental theorem of algebra"
+    },
+    {
+      "front": "Value of ∮ dz/z once anticlockwise round 0?",
+      "back": "2πi"
+    },
+    {
+      "front": "State the residue theorem.",
+      "back": "∮f dz = 2πi times the sum of the residues inside"
+    },
+    {
+      "front": "Residue of f at a simple pole a?",
+      "back": "lim (z − a) f(z) as z → a"
+    },
+    {
+      "front": "What kind of singularity has a Laurent series with infinitely many negative powers?",
+      "back": "An essential singularity"
+    },
+    {
+      "front": "What does the Casorati–Weierstrass theorem say?",
+      "back": "Near an essential singularity, f comes arbitrarily close to every complex value"
+    },
+    {
+      "front": "If f is bounded near an isolated singularity, what is it?",
+      "back": "Removable (Riemann's theorem)"
+    },
+    {
+      "front": "What does the maximum modulus principle say?",
+      "back": "A non-constant holomorphic function has no local maximum of |f| inside its domain"
+    },
+    {
+      "front": "What does the identity theorem say?",
+      "back": "Holomorphic functions agreeing on a set with a limit point in a connected domain agree everywhere on it"
+    },
+    {
+      "front": "What does the argument principle count?",
+      "back": "Zeros minus poles inside the curve, with multiplicity"
+    },
+    {
+      "front": "What does Rouché's theorem need on the curve?",
+      "back": "|f − g| < |f|; then f and g have the same number of zeros inside"
+    },
+    {
+      "front": "What does the open mapping theorem say?",
+      "back": "A non-constant holomorphic function sends open sets to open sets"
+    },
+    {
+      "front": "When is a holomorphic map conformal at a point?",
+      "back": "When its derivative there is not zero"
+    },
+    {
+      "front": "What does the Riemann mapping theorem say?",
+      "back": "Every simply connected proper open subset of ℂ is conformally equivalent to the unit disc"
+    },
+    {
+      "front": "How many points fix a Möbius transformation completely?",
+      "back": "Three: their images determine it"
+    },
+    {
+      "front": "Real part of a holomorphic function: what equation does it satisfy?",
+      "back": "Laplace's equation; it is harmonic"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "linguistics",
+  "title": "Linguistics",
+  "description": "Sounds, words, sentences and meaning.",
+  "icon": "🗣️",
+  "level": "undergrad",
+  "tags": [
+    "language",
+    "linguistics"
+  ],
+  "cards": [
+    {
+      "front": "What is a phoneme?",
+      "back": "The smallest unit of sound that can change a word's meaning"
+    },
+    {
+      "front": "What is a minimal pair?",
+      "back": "Two words that differ in one sound, such as \"bat\" and \"pat\""
+    },
+    {
+      "front": "What are allophones?",
+      "back": "Different pronunciations of one phoneme, as in the p of \"pin\" and \"spin\""
+    },
+    {
+      "front": "What is a morpheme?",
+      "back": "The smallest unit that carries meaning"
+    },
+    {
+      "front": "How many morphemes in \"unhappiness\"?",
+      "back": "Three: un-, happy, -ness"
+    },
+    {
+      "front": "Inflection or derivation: \"walk\" to \"walked\"?",
+      "back": "Inflection"
+    },
+    {
+      "front": "Inflection or derivation: \"teach\" to \"teacher\"?",
+      "back": "Derivation"
+    },
+    {
+      "front": "Three features that describe a consonant?",
+      "back": "Voicing, place and manner of articulation"
+    },
+    {
+      "front": "Describe the sound [b].",
+      "back": "Voiced bilabial stop"
+    },
+    {
+      "front": "Describe the sound [s].",
+      "back": "Voiceless alveolar fricative"
+    },
+    {
+      "front": "What is a constituent?",
+      "back": "A group of words that acts as one unit in a sentence"
+    },
+    {
+      "front": "Why is \"I saw the man with the telescope\" ambiguous?",
+      "back": "The phrase \"with the telescope\" can attach to \"saw\" or to \"man\""
+    },
+    {
+      "front": "What is recursion in syntax?",
+      "back": "Putting a phrase inside another of the same kind, without limit"
+    },
+    {
+      "front": "Most common basic word orders in the world's languages?",
+      "back": "Subject–object–verb, then subject–verb–object"
+    },
+    {
+      "front": "What is an ergative language?",
+      "back": "One that marks the subject of an intransitive verb like the object of a transitive one"
+    },
+    {
+      "front": "Semantics or pragmatics: \"Can you pass the salt?\" as a request?",
+      "back": "Pragmatics"
+    },
+    {
+      "front": "Grice's four maxims?",
+      "back": "Quantity, quality, relation, manner"
+    },
+    {
+      "front": "What does Grimm's law describe?",
+      "back": "Regular consonant shifts from Proto-Indo-European to Germanic, like p to f",
+      "note": "Latin pater, English father."
+    },
+    {
+      "front": "What is a pidgin?",
+      "back": "A simplified contact language with no native speakers"
+    },
+    {
+      "front": "What is a creole?",
+      "back": "A full language grown from a pidgin once children learn it natively"
+    },
+    {
+      "front": "What is code-switching?",
+      "back": "Moving between languages or varieties within a conversation"
+    },
+    {
+      "front": "What does the weak form of the Sapir–Whorf hypothesis claim?",
+      "back": "Language influences thought, without fixing it"
+    },
+    {
+      "front": "Which language family do Finnish and Hungarian belong to?",
+      "back": "Uralic"
+    }
+  ]
+}

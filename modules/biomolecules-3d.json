@@ -1,0 +1,120 @@
+{
+  "id": "biomolecules-3d",
+  "title": "Biomolecules in 3D",
+  "description": "Bases, messengers and medicines, by shape. Grey is carbon, white hydrogen, red oxygen, blue nitrogen, yellow sulfur.",
+  "icon": "🧬",
+  "level": "undergrad",
+  "tags": [
+    "chemistry",
+    "biology",
+    "3d"
+  ],
+  "cards": [
+    {
+      "front": "Which molecule is this?",
+      "back": "Glycine",
+      "model": "glycine",
+      "note": "The smallest amino acid, and the only one of the twenty that is not chiral."
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Alanine",
+      "model": "alanine",
+      "note": "Its side chain is a methyl group. This is the L form."
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Adenine",
+      "model": "adenine",
+      "note": "A purine: two fused rings, no oxygen. Pairs with thymine or uracil."
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Guanine",
+      "model": "guanine",
+      "note": "A purine with one oxygen. Pairs with cytosine through three hydrogen bonds."
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Cytosine",
+      "model": "cytosine",
+      "note": "A pyrimidine: one ring, one oxygen, one amino group."
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Thymine",
+      "model": "thymine",
+      "note": "A pyrimidine with a methyl group and two oxygens. RNA uses uracil instead."
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Dopamine",
+      "model": "dopamine",
+      "note": "A catecholamine: a benzene ring with two neighbouring OH groups. Made from L-DOPA."
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Serotonin",
+      "model": "serotonin",
+      "note": "5-hydroxytryptamine, made from tryptophan. Look for the indole ring.",
+      "alt": [
+        "5-ht",
+        "5-hydroxytryptamine"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Ascorbic acid (vitamin C)",
+      "model": "vitamin-c",
+      "note": "A cofactor for the enzymes that toughen collagen, which is why scurvy happens without it.",
+      "alt": [
+        "ascorbic acid",
+        "vitamin c"
+      ]
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Cholesterol",
+      "model": "cholesterol",
+      "note": "Four fused rings with a single OH at one end. The parent of the steroid hormones."
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Nicotine",
+      "model": "nicotine",
+      "note": "A pyridine ring joined to a pyrrolidine ring. Binds nicotinic acetylcholine receptors."
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Menthol",
+      "model": "menthol",
+      "note": "A cyclic terpene alcohol. It opens the cold-sensing channel TRPM8."
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Capsaicin",
+      "model": "capsaicin",
+      "note": "It opens TRPV1, the channel that senses heat, so chillies burn."
+    },
+    {
+      "front": "Which molecule is this?",
+      "back": "Penicillin G",
+      "model": "penicillin-g",
+      "note": "The strained four-membered β-lactam ring is what disables the enzyme that links bacterial cell walls.",
+      "alt": [
+        "benzylpenicillin",
+        "penicillin"
+      ]
+    },
+    {
+      "front": "What is this structure, and which way does it twist?",
+      "back": "B-DNA, a right-handed double helix",
+      "model": "dna",
+      "note": "About 10.5 base pairs a turn, with a major and a minor groove.",
+      "alt": [
+        "dna",
+        "right-handed double helix"
+      ]
+    }
+  ]
+}

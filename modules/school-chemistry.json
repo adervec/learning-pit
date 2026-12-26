@@ -1,0 +1,114 @@
+{
+  "id": "school-chemistry",
+  "title": "Chemistry Essentials",
+  "description": "Atoms, bonds, reactions and the words for them.",
+  "icon": "🧫",
+  "level": "secondary",
+  "tags": [
+    "chemistry",
+    "science"
+  ],
+  "cards": [
+    {
+      "front": "What is in the nucleus of an atom?",
+      "back": "Protons and neutrons"
+    },
+    {
+      "front": "What does the atomic number count?",
+      "back": "Protons"
+    },
+    {
+      "front": "What does the mass number count?",
+      "back": "Protons and neutrons together"
+    },
+    {
+      "front": "What are isotopes?",
+      "back": "Atoms of one element with different numbers of neutrons"
+    },
+    {
+      "front": "What holds ions together in salt?",
+      "back": "Opposite charges: an ionic bond"
+    },
+    {
+      "front": "What is a covalent bond?",
+      "back": "A shared pair of electrons"
+    },
+    {
+      "front": "Why does metal conduct electricity?",
+      "back": "Its outer electrons are free to move"
+    },
+    {
+      "front": "What do elements in one column of the periodic table share?",
+      "back": "The same number of outer electrons, so they react alike"
+    },
+    {
+      "front": "Name the gases that hardly react at all, in the last column.",
+      "back": "The noble gases"
+    },
+    {
+      "front": "pH of a neutral solution at room temperature",
+      "back": "7"
+    },
+    {
+      "front": "pH below 7 means",
+      "back": "Acidic"
+    },
+    {
+      "front": "Acid + base gives",
+      "back": "A salt and water"
+    },
+    {
+      "front": "Acid + metal gives",
+      "back": "A salt and hydrogen"
+    },
+    {
+      "front": "Acid + carbonate gives",
+      "back": "A salt, water and carbon dioxide"
+    },
+    {
+      "front": "Burning a hydrocarbon in plenty of oxygen gives",
+      "back": "Carbon dioxide and water"
+    },
+    {
+      "front": "Test for carbon dioxide",
+      "back": "It turns limewater cloudy"
+    },
+    {
+      "front": "Test for oxygen",
+      "back": "It relights a glowing splint"
+    },
+    {
+      "front": "Test for hydrogen",
+      "back": "It burns with a squeaky pop"
+    },
+    {
+      "front": "Oxidation, in terms of electrons",
+      "back": "Losing them",
+      "note": "OIL RIG: oxidation is loss, reduction is gain."
+    },
+    {
+      "front": "What does a catalyst do?",
+      "back": "Speeds up a reaction without being used up"
+    },
+    {
+      "front": "Exothermic means",
+      "back": "It gives out heat"
+    },
+    {
+      "front": "Four things that speed up a reaction",
+      "back": "Heat, concentration, surface area, a catalyst"
+    },
+    {
+      "front": "How many particles are in a mole?",
+      "back": "About 6.02 × 10²³"
+    },
+    {
+      "front": "What happens to total mass in a chemical reaction?",
+      "back": "It stays the same"
+    },
+    {
+      "front": "Solid straight to gas is called",
+      "back": "Sublimation"
+    }
+  ]
+}

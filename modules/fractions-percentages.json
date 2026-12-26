@@ -1,0 +1,111 @@
+{
+  "id": "fractions-percentages",
+  "title": "Fractions, Decimals, Percentages",
+  "description": "One amount, three ways to write it, and what to do with it.",
+  "icon": "½",
+  "level": "middle",
+  "tags": [
+    "maths",
+    "numbers"
+  ],
+  "cards": [
+    {
+      "front": "1/2 as a percentage",
+      "back": "50%"
+    },
+    {
+      "front": "1/4 as a percentage",
+      "back": "25%"
+    },
+    {
+      "front": "3/4 as a decimal",
+      "back": "0.75"
+    },
+    {
+      "front": "1/5 as a percentage",
+      "back": "20%"
+    },
+    {
+      "front": "1/8 as a decimal",
+      "back": "0.125"
+    },
+    {
+      "front": "1/3 as a decimal",
+      "back": "0.333…",
+      "note": "The 3 goes on for ever."
+    },
+    {
+      "front": "0.6 as a fraction in its lowest terms",
+      "back": "3/5"
+    },
+    {
+      "front": "35% as a fraction in its lowest terms",
+      "back": "7/20"
+    },
+    {
+      "front": "Simplify 12/18",
+      "back": "2/3",
+      "note": "Divide top and bottom by 6."
+    },
+    {
+      "front": "1/2 + 1/3",
+      "back": "5/6",
+      "note": "3/6 + 2/6."
+    },
+    {
+      "front": "3/4 − 1/6",
+      "back": "7/12",
+      "note": "9/12 − 2/12."
+    },
+    {
+      "front": "2/3 × 3/5",
+      "back": "2/5",
+      "note": "Multiply tops and bottoms: 6/15, then simplify."
+    },
+    {
+      "front": "3/4 ÷ 1/2",
+      "back": "3/2",
+      "note": "Turn the second one upside down and multiply."
+    },
+    {
+      "front": "7/4 as a mixed number",
+      "back": "1 3/4"
+    },
+    {
+      "front": "Which is larger, 3/5 or 5/8?",
+      "back": "5/8",
+      "note": "0.6 against 0.625."
+    },
+    {
+      "front": "10% of 250",
+      "back": "25"
+    },
+    {
+      "front": "15% of 80",
+      "back": "12",
+      "note": "10% is 8 and 5% is 4."
+    },
+    {
+      "front": "A 40 coat has 25% off. What does it cost?",
+      "back": "30"
+    },
+    {
+      "front": "Increase 60 by 20%",
+      "back": "72",
+      "note": "60 × 1.2."
+    },
+    {
+      "front": "18 out of 24 as a percentage",
+      "back": "75%"
+    },
+    {
+      "front": "A price goes up 10%, then down 10%. Is it back where it started?",
+      "back": "No. It ends 1% lower",
+      "note": "1.1 × 0.9 = 0.99."
+    },
+    {
+      "front": "Share 20 in the ratio 2 : 3",
+      "back": "8 and 12"
+    }
+  ]
+}

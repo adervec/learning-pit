@@ -1,0 +1,218 @@
+{
+  "id": "space-pictures",
+  "title": "Out There",
+  "description": "Planets, moons, nebulae and spacecraft, mostly in NASA photographs, and three worlds to turn by hand.",
+  "icon": "🔭",
+  "level": "primary",
+  "tags": [
+    "space",
+    "kids",
+    "science",
+    "pictures"
+  ],
+  "cards": [
+    {
+      "front": "What is this?",
+      "back": "Mercury",
+      "note": "The smallest planet and the closest to the Sun. A year there lasts 88 days.",
+      "image": "pics/mercury.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg"
+    },
+    {
+      "front": "What is this?",
+      "back": "Venus",
+      "note": "The hottest planet, at about 465 °C under thick cloud.",
+      "image": "pics/venus.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Venus_Mariner_10_true_color.png"
+    },
+    {
+      "front": "What is this?",
+      "back": "Jupiter",
+      "note": "The biggest planet. The Great Red Spot is a storm wider than the Earth.",
+      "image": "pics/jupiter.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png"
+    },
+    {
+      "front": "What is this?",
+      "back": "Saturn",
+      "note": "Its rings are mostly water ice, and very thin for their width.",
+      "image": "pics/saturn.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png"
+    },
+    {
+      "front": "What is this?",
+      "back": "Uranus",
+      "note": "It rolls round the Sun on its side.",
+      "image": "pics/uranus.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png"
+    },
+    {
+      "front": "What is this?",
+      "back": "Neptune",
+      "note": "The farthest planet, found in 1846 by mathematics before anyone saw it.",
+      "image": "pics/neptune.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png"
+    },
+    {
+      "front": "What is this?",
+      "back": "Pluto",
+      "note": "A dwarf planet. New Horizons photographed its heart-shaped plain in 2015.",
+      "image": "pics/pluto.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.png"
+    },
+    {
+      "front": "What is this?",
+      "back": "Io",
+      "note": "A moon of Jupiter, and the most volcanic place in the solar system.",
+      "image": "pics/io.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Io_highest_resolution_natural_color.png"
+    },
+    {
+      "front": "What is this?",
+      "back": "Enceladus",
+      "note": "An icy moon of Saturn that sprays water into space from an ocean below.",
+      "image": "pics/enceladus.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:PIA17202_-_Approaching_Enceladus.jpg"
+    },
+    {
+      "front": "What is this?",
+      "back": "Phobos",
+      "note": "The larger moon of Mars, about 22 km across.",
+      "image": "pics/phobos.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Phobos_colour_2008.jpg"
+    },
+    {
+      "front": "What is this?",
+      "back": "The asteroid Eros",
+      "note": "In 2001 a spacecraft landed on it, the first landing on an asteroid.",
+      "image": "pics/433-eros.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Eros_-_PIA02923_(color).jpg"
+    },
+    {
+      "front": "What is this?",
+      "back": "Crab Nebula",
+      "note": "What is left of a supernova people saw in 1054.",
+      "image": "pics/crab-nebula.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg"
+    },
+    {
+      "front": "What is this?",
+      "back": "Pillars of Creation",
+      "note": "Gas and dust in the Eagle Nebula, where stars are forming.",
+      "image": "pics/pillars-of-creation.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Eagle_nebula_pillars.jpg"
+    },
+    {
+      "front": "What is this?",
+      "back": "Whirlpool Galaxy",
+      "note": "A spiral galaxy pulling on a smaller neighbour.",
+      "image": "pics/whirlpool-galaxy.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Messier51_sRGB.jpg"
+    },
+    {
+      "front": "What is this?",
+      "back": "Orion Nebula",
+      "note": "A nursery of stars you can see without a telescope, in Orion's sword.",
+      "image": "pics/orion-nebula.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg"
+    },
+    {
+      "front": "What is this?",
+      "back": "Helix Nebula",
+      "note": "Gas thrown off by a dying star like the Sun.",
+      "image": "pics/helix-nebula.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:NGC7293_(2004).jpg"
+    },
+    {
+      "front": "What is this?",
+      "back": "Hubble Ultra-Deep Field",
+      "note": "About 10,000 galaxies in a patch of sky a tenth as wide as the Moon.",
+      "image": "pics/hubble-ultra-deep-field.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field_high_rez_edit1.jpg"
+    },
+    {
+      "front": "What is this?",
+      "back": "International Space Station",
+      "note": "People have lived on it without a break since November 2000.",
+      "image": "pics/international-space-station.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg"
+    },
+    {
+      "front": "What is this?",
+      "back": "Hubble Space Telescope",
+      "note": "In orbit since 1990.",
+      "image": "pics/hubble-space-telescope.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up_2.jpg"
+    },
+    {
+      "front": "What is this?",
+      "back": "James Webb Space Telescope",
+      "note": "It sees infrared light, from about 1.5 million km away.",
+      "image": "pics/james-webb-space-telescope.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:JWST_spacecraft_model_3.png"
+    },
+    {
+      "front": "What is this?",
+      "back": "Curiosity",
+      "note": "A Mars rover, on the planet since 2012. It took this picture of itself.",
+      "image": "pics/curiosity.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg"
+    },
+    {
+      "front": "What is this?",
+      "back": "Buzz Aldrin on the Moon",
+      "note": "July 1969. Neil Armstrong took the picture and can be seen in the visor.",
+      "image": "pics/apollo-11.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon,_AS11-40-5903_(cropped).jpg"
+    },
+    {
+      "front": "What is this?",
+      "back": "Saturn V rocket",
+      "note": "The rocket that carried people to the Moon. This one is launching Apollo 11.",
+      "image": "pics/saturn-v.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Apollo_11_Launch_-_GPN-2000-000630.jpg"
+    },
+    {
+      "front": "What is this?",
+      "back": "Space Shuttle",
+      "note": "It flew 135 missions between 1981 and 2011.",
+      "image": "pics/space-shuttle.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:STS120LaunchHiRes-edit1.jpg"
+    },
+    {
+      "front": "What is this?",
+      "back": "Voyager",
+      "note": "Two Voyagers left in 1977, and both have now crossed into interstellar space.",
+      "image": "pics/voyager-1.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_model.png"
+    },
+    {
+      "front": "What is this?",
+      "back": "Aurora",
+      "note": "Particles from the Sun make gases high in the air glow.",
+      "image": "pics/aurora.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg"
+    },
+    {
+      "front": "Turn this world. Which is it?",
+      "back": "Earth",
+      "note": "Turn it: the Pacific alone covers about a third of the globe.",
+      "model": "globe-earth",
+      "source": "https://svs.gsfc.nasa.gov/2915"
+    },
+    {
+      "front": "Turn this world. Which is it?",
+      "back": "The Moon",
+      "note": "Turn it to the far side, which has far fewer dark plains.",
+      "model": "globe-moon",
+      "source": "https://svs.gsfc.nasa.gov/4720"
+    },
+    {
+      "front": "Turn this world. Which is it?",
+      "back": "Mars",
+      "note": "Find Valles Marineris, a canyon about 4,000 km long.",
+      "model": "globe-mars",
+      "source": "https://astrogeology.usgs.gov/search/map/mars_viking_colorized_global_mosaic_232m"
+    }
+  ]
+}

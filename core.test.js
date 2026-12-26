@@ -1,6 +1,6 @@
 // node core.test.js  — fails loudly if the scheduling / merge / validation logic breaks.
 import assert from 'node:assert/strict';
-import { DAY, LEECH_AT, STICKERS, stickersFor, stickerEarned, auditModule, bestTime, bumpStreak, cardKey, cloze, counts, dayStr, deadlinePlan, decoys, distractors, dueAcross, duplicatesAcross, weeklyTotals, esc, examScore, examSet, fmt, forecast, growPrompt, hash, ident, judgeTyped, newCards, keyPoints, coverage, letterTiles, levenshtein, mergeConfusions, mergeState, minutesFor, pace, parseImport, pickSession, rankFor, schedule, reminderIcs, sharpenPrompt, slowAfter, spreadDue, tagTotals, spellable, starred, toMarkdown, troubleSpots, validateModule, distanceKm, placePoints, placeGrade, LEVELS, kidSafe, atLevel, weekSummary, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
+import { DAY, LEECH_AT, STICKERS, stickersFor, stickerEarned, auditModule, bestTime, bumpStreak, cardKey, cloze, counts, dayStr, deadlinePlan, decoys, distractors, dueAcross, duplicatesAcross, weeklyTotals, esc, examScore, examSet, fmt, forecast, growPrompt, hash, ident, judgeTyped, newCards, keyPoints, coverage, letterTiles, levenshtein, mergeConfusions, mergeState, minutesFor, pace, parseImport, pickSession, rankFor, schedule, reminderIcs, sharpenPrompt, slowAfter, spreadDue, tagTotals, spellable, starred, toMarkdown, troubleSpots, validateModule, distanceKm, placePoints, lineFits, placeGrade, LEVELS, kidSafe, atLevel, weekSummary, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
 
 const T = 1_700_000_000_000;
 const cards = Array.from({ length: 10 }, (_, i) => ({ front: `q${i}`, back: `a${i}` }));
@@ -1103,6 +1103,38 @@ assert.equal(listItems({ front: 'Repeat', back: 'a; b; a' }), null, 'repeated it
   const at = v => validateModule({ title: 'P', cards: [{ front: 'q', back: 'a', at: v }] }).cards[0].at;
   assert.deepEqual(at([48.86, 2.35]), [48.86, 2.35]);
   for (const bad of [[91, 0], [0, 181], ['1', 2], [1], 'x', [NaN, 0]]) assert.equal(at(bad), undefined, 'a bad place is dropped');
+}
+
+// --- timeline, 3D models and bundled pictures: what a card may carry, and what ships ---
+{
+  assert.ok(lineFits([], 0, 5) && lineFits([1, 9], 1, 5) && lineFits([1, 9], 2, 9), 'the right gap, ties either side');
+  assert.ok(!lineFits([1, 9], 0, 5) && !lineFits([1, 9], 2, 5) && !lineFits([-500, 100], 0, -44), 'and the wrong ones, BC too');
+  const card = c => validateModule({ title: 'P', cards: [{ front: 'q', back: 'a', ...c }] }).cards[0];
+  assert.equal(card({ year: -44 }).year, -44);
+  for (const year of [0, 1.5, '1066', 1e6, NaN]) assert.equal(card({ year }).year, undefined, 'a bad year is dropped');
+  assert.equal(card({ image: 'pics/mona-lisa.webp' }).image, 'pics/mona-lisa.webp');
+  for (const image of ['pics/../app.js', '/pics/a.webp', 'pics/a.svg', 'javascript:x', 'pics/A.webp?x']) assert.equal(card({ image }).image, undefined, 'only our own pictures by path');
+  assert.equal(card({ model: '"><b>' }).model, undefined, 'a model is a plain name');
+  assert.notEqual(cardKey('m', { front: 'What?', model: 'cube' }), cardKey('m', { front: 'What?', model: 'cone' }), 'the model is part of the question');
+  assert.equal(cardKey('m', { front: 'q', back: 'a' }), 'm:' + hash('q'), 'and a plain card keeps the key it always had');
+  const { MODELS, buildModel } = await import('./models.js');
+  for (const n of MODELS) {
+    const m = buildModel(n), all = [...m.balls.map(b => b.p), ...m.faces.flatMap(f => f.p)].flat();
+    assert.ok(m.globe || (all.length && all.every(x => Math.abs(x) <= 1.001)), n + ' is drawn inside its canvas');
+  }
+  assert.deepEqual(['cube', 'dodecahedron', 'truncated-icosahedron'].map(n => buildModel(n).faces.length), [6, 12, 32]);
+  const ball = buildModel('buckyball');
+  assert.deepEqual([ball.balls.length, ball.sticks.length], [60, 90], 'C60 has sixty atoms and ninety bonds');
+  assert.equal(buildModel('no-such-thing'), null);
+  const { readFileSync, readdirSync, existsSync } = await import('node:fs');
+  const at = p => new URL('./' + p, import.meta.url), json = p => JSON.parse(readFileSync(at(p), 'utf8'));
+  const credits = json('pics/credits.json'), files = readdirSync(at('pics')).filter(f => f.endsWith('.webp'));
+  assert.deepEqual(files.filter(f => !/^(public domain|pd|cc0|no restrictions)/i.test(credits[f]?.licence || '')), [], 'every picture is credited, and free');
+  assert.deepEqual(Object.keys(credits).filter(f => !files.includes(f)), [], 'and every credit has its picture');
+  for (const f of json('modules/index.json').modules) for (const c of json('modules/' + f).cards) {
+    if (c.model) assert.ok(MODELS.includes(c.model), `${f}: ${c.model} is a model`);
+    if (/^pics/.test(c.image || '')) assert.ok(existsSync(at(c.image)), `${f}: ${c.image} is there`);
+  }
 }
 
 console.log('core.js ok');

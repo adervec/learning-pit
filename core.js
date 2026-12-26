@@ -16,7 +16,8 @@ export function cardKey(moduleId, card) {
   // Picture cards often share their wording ("What is this?"), so the image is part of the
   // identity. Cards without one keep exactly the key they had before pictures existed.
   // The separator is a NUL: no real card text contains one, so no two cards can collide.
-  const identity = card.image ? card.front + '\0' + card.image : card.front;
+  const look = card.image || card.model;
+  const identity = look ? card.front + '\0' + look : card.front;
   return (card.mid || moduleId) + ':' + (card.id || hash(identity));
 }
 
@@ -733,7 +734,7 @@ export function growPrompt(m, want = 20, maxListed = 200) {
 }
 
 /** What makes two cards the same question. The picture is part of the question. */
-export const ident = c => String(c.front).toLowerCase().replace(/\s+/g, ' ').trim() + '\0' + (c.image || '');
+export const ident = c => String(c.front).toLowerCase().replace(/\s+/g, ' ').trim() + '\0' + (c.image || c.model || '');
 
 /** Cards in a re-fetched module that are not already in the copy being held. */
 export function newCards(have, fetched) {
@@ -759,6 +760,10 @@ export const placePoints = km => Math.round(5000 * Math.exp(-km / 2000));
 // ponytail: one tolerance for everywhere. A country the size of Russia could use a wider one per card.
 export const placeGrade = (km, kid = false) => km <= 250 ? 'easy' : km <= (kid ? 2000 : 1000) ? 'good' : 'again';
 
+/** Whether a year belongs in this gap of a line already in order. Equal years go either side. */
+export const lineFits = (years, gap, year) =>
+  (gap === 0 || years[gap - 1] <= year) && (gap === years.length || years[gap] >= year);
+
 export function validateModule(m) {
   if (!m || typeof m !== 'object' || Array.isArray(m)) throw new Error('module must be an object');
   const name = str(m.id, 64) || str(m.title, 64);
@@ -783,9 +788,13 @@ export function validateModule(m) {
     const src = str(c.source ?? c.url ?? c.link, 500);
     if (/^https?:\/\//i.test(src)) out.source = src;
     // A picture on the front, for learners who cannot read the question yet. Only inline
-    // data URIs and http(s) — never javascript: or anything else that could execute.
+    // data URIs, http(s) and the app's own pics/ folder — never javascript: or anything else that could execute.
     const img = str(c.image ?? c.img ?? c.picture, 400000);
-    if (/^(data:image\/(png|jpe?g|webp|gif|avif);base64,|https?:\/\/)/i.test(img)) out.image = img;
+    if (/^(data:image\/(png|jpe?g|webp|gif|avif);base64,|https?:\/\/)/i.test(img) || /^pics\/[a-z0-9-]+\.webp$/.test(img)) out.image = img;
+    // A 3D model by name (models.js). A name it does not know simply draws nothing.
+    if (/^[a-z0-9-]{1,40}$/.test(str(c.model, 41))) out.model = str(c.model, 41);
+    // When it happened, for the timeline game: a whole year, negative for BC.
+    if (Number.isInteger(c.year) && c.year && Math.abs(c.year) <= 10000) out.year = c.year;
     // Where on Earth the answer is, [latitude, longitude], for the map game.
     if (Array.isArray(c.at) && c.at.length === 2 && c.at.every(Number.isFinite)
       && Math.abs(c.at[0]) <= 90 && Math.abs(c.at[1]) <= 180) out.at = [c.at[0], c.at[1]];

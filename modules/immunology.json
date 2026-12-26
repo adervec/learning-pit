@@ -1,0 +1,105 @@
+{
+  "id": "immunology",
+  "title": "Immunology",
+  "description": "How the body tells self from other, and what it does next.",
+  "icon": "🛡️",
+  "level": "advanced",
+  "tags": [
+    "biology",
+    "medicine"
+  ],
+  "cards": [
+    {
+      "front": "Two broad arms of the immune system?",
+      "back": "Innate and adaptive"
+    },
+    {
+      "front": "What do Toll-like receptors recognise?",
+      "back": "Molecular patterns shared by many microbes"
+    },
+    {
+      "front": "Which cells link innate to adaptive immunity by presenting antigen to naive T cells?",
+      "back": "Dendritic cells"
+    },
+    {
+      "front": "Which MHC class do almost all nucleated cells carry?",
+      "back": "Class I"
+    },
+    {
+      "front": "Which T cells recognise antigen on MHC class I?",
+      "back": "CD8⁺ T cells"
+    },
+    {
+      "front": "Which T cells recognise antigen on MHC class II?",
+      "back": "CD4⁺ T cells"
+    },
+    {
+      "front": "Two signals a naive T cell needs?",
+      "back": "Antigen on MHC, and co-stimulation such as CD28 with B7"
+    },
+    {
+      "front": "What happens to a T cell given signal one without signal two?",
+      "back": "Anergy: it stops responding"
+    },
+    {
+      "front": "How can so few genes make so many antibodies?",
+      "back": "V(D)J recombination joins gene segments at random"
+    },
+    {
+      "front": "Which enzymes start V(D)J recombination?",
+      "back": "RAG1 and RAG2"
+    },
+    {
+      "front": "What is somatic hypermutation?",
+      "back": "Mutation of antibody genes in germinal centres, followed by selection for better binding"
+    },
+    {
+      "front": "Which enzyme drives class switching and hypermutation?",
+      "back": "AID (activation-induced cytidine deaminase)"
+    },
+    {
+      "front": "Which antibody class comes first in a primary response?",
+      "back": "IgM"
+    },
+    {
+      "front": "Which antibody crosses the placenta?",
+      "back": "IgG"
+    },
+    {
+      "front": "Which antibody guards mucous surfaces?",
+      "back": "IgA"
+    },
+    {
+      "front": "Which antibody drives allergy?",
+      "back": "IgE"
+    },
+    {
+      "front": "What removes strongly self-reactive T cells in the thymus?",
+      "back": "Negative selection"
+    },
+    {
+      "front": "Which transcription factor marks regulatory T cells?",
+      "back": "FOXP3"
+    },
+    {
+      "front": "How do NK cells spot some infected cells?",
+      "back": "Their MHC class I is missing or reduced"
+    },
+    {
+      "front": "What does the membrane attack complex do?",
+      "back": "Punches pores in target membranes; it is made of complement C5b to C9"
+    },
+    {
+      "front": "What do checkpoint inhibitors such as anti-PD-1 do?",
+      "back": "Release a brake on T cells so they can attack tumours"
+    },
+    {
+      "front": "Why is a second response faster and stronger?",
+      "back": "Memory B and T cells"
+    },
+    {
+      "front": "Which cells does HIV mainly destroy?",
+      "back": "CD4⁺ T cells"
+    }
+  ]
+}

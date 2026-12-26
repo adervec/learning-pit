@@ -1,0 +1,103 @@
+{
+  "id": "differential-equations",
+  "title": "Differential Equations",
+  "description": "Solving, classifying and reading differential equations.",
+  "icon": "📉",
+  "level": "undergrad",
+  "tags": [
+    "maths",
+    "calculus"
+  ],
+  "cards": [
+    {
+      "front": "What is the integrating factor for y′ + p(x)y = q(x)?",
+      "back": "e^(∫p dx)"
+    },
+    {
+      "front": "General solution of y′ = ky?",
+      "back": "y = Ce^(kx)"
+    },
+    {
+      "front": "What makes a first-order equation separable?",
+      "back": "It can be written as g(y) dy = f(x) dx"
+    },
+    {
+      "front": "When is M dx + N dy = 0 exact?",
+      "back": "When ∂M/∂y = ∂N/∂x",
+      "note": "On a simply connected region."
+    },
+    {
+      "front": "What does Picard–Lindelöf need for a unique solution of y′ = f(t, y)?",
+      "back": "f continuous in t and Lipschitz in y"
+    },
+    {
+      "front": "Why does y′ = 3y^(2/3), y(0) = 0 have more than one solution?",
+      "back": "The right side is not Lipschitz at y = 0",
+      "note": "Both y = 0 and y = x³ work."
+    },
+    {
+      "front": "Real distinct roots r₁, r₂ of the characteristic equation: general solution?",
+      "back": "C₁e^(r₁x) + C₂e^(r₂x)"
+    },
+    {
+      "front": "Repeated root r of the characteristic equation: general solution?",
+      "back": "(C₁ + C₂x)e^(rx)"
+    },
+    {
+      "front": "Complex roots a ± bi: general solution?",
+      "back": "e^(ax)(C₁ cos bx + C₂ sin bx)"
+    },
+    {
+      "front": "What does a nonzero Wronskian show about two solutions?",
+      "back": "They are linearly independent"
+    },
+    {
+      "front": "Damped oscillator my″ + cy′ + ky = 0: when is it critically damped?",
+      "back": "c² = 4mk"
+    },
+    {
+      "front": "What happens to an undamped oscillator driven at its natural frequency?",
+      "back": "Resonance: the amplitude grows linearly in time"
+    },
+    {
+      "front": "Which method finds a particular solution for any continuous right-hand side?",
+      "back": "Variation of parameters"
+    },
+    {
+      "front": "Laplace transform of y′?",
+      "back": "sY(s) − y(0)"
+    },
+    {
+      "front": "Laplace transform of e^(at)?",
+      "back": "1/(s − a), for s > a"
+    },
+    {
+      "front": "Linear system x′ = Ax: when is the origin asymptotically stable?",
+      "back": "When every eigenvalue of A has negative real part"
+    },
+    {
+      "front": "Eigenvalues of A real with opposite signs: what is the origin?",
+      "back": "A saddle"
+    },
+    {
+      "front": "Purely imaginary eigenvalues of a 2×2 real A: what do trajectories look like?",
+      "back": "Closed ellipses round a centre"
+    },
+    {
+      "front": "Classify u_t = k u_xx.",
+      "back": "Parabolic: the heat equation"
+    },
+    {
+      "front": "Classify u_tt = c² u_xx.",
+      "back": "Hyperbolic: the wave equation"
+    },
+    {
+      "front": "Classify u_xx + u_yy = 0.",
+      "back": "Elliptic: Laplace's equation"
+    },
+    {
+      "front": "What is d'Alembert's solution of the wave equation on a line?",
+      "back": "u = F(x − ct) + G(x + ct)"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "thermodynamics",
+  "title": "Thermodynamics and Statistical Mechanics",
+  "description": "Heat, entropy, and counting states.",
+  "icon": "🔥",
+  "level": "undergrad",
+  "tags": [
+    "physics",
+    "chemistry"
+  ],
+  "cards": [
+    {
+      "front": "Zeroth law of thermodynamics?",
+      "back": "Two systems each in thermal equilibrium with a third are in equilibrium with each other"
+    },
+    {
+      "front": "First law, with W the work done by the system?",
+      "back": "ΔU = Q − W"
+    },
+    {
+      "front": "Second law in terms of entropy?",
+      "back": "The entropy of an isolated system never decreases"
+    },
+    {
+      "front": "Third law?",
+      "back": "The entropy of a perfect crystal goes to zero as T goes to 0 K"
+    },
+    {
+      "front": "Entropy change for reversible heat flow?",
+      "back": "dS = δQ/T"
+    },
+    {
+      "front": "Maximum efficiency of a heat engine between T_h and T_c?",
+      "back": "1 − T_c/T_h"
+    },
+    {
+      "front": "The four steps of a Carnot cycle?",
+      "back": "Isothermal expansion, adiabatic expansion, isothermal compression, adiabatic compression"
+    },
+    {
+      "front": "Work done by an ideal gas expanding isothermally from V₁ to V₂?",
+      "back": "nRT ln(V₂/V₁)"
+    },
+    {
+      "front": "What stays constant in a reversible adiabatic change of an ideal gas?",
+      "back": "PV^γ"
+    },
+    {
+      "front": "C_p − C_v for one mole of ideal gas?",
+      "back": "R"
+    },
+    {
+      "front": "Definition of Helmholtz free energy?",
+      "back": "F = U − TS"
+    },
+    {
+      "front": "Definition of Gibbs free energy?",
+      "back": "G = H − TS"
+    },
+    {
+      "front": "Which potential is lowest at equilibrium at constant T and P?",
+      "back": "Gibbs free energy"
+    },
+    {
+      "front": "Boltzmann's entropy formula?",
+      "back": "S = k ln W"
+    },
+    {
+      "front": "Probability of a state of energy E at temperature T?",
+      "back": "Proportional to e^(−E/kT)"
+    },
+    {
+      "front": "How do you get F from the partition function Z?",
+      "back": "F = −kT ln Z"
+    },
+    {
+      "front": "What does equipartition give each quadratic degree of freedom?",
+      "back": "½kT on average"
+    },
+    {
+      "front": "Mean kinetic energy of a gas molecule moving in three dimensions?",
+      "back": "(3/2)kT"
+    },
+    {
+      "front": "How does black-body power depend on temperature?",
+      "back": "As T⁴ (Stefan–Boltzmann)"
+    },
+    {
+      "front": "What does Wien's law relate?",
+      "back": "Peak wavelength × T is constant"
+    },
+    {
+      "front": "Which statistics do identical particles with half-integer spin follow?",
+      "back": "Fermi–Dirac"
+    },
+    {
+      "front": "Which relation gives the slope of a phase boundary?",
+      "back": "Clausius–Clapeyron: dP/dT = L/(TΔV)"
+    }
+  ]
+}

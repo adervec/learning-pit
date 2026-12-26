@@ -1,0 +1,106 @@
+{
+  "id": "school-biology",
+  "title": "Biology Essentials",
+  "description": "Cells, bodies, plants and the living world.",
+  "icon": "🌱",
+  "level": "secondary",
+  "tags": [
+    "biology",
+    "science"
+  ],
+  "cards": [
+    {
+      "front": "Which part of a cell holds the DNA?",
+      "back": "The nucleus"
+    },
+    {
+      "front": "Where does most of a cell's energy release happen?",
+      "back": "The mitochondria"
+    },
+    {
+      "front": "What do plant cells have that animal cells do not?",
+      "back": "A cell wall, chloroplasts and a large vacuole"
+    },
+    {
+      "front": "Photosynthesis in words",
+      "back": "Carbon dioxide + water → glucose + oxygen, using light"
+    },
+    {
+      "front": "Aerobic respiration in words",
+      "back": "Glucose + oxygen → carbon dioxide + water, releasing energy"
+    },
+    {
+      "front": "What is osmosis?",
+      "back": "Water moving through a membrane towards the more concentrated solution"
+    },
+    {
+      "front": "What is an enzyme?",
+      "back": "A protein that speeds up a reaction in living things"
+    },
+    {
+      "front": "What happens to an enzyme that gets too hot?",
+      "back": "It loses its shape and stops working"
+    },
+    {
+      "front": "What do red blood cells carry?",
+      "back": "Oxygen, bound to haemoglobin"
+    },
+    {
+      "front": "Which vessels carry blood away from the heart?",
+      "back": "Arteries"
+    },
+    {
+      "front": "Where in the lungs does gas exchange happen?",
+      "back": "The alveoli"
+    },
+    {
+      "front": "Where is most food absorbed?",
+      "back": "The small intestine"
+    },
+    {
+      "front": "Which hormone lowers blood sugar?",
+      "back": "Insulin"
+    },
+    {
+      "front": "Why do antibiotics not cure a cold?",
+      "back": "Colds are caused by viruses, and antibiotics act on bacteria"
+    },
+    {
+      "front": "What does mitosis make?",
+      "back": "Two identical cells"
+    },
+    {
+      "front": "What does meiosis make?",
+      "back": "Four different cells, each with half the chromosomes"
+    },
+    {
+      "front": "How many chromosomes are in most human cells?",
+      "back": "46"
+    },
+    {
+      "front": "Natural selection in one line",
+      "back": "Those best suited to a place leave more young, so their traits spread"
+    },
+    {
+      "front": "What do decomposers do?",
+      "back": "Break down dead things and return nutrients to the soil"
+    },
+    {
+      "front": "Roughly how much energy passes up each step of a food chain?",
+      "back": "About 10%"
+    },
+    {
+      "front": "Which tube carries water up a plant?",
+      "back": "Xylem"
+    },
+    {
+      "front": "Which tube carries sugar around a plant?",
+      "back": "Phloem"
+    },
+    {
+      "front": "What is a keystone species?",
+      "back": "One whose loss changes the whole ecosystem",
+      "note": "Sea otters keep urchins from eating all the kelp."
+    }
+  ]
+}

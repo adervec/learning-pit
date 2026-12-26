@@ -1,0 +1,97 @@
+{
+  "id": "political-theory",
+  "title": "Political Theory",
+  "description": "Who argued what about power, freedom and justice.",
+  "icon": "🏛️",
+  "level": "undergrad",
+  "tags": [
+    "philosophy",
+    "politics"
+  ],
+  "cards": [
+    {
+      "front": "What is life like in Hobbes's state of nature?",
+      "back": "\"Solitary, poor, nasty, brutish, and short\""
+    },
+    {
+      "front": "What is government for, according to Locke?",
+      "back": "Protecting life, liberty and property, by consent"
+    },
+    {
+      "front": "What does Rousseau mean by the general will?",
+      "back": "What citizens will for the common good, not the sum of private wants"
+    },
+    {
+      "front": "Who argued for separating legislative, executive and judicial power?",
+      "back": "Montesquieu, in The Spirit of the Laws"
+    },
+    {
+      "front": "Mill's harm principle?",
+      "back": "Power may be used over someone against their will only to prevent harm to others"
+    },
+    {
+      "front": "What are Rawls's people behind the veil of ignorance unaware of?",
+      "back": "Their own place in society, talents and values"
+    },
+    {
+      "front": "Rawls's difference principle?",
+      "back": "Inequalities are just only if they most benefit the worst off"
+    },
+    {
+      "front": "Nozick's objection to redistribution?",
+      "back": "It violates entitlements people gained by just acquisition and transfer"
+    },
+    {
+      "front": "Berlin's two concepts of liberty?",
+      "back": "Negative, freedom from interference; positive, being one's own master"
+    },
+    {
+      "front": "What did Marx say history is driven by?",
+      "back": "Struggle between classes, rooted in how things are produced"
+    },
+    {
+      "front": "Weber's definition of the state?",
+      "back": "The body that claims a monopoly on the legitimate use of force in a territory"
+    },
+    {
+      "front": "Weber's three types of legitimate authority?",
+      "back": "Traditional, charismatic, legal-rational"
+    },
+    {
+      "front": "Whose phrase is \"the banality of evil\"?",
+      "back": "Hannah Arendt's, on Eichmann"
+    },
+    {
+      "front": "What does Burke distrust about revolution?",
+      "back": "Tearing up inherited institutions for abstract principles"
+    },
+    {
+      "front": "What does Wollstonecraft argue in 1792?",
+      "back": "Women seem inferior only because they are denied education"
+    },
+    {
+      "front": "Machiavelli: is it better to be loved or feared?",
+      "back": "Feared, if you cannot be both, but not hated"
+    },
+    {
+      "front": "Plato's rulers in the Republic?",
+      "back": "Philosophers"
+    },
+    {
+      "front": "Aristotle's corrupt form of monarchy?",
+      "back": "Tyranny"
+    },
+    {
+      "front": "Which danger of democracy did Tocqueville name?",
+      "back": "The tyranny of the majority"
+    },
+    {
+      "front": "What does deliberative democracy put first?",
+      "back": "Reasoned public discussion, not just counting votes"
+    },
+    {
+      "front": "What is civil disobedience, for Thoreau and King?",
+      "back": "Openly breaking an unjust law and accepting the penalty"
+    }
+  ]
+}

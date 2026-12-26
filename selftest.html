@@ -1567,15 +1567,15 @@ try {
   const subjectRows = $$('[data-act="subject"]').map(b => b.dataset.k);
   check(subjectRows.length >= 2, 'the progress screen lists subjects', subjectRows.join(','));
   check(subjectRows.includes('kids'), 'including the biggest ones');
-  const wordsBtn = $$('[data-act="subject"]').find(b => b.dataset.k === 'words');
+  const wordsBtn = $$('[data-act="subject"]').find(b => b.dataset.k === subjectRows[1]);
   wordsBtn.click();
   await wait(400);
   check(doc().getElementById('app').className.includes('home'), 'tapping one lands on the shelf');
-  check($('.chip.on')?.textContent.trim() === 'words', 'filtered to that subject');
+  check($('.chip.on')?.textContent.trim() === subjectRows[1], 'filtered to that subject');
   check(!!$('[data-act="drilltag"]'), 'with the drill-everything button waiting');
 
   // ---- 71. an import can be taken back whole ----
-  await click('[data-act="tag"][data-k="words"]', 200);      // clear the filter
+  await click(`[data-act="tag"][data-k="${subjectRows[1]}"]`, 200);      // clear the filter
   await click('[data-act="import"]', 250);
   doc().getElementById('paste').value = '## Oops\n| Q | A |\n|---|---|\n| bad | card |';
   await click('[data-act="paste"]', 300);
@@ -1655,6 +1655,7 @@ try {
   await wait(400);
   doc().getElementById('dlg').value = 'Nia';
   await click('.sheet-box [data-ok]', 700);
+  await until(() => state()?.profiles?.Nia);       // it waits for the whole library before it hides the grown-up part
   check(Object.keys(state().profiles).join(',') === 'Nia',
     'a child set-up replaces the empty starter profile', Object.keys(state().profiles).join(','));
   check(!!$('[data-act="kidplay"]'), 'the home screen leads with Play');
@@ -1704,6 +1705,57 @@ try {
   check(profile().stats.reviews === 1, 'and grades the card once');
   await click('[data-act="next"]', 200);
   check(!$('#map .pin') && $('.pcount').textContent.startsWith('1 '), 'the next card starts with a clear map');
+
+  // ---- 74e. a long shelf folds by level, and opens again where it was left ----
+  await boot();
+  check($$('details.shelf').length > 3 && !$('details.shelf[open]'), 'a long shelf folds away by level', $$('details.shelf').length);
+  $('details.shelf summary').click();
+  await wait(100);
+  await click('details.shelf[open] [data-act="open"]', 200);
+  await click('[data-act="back"]', 200);
+  check(!!$('details.shelf[open]'), 'and is still open on the way back');
+
+  // ---- 74d. 3D models, and the three games that came with them ----
+  {
+  await boot();
+  await click('[data-act="open"][data-id="molecules-3d"]');
+  await click('[data-game="recall"]', 300);
+  const drawn = () => { const c = $('canvas.model'); return c?.width > 200 && c.getContext('2d').getImageData(0, 0, c.width, c.height).data.some(x => x); };
+  check(await until(drawn), 'a card with a model draws it');
+  const faceOf = () => $('canvas.model').toDataURL(), before = faceOf();
+  doc().dispatchEvent(new (frame.contentWindow.KeyboardEvent)('keydown', { key: 'ArrowRight', bubbles: true }));
+  check(faceOf() !== before, 'and an arrow key turns it');
+  await boot();
+  await click('[data-act="open"][data-id="solids-3d"]');
+  await click('[data-game="memory"]', 300);
+  check($$('[data-act="turnup"]').length === 12, 'memory deals six pairs face down', $$('[data-act="turnup"]').length);
+  const flipAt = async n => { $$('[data-act="turnup"]')[n].click(); await wait(60); };
+  for (let n = 0; n < 12 && $$('[data-act="turnup"]').length; n += 2) {       // look at all of them, two at a time
+    if (!$$('[data-act="turnup"]')[n].disabled) { await flipAt(n); }
+    if ($$('[data-act="turnup"]')[n + 1] && !$$('[data-act="turnup"]')[n + 1].disabled) { await flipAt(n + 1); }
+    if ($$('.mtile.miss').length) await flipAt(n);
+  }
+  check(!$('.mtile.miss'), 'a wrong pair turns back over');
+  await boot();
+  await click('[data-act="open"][data-id="famous-faces"]');
+  await click('[data-game="zoomout"]', 300);
+  const zoomed = () => +($('.porthole img')?.style.transform.match(/[\d.]+/) || [0])[0];
+  check(await until(() => zoomed() === 6), 'zoom out starts close up', zoomed());
+  await click('[data-act="lookmore"]', 200);
+  check(await until(() => zoomed() === 4), 'and steps back when asked', zoomed());
+  await click('[data-act="nameit"]', 200);
+  check(await until(() => zoomed() === 1) && $$('.opt.right').length === 1, 'an answer shows the whole picture and the right name');
+  check(profile().stats.reviews === 1, 'graded once');
+  await boot();
+  await click('[data-act="open"][data-id="world-history-timeline"]');
+  await click('[data-game="timeline"]', 300);
+  check($$('.years b').length === 1 && $$('.gap').length === 2, 'the timeline starts with one event and two places to go');
+  await click('[data-act="placeyear"][data-n="0"]', 200);
+  const yearsShown = $$('.years b').map(e => +e.textContent.replace(/(\d+) BC/, '-$1'));
+  check(yearsShown.length === 2 && yearsShown[0] <= yearsShown[1], 'and right or wrong, the event lands in order', yearsShown.join());
+  await click('[data-act="undo"]', 200);
+  check($$('.years b').length === 1 && $$('.gap').length === 2, 'undo takes it back off the line');
+  }
 
   // ---- 75. a URL in the paste box is fetched, and sittings count aloud ----
   await boot();
