@@ -741,6 +741,12 @@ export function newCards(have, fetched) {
   return fetched.filter(c => !known.has(ident(c)));
 }
 
+// Who a module is for, youngest first. Optional: a module without one is shown at every level.
+export const LEVELS = ['early', 'primary', 'middle', 'secondary', 'undergrad', 'advanced'];
+const GROWN_UP = ['undergrad', 'advanced'];
+export const kidSafe = m => !GROWN_UP.includes(m.level);
+export const atLevel = (m, level) => !level || !m.level || m.level === level;
+
 export function validateModule(m) {
   if (!m || typeof m !== 'object' || Array.isArray(m)) throw new Error('module must be an object');
   const name = str(m.id, 64) || str(m.title, 64);
@@ -797,6 +803,7 @@ export function validateModule(m) {
     // A language tag ("fr", "de-AT") makes the speech engine pronounce the cards as that
     // language instead of mangling them in the device's own.
     ...(/^[a-z]{2,3}(-[A-Za-z]{2,8})?$/.test(str(m.lang, 12)) ? { lang: str(m.lang, 12) } : {}),
+    ...(LEVELS.includes(m.level) ? { level: m.level } : {}),
     // Where this came from, so it can be fetched again later. http(s) only — the app hands
     // it straight to fetch() and shows the host on the module screen.
     ...(/^https?:\/\//i.test(str(m.src, 500)) ? { src: str(m.src, 500) } : {}),

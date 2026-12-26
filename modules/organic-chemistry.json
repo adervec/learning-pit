@@ -1,0 +1,122 @@
+{
+  "id": "organic-chemistry",
+  "title": "Organic Chemistry",
+  "description": "Structure, mechanism and why reactions go the way they do.",
+  "icon": "⌬",
+  "level": "undergrad",
+  "tags": [
+    "science",
+    "chemistry"
+  ],
+  "cards": [
+    {
+      "front": "In a mechanism, what does a full-headed curly arrow show?",
+      "back": "The movement of an electron pair, from source to destination"
+    },
+    {
+      "front": "What is a nucleophile?",
+      "back": "A species that donates an electron pair to form a new bond"
+    },
+    {
+      "front": "What happens to the stereochemistry at the carbon in an SN2 reaction?",
+      "back": "It inverts",
+      "note": "The nucleophile attacks from the side opposite the leaving group."
+    },
+    {
+      "front": "Why do tertiary alkyl halides not undergo SN2?",
+      "back": "The bulky groups block backside attack"
+    },
+    {
+      "front": "Why does SN1 at a stereocentre give a largely racemic product?",
+      "back": "The planar carbocation can be attacked from either face"
+    },
+    {
+      "front": "What does the rate of an SN1 reaction depend on?",
+      "back": "Only the concentration of the substrate",
+      "note": "Loss of the leaving group is the slow step."
+    },
+    {
+      "front": "Why are tertiary carbocations more stable than primary ones?",
+      "back": "More alkyl groups donate electron density, by hyperconjugation and induction"
+    },
+    {
+      "front": "What geometry does E2 elimination prefer?",
+      "back": "The H and the leaving group anti-periplanar",
+      "note": "The breaking bonds then line up to form the new π bond."
+    },
+    {
+      "front": "What does Zaitsev's rule predict for most eliminations?",
+      "back": "The more substituted alkene is the major product",
+      "note": "A bulky base such as tert-butoxide can favour the less substituted one."
+    },
+    {
+      "front": "Where does the H go when HBr adds to an unsymmetrical alkene without peroxides?",
+      "back": "To the carbon that already has more hydrogens",
+      "note": "Markovnikov's rule: this route goes through the more stable carbocation."
+    },
+    {
+      "front": "What regiochemistry does hydroboration–oxidation of an alkene give?",
+      "back": "Anti-Markovnikov, with syn addition of H and OH"
+    },
+    {
+      "front": "How many π electrons does a planar, fully conjugated ring need to be aromatic?",
+      "back": "4n + 2",
+      "note": "Hückel's rule; benzene has 6."
+    },
+    {
+      "front": "Why does benzene undergo substitution instead of addition?",
+      "back": "Substitution restores the aromatic ring, while addition would destroy it"
+    },
+    {
+      "front": "Where does an electron-donating group such as –OH direct electrophilic aromatic substitution?",
+      "back": "Ortho and para"
+    },
+    {
+      "front": "Which groups are deactivating yet still ortho/para directing?",
+      "back": "The halogens",
+      "note": "They withdraw by induction but donate a lone pair by resonance."
+    },
+    {
+      "front": "Two stereoisomers are not mirror images of each other. What are they called?",
+      "back": "Diastereomers"
+    },
+    {
+      "front": "What makes a compound with stereocentres meso?",
+      "back": "An internal mirror plane (or similar symmetry) that makes it achiral"
+    },
+    {
+      "front": "Why is a carboxylic acid far more acidic than an alcohol?",
+      "back": "Its conjugate base spreads the negative charge over two oxygens by resonance"
+    },
+    {
+      "front": "What do you get when a Grignard reagent adds to a ketone, after acidic work-up?",
+      "back": "A tertiary alcohol"
+    },
+    {
+      "front": "Why must Grignard reactions be kept dry?",
+      "back": "Water protonates the reagent, turning it into an alkane"
+    },
+    {
+      "front": "Why are acid chlorides more reactive than amides toward nucleophiles?",
+      "back": "Chloride is a better leaving group and donates its lone pair to the carbonyl poorly"
+    },
+    {
+      "front": "What new bond does an aldol reaction form?",
+      "back": "A carbon–carbon bond, between the α-carbon of one carbonyl and the carbonyl carbon of another"
+    },
+    {
+      "front": "What do a Diels–Alder diene and dienophile form?",
+      "back": "A six-membered ring, in one concerted step",
+      "note": "The diene must be able to adopt the s-cis conformation."
+    },
+    {
+      "front": "In an IR spectrum, what does a strong, sharp band near 1700 cm⁻¹ suggest?",
+      "back": "A carbonyl group"
+    },
+    {
+      "front": "In a ¹H NMR spectrum, what does a triplet tell you about simple neighbours?",
+      "back": "Two equivalent hydrogens on adjacent carbon",
+      "note": "The n + 1 rule."
+    }
+  ]
+}

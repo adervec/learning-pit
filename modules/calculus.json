@@ -1,0 +1,118 @@
+{
+  "id": "calculus",
+  "title": "Calculus",
+  "description": "Limits, derivatives, integrals and series, and when each tool applies.",
+  "icon": "∫",
+  "level": "undergrad",
+  "tags": [
+    "maths",
+    "calculus"
+  ],
+  "cards": [
+    {
+      "front": "What does the derivative f′(a) measure geometrically?",
+      "back": "The slope of the tangent line to f at x = a"
+    },
+    {
+      "front": "Differentiable implies continuous. Which function shows the converse fails?",
+      "back": "The absolute value function, at x = 0",
+      "note": "It is continuous there, but its left slope is −1 and its right slope is +1."
+    },
+    {
+      "front": "What is d/dx of f(g(x))?",
+      "back": "f′(g(x)) · g′(x)",
+      "note": "The chain rule: the outer rate, evaluated at the inner function, times the inner rate."
+    },
+    {
+      "front": "What does the Mean Value Theorem guarantee for f continuous on [a, b] and differentiable on (a, b)?",
+      "back": "Some c in (a, b) with f′(c) = (f(b) − f(a)) / (b − a)",
+      "note": "Somewhere the instantaneous rate equals the average rate."
+    },
+    {
+      "front": "When may you apply L'Hôpital's rule to a quotient?",
+      "back": "When it has the indeterminate form 0/0 or ∞/∞",
+      "note": "The limit of f′/g′ must also exist (or be infinite) for the conclusion to follow."
+    },
+    {
+      "front": "What does the first part of the Fundamental Theorem of Calculus say about F(x) = ∫ₐˣ f(t) dt, for continuous f?",
+      "back": "F′(x) = f(x)",
+      "note": "Accumulating and then differentiating returns the original function."
+    },
+    {
+      "front": "Which differentiation rule does integration by parts reverse?",
+      "back": "The product rule",
+      "note": "∫ u dv = uv − ∫ v du."
+    },
+    {
+      "front": "Which differentiation rule does u-substitution reverse?",
+      "back": "The chain rule"
+    },
+    {
+      "front": "What is the integral of 1/x?",
+      "back": "ln|x| + C",
+      "note": "The power rule fails at exponent −1 because it would divide by zero."
+    },
+    {
+      "front": "Which substitution clears √(a² − x²) from an integral?",
+      "back": "x = a sin θ",
+      "note": "Then a² − x² = a² cos² θ."
+    },
+    {
+      "front": "f′(c) = 0 and f″(c) > 0. What is at c?",
+      "back": "A local minimum",
+      "note": "If f″(c) = 0 as well, the test says nothing."
+    },
+    {
+      "front": "Why is f″(c) = 0 not enough for an inflection point?",
+      "back": "The concavity must actually change sign there",
+      "note": "For x⁴ at 0, f″ is zero but the graph is concave up on both sides."
+    },
+    {
+      "front": "For which p does Σ 1/nᵖ converge?",
+      "back": "p > 1",
+      "note": "The case p = 1, the harmonic series, diverges."
+    },
+    {
+      "front": "The terms of a series tend to 0. What can you conclude about convergence?",
+      "back": "Nothing",
+      "note": "The harmonic series has terms tending to 0 and still diverges. Terms that do not tend to 0 do force divergence."
+    },
+    {
+      "front": "What does the ratio test conclude when the limit of |aₙ₊₁/aₙ| is exactly 1?",
+      "back": "Nothing; the test is inconclusive",
+      "note": "Both Σ 1/n and Σ 1/n² give a limit of 1."
+    },
+    {
+      "front": "What is the sum of the geometric series Σ rⁿ from n = 0, for |r| < 1?",
+      "back": "1 / (1 − r)"
+    },
+    {
+      "front": "What is the coefficient of (x − a)ⁿ in the Taylor series of f about a?",
+      "back": "f⁽ⁿ⁾(a) / n!",
+      "note": "Chosen so every derivative of the series at a matches that of f."
+    },
+    {
+      "front": "In which direction does the gradient ∇f point?",
+      "back": "The direction of steepest increase of f",
+      "note": "Its length is the rate of increase in that direction."
+    },
+    {
+      "front": "How does ∇f sit relative to the level curves of f?",
+      "back": "Perpendicular to them"
+    },
+    {
+      "front": "What extra factor appears when a double integral is changed to polar coordinates?",
+      "back": "r",
+      "note": "dA = r dr dθ, the Jacobian determinant of the change of variables."
+    },
+    {
+      "front": "At a constrained maximum of f on g = c, what does the Lagrange condition say?",
+      "back": "∇f = λ∇g",
+      "note": "The level set of f is tangent to the constraint, provided ∇g ≠ 0."
+    },
+    {
+      "front": "What does Green's theorem turn a line integral around a closed plane curve into?",
+      "back": "A double integral over the region the curve encloses"
+    }
+  ]
+}

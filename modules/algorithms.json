@@ -1,0 +1,118 @@
+{
+  "id": "algorithms",
+  "title": "Algorithms & Data Structures",
+  "description": "Costs, trade-offs and why the classic algorithms are correct.",
+  "icon": "🌳",
+  "level": "undergrad",
+  "tags": [
+    "computing",
+    "algorithms"
+  ],
+  "cards": [
+    {
+      "front": "What does f(n) = O(g(n)) claim?",
+      "back": "f grows no faster than a constant multiple of g, for large n",
+      "note": "It is an upper bound; Θ is the tight bound."
+    },
+    {
+      "front": "What is the lower bound on comparison sorting in the worst case?",
+      "back": "Ω(n log n) comparisons",
+      "note": "A decision tree must have at least n! leaves."
+    },
+    {
+      "front": "How can counting sort beat n log n?",
+      "back": "It uses keys as array indices instead of comparing them",
+      "note": "It costs O(n + k) for keys in a range of size k."
+    },
+    {
+      "front": "When does basic quicksort hit its O(n²) worst case?",
+      "back": "When pivots keep splitting very unevenly, such as first-element pivots on sorted input"
+    },
+    {
+      "front": "What does merge sort guarantee that quicksort does not?",
+      "back": "O(n log n) in the worst case",
+      "note": "It is also stable, but usually needs O(n) extra space."
+    },
+    {
+      "front": "What precondition does binary search need?",
+      "back": "The data is sorted and allows random access"
+    },
+    {
+      "front": "Why is appending to a dynamic array O(1) amortised?",
+      "back": "Doubling makes the costly copies rare enough to average out to a constant"
+    },
+    {
+      "front": "What makes hash table lookup degrade to O(n)?",
+      "back": "Many keys colliding in the same bucket"
+    },
+    {
+      "front": "What do balanced search trees offer that hash tables do not?",
+      "back": "Keys in sorted order, so range and nearest-key queries are fast"
+    },
+    {
+      "front": "How long does it take to build a binary heap from n unsorted items, done well?",
+      "back": "O(n)",
+      "note": "Most nodes are near the bottom and sift down only a short way."
+    },
+    {
+      "front": "Which data structure does breadth-first search use to hold its frontier?",
+      "back": "A queue"
+    },
+    {
+      "front": "When does breadth-first search find shortest paths?",
+      "back": "When every edge has the same weight"
+    },
+    {
+      "front": "Why can Dijkstra's algorithm fail with negative edges?",
+      "back": "It finalises a vertex early, assuming no later path can be cheaper"
+    },
+    {
+      "front": "Which single-source algorithm handles negative edges and detects reachable negative cycles?",
+      "back": "Bellman–Ford",
+      "note": "It costs O(VE)."
+    },
+    {
+      "front": "Which graphs have a topological order?",
+      "back": "Exactly the directed acyclic graphs"
+    },
+    {
+      "front": "What does Kruskal's algorithm add at each step?",
+      "back": "The cheapest remaining edge that does not form a cycle",
+      "note": "Union–find makes the cycle check nearly constant time."
+    },
+    {
+      "front": "What two properties suggest dynamic programming?",
+      "back": "Overlapping subproblems and optimal substructure"
+    },
+    {
+      "front": "What does a greedy algorithm need in order to be correct?",
+      "back": "A proof that a locally best choice is part of some optimal solution"
+    },
+    {
+      "front": "Why is the 0/1 knapsack's O(nW) solution not polynomial time?",
+      "back": "W is exponential in the number of bits used to write it",
+      "note": "It is called pseudo-polynomial."
+    },
+    {
+      "front": "What does it mean for a problem to be in NP?",
+      "back": "A proposed yes-answer can be checked in polynomial time",
+      "note": "NP does not stand for \"not polynomial\"."
+    },
+    {
+      "front": "What would a polynomial algorithm for one NP-complete problem prove?",
+      "back": "P = NP"
+    },
+    {
+      "front": "To prove your problem X is NP-hard, which way do you reduce?",
+      "back": "From a known NP-hard problem to X"
+    },
+    {
+      "front": "What solution does the master theorem give for T(n) = 2T(n/2) + Θ(n)?",
+      "back": "Θ(n log n)"
+    },
+    {
+      "front": "What did Turing prove about the halting problem?",
+      "back": "No algorithm decides it for every program and input"
+    }
+  ]
+}

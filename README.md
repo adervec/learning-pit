@@ -124,6 +124,10 @@ Other ways in:
 - **Write one** from the home screen and type cards in.
 - **Ship it with the app** — drop a file in `modules/` and list it in `modules/index.json`.
 
+A module can carry a **`level`** — `early` (3–6), `primary` (6–11), `middle` (11–14), `secondary`
+(14–18), `undergrad` (university years 1–2) or `advanced` (years 3–4). It drives the level picker on
+the home screen, and kid mode never shows the last two.
+
 A module can carry a **`lang`** tag (`"fr"`, `"de-AT"`): cards are then read aloud as that
 language, with a matching voice picked automatically — the difference between hearing *le chat*
 and hearing an English robot guess at it. A module can carry an `icon` (one or two emoji). Without one it takes an icon from its tags,

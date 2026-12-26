@@ -7,6 +7,7 @@
     "science",
     "chemistry"
   ],
+  "level": "secondary",
   "cards": [
     { "front": "Which element has the symbol H?", "back": "Hydrogen", "hint": "Number 1 — the lightest" },
     { "front": "Which element has the symbol He?", "back": "Helium", "hint": "Number 2 — fills balloons" },

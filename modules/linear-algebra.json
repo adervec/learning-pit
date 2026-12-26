@@ -1,0 +1,115 @@
+{
+  "id": "linear-algebra",
+  "title": "Linear Algebra",
+  "description": "Spaces, maps, eigenvalues and the theorems that tie them together.",
+  "icon": "📐",
+  "level": "undergrad",
+  "tags": [
+    "maths",
+    "algebra"
+  ],
+  "cards": [
+    {
+      "front": "What must hold for a list of vectors to be linearly independent?",
+      "back": "Only the trivial combination of them gives the zero vector"
+    },
+    {
+      "front": "What two properties make a set of vectors a basis?",
+      "back": "It is linearly independent and spans the space"
+    },
+    {
+      "front": "What does the rank–nullity theorem say for a linear map T: V → W, with V finite-dimensional?",
+      "back": "dim V = rank T + nullity T",
+      "note": "Every dimension of the input either survives into the image or is crushed to zero."
+    },
+    {
+      "front": "What does a determinant of zero say about a square matrix?",
+      "back": "It is not invertible",
+      "note": "Its columns are dependent, so the map flattens volume to zero."
+    },
+    {
+      "front": "What does |det A| measure geometrically?",
+      "back": "The factor by which A scales volume",
+      "note": "A negative sign means orientation is reversed."
+    },
+    {
+      "front": "What equation defines an eigenvector v of A with eigenvalue λ?",
+      "back": "Av = λv, with v ≠ 0"
+    },
+    {
+      "front": "How do you find the eigenvalues of a square matrix A?",
+      "back": "Solve det(A − λI) = 0",
+      "note": "A nonzero v with (A − λI)v = 0 exists exactly when that matrix is singular."
+    },
+    {
+      "front": "What is the sum of a matrix's eigenvalues, counted with multiplicity?",
+      "back": "Its trace",
+      "note": "Their product is the determinant."
+    },
+    {
+      "front": "When is an n × n matrix diagonalisable?",
+      "back": "When it has n linearly independent eigenvectors",
+      "note": "n distinct eigenvalues are sufficient but not necessary; the identity matrix shows this."
+    },
+    {
+      "front": "What does the spectral theorem guarantee for a real symmetric matrix?",
+      "back": "Real eigenvalues and an orthonormal basis of eigenvectors"
+    },
+    {
+      "front": "What does it mean for a real matrix Q to be orthogonal?",
+      "back": "QᵀQ = I",
+      "note": "So it preserves lengths and angles, and its inverse is just its transpose."
+    },
+    {
+      "front": "Why does matrix multiplication fail to commute?",
+      "back": "It represents composing maps, and the order of maps matters",
+      "note": "Rotate then reflect is not reflect then rotate."
+    },
+    {
+      "front": "What does (AB)⁻¹ equal, for invertible A and B?",
+      "back": "B⁻¹A⁻¹",
+      "note": "Undo the last thing done first: shoes, then socks."
+    },
+    {
+      "front": "What does the Gram–Schmidt process produce?",
+      "back": "An orthonormal basis for the span of the given vectors"
+    },
+    {
+      "front": "Which subspace is the orthogonal complement of the row space of a real matrix A?",
+      "back": "The null space of A",
+      "note": "Ax = 0 says x is perpendicular to every row."
+    },
+    {
+      "front": "What are the normal equations for the least-squares solution of Ax = b?",
+      "back": "AᵀAx = Aᵀb",
+      "note": "They say the residual b − Ax is orthogonal to the column space."
+    },
+    {
+      "front": "Ax = b has at least one solution exactly when b lies where?",
+      "back": "In the column space of A"
+    },
+    {
+      "front": "Two solutions x and y of Ax = b differ by what kind of vector?",
+      "back": "One in the null space of A",
+      "note": "So the solution set is one particular solution plus the null space."
+    },
+    {
+      "front": "What do similar matrices A and P⁻¹AP have in common, conceptually?",
+      "back": "They are the same linear map in different bases",
+      "note": "Hence the same eigenvalues, trace, determinant and rank."
+    },
+    {
+      "front": "In the singular value decomposition A = UΣVᵀ, what are the singular values?",
+      "back": "The square roots of the eigenvalues of AᵀA"
+    },
+    {
+      "front": "Why does every matrix have an SVD when not every matrix is diagonalisable?",
+      "back": "It may use two different orthonormal bases, one for inputs and one for outputs"
+    },
+    {
+      "front": "What does positive definite mean for a real symmetric A?",
+      "back": "xᵀAx > 0 for every nonzero x",
+      "note": "Equivalently, all its eigenvalues are positive."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "philosophy",
+  "title": "Philosophy: Knowledge & Ethics",
+  "description": "The central arguments in epistemology, mind and ethics, and the best objections.",
+  "icon": "🦉",
+  "level": "undergrad",
+  "tags": [
+    "philosophy",
+    "reasoning"
+  ],
+  "cards": [
+    {
+      "front": "What did Gettier's cases show about justified true belief?",
+      "back": "It is not sufficient for knowledge",
+      "note": "A belief can be justified and true merely by luck."
+    },
+    {
+      "front": "What does Descartes find he cannot doubt, even with a deceiving demon?",
+      "back": "That he exists while he is thinking"
+    },
+    {
+      "front": "What is Hume's problem of induction?",
+      "back": "We cannot justify, without circularity, that the unobserved will resemble the observed"
+    },
+    {
+      "front": "What is the difference between a priori and a posteriori knowledge?",
+      "back": "Whether its justification depends on experience"
+    },
+    {
+      "front": "What kind of judgement did Kant say mathematics consists of?",
+      "back": "Synthetic a priori",
+      "note": "Informative about the world as we experience it, yet known independently of experience."
+    },
+    {
+      "front": "What separates a valid argument from a sound one?",
+      "back": "A sound argument is valid and also has true premises"
+    },
+    {
+      "front": "How does a reliabilist define justification?",
+      "back": "As belief produced by a reliable process",
+      "note": "So the believer need not be able to say why it is justified."
+    },
+    {
+      "front": "What does Popper say separates science from non-science?",
+      "back": "Falsifiability: it risks being shown wrong"
+    },
+    {
+      "front": "What does Kuhn call the framework a scientific community works within until crisis replaces it?",
+      "back": "A paradigm"
+    },
+    {
+      "front": "What does utilitarianism say makes an action right?",
+      "back": "Producing the greatest overall well-being"
+    },
+    {
+      "front": "How does rule utilitarianism differ from act utilitarianism?",
+      "back": "It judges acts by rules whose general acceptance would have the best results"
+    },
+    {
+      "front": "What does Kant's formula of humanity forbid?",
+      "back": "Treating people merely as means and not also as ends"
+    },
+    {
+      "front": "What does Kant's universal law test ask of a maxim?",
+      "back": "Whether you could will everyone to act on it without contradiction"
+    },
+    {
+      "front": "In Aristotle's ethics, where does each virtue of character lie?",
+      "back": "At a mean between excess and deficiency",
+      "note": "Courage lies between recklessness and cowardice."
+    },
+    {
+      "front": "What does Rawls's veil of ignorance hide from those choosing principles of justice?",
+      "back": "Their own place in society, talents and idea of the good life"
+    },
+    {
+      "front": "What does Rawls's difference principle allow inequalities for?",
+      "back": "Only when they most benefit the least advantaged"
+    },
+    {
+      "front": "What did Hume point out about moving from \"is\" to \"ought\"?",
+      "back": "No moral conclusion follows from purely factual premises"
+    },
+    {
+      "front": "What does Moore's open question argument target?",
+      "back": "Defining \"good\" in natural terms, such as pleasure"
+    },
+    {
+      "front": "What dilemma does Plato's Euthyphro raise about piety and the gods?",
+      "back": "Is it pious because the gods love it, or do they love it because it is pious?"
+    },
+    {
+      "front": "What does Nozick's experience machine challenge?",
+      "back": "Hedonism, the view that only how life feels from inside matters"
+    },
+    {
+      "front": "What does Jackson's Mary, the colour scientist raised without colour, argue against?",
+      "back": "Physicalism: she seems to learn something new on seeing red"
+    },
+    {
+      "front": "What does Searle's Chinese Room aim to show?",
+      "back": "Running a program is not sufficient for understanding"
+    },
+    {
+      "front": "What does functionalism say makes something a mental state?",
+      "back": "Its causal role, not what it is made of",
+      "note": "So the same state could occur in brains, machines or aliens."
+    },
+    {
+      "front": "What does a compatibilist claim about free will?",
+      "back": "It can exist even if determinism is true"
+    }
+  ]
+}

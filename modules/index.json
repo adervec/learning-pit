@@ -27,6 +27,19 @@
     "elements.json",
     "frases-cortas.json",
     "human-body.json",
-    "erste-woerter.json"
+    "erste-woerter.json",
+    "calculus.json",
+    "linear-algebra.json",
+    "real-analysis.json",
+    "abstract-algebra.json",
+    "probability-statistics.json",
+    "electromagnetism.json",
+    "quantum-mechanics.json",
+    "organic-chemistry.json",
+    "molecular-biology.json",
+    "algorithms.json",
+    "operating-distributed-systems.json",
+    "microeconomics.json",
+    "philosophy.json"
   ]
 }

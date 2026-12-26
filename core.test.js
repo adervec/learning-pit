@@ -1,6 +1,6 @@
 // node core.test.js  — fails loudly if the scheduling / merge / validation logic breaks.
 import assert from 'node:assert/strict';
-import { DAY, LEECH_AT, STICKERS, stickersFor, stickerEarned, auditModule, bestTime, bumpStreak, cardKey, cloze, counts, dayStr, deadlinePlan, decoys, distractors, dueAcross, duplicatesAcross, weeklyTotals, esc, examScore, examSet, fmt, forecast, growPrompt, hash, ident, judgeTyped, newCards, keyPoints, coverage, letterTiles, levenshtein, mergeConfusions, mergeState, minutesFor, pace, parseImport, pickSession, rankFor, schedule, reminderIcs, sharpenPrompt, slowAfter, spreadDue, tagTotals, spellable, starred, toMarkdown, troubleSpots, validateModule, weekSummary, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
+import { DAY, LEECH_AT, STICKERS, stickersFor, stickerEarned, auditModule, bestTime, bumpStreak, cardKey, cloze, counts, dayStr, deadlinePlan, decoys, distractors, dueAcross, duplicatesAcross, weeklyTotals, esc, examScore, examSet, fmt, forecast, growPrompt, hash, ident, judgeTyped, newCards, keyPoints, coverage, letterTiles, levenshtein, mergeConfusions, mergeState, minutesFor, pace, parseImport, pickSession, rankFor, schedule, reminderIcs, sharpenPrompt, slowAfter, spreadDue, tagTotals, spellable, starred, toMarkdown, troubleSpots, validateModule, LEVELS, kidSafe, atLevel, weekSummary, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
 
 const T = 1_700_000_000_000;
 const cards = Array.from({ length: 10 }, (_, i) => ({ front: `q${i}`, back: `a${i}` }));
@@ -1079,6 +1079,16 @@ assert.equal(listItems({ front: 'Repeat', back: 'a; b; a' }), null, 'repeated it
   const seq = shipped.find(m => m.id === 'in-order');
   assert.ok(seq.cards.every(listItems), 'every In Order card is a sequence Order it can deal');
   assert.ok(shipped.filter(m => m.lang).length >= 3, 'Say it has more than one language to work with');
+}
+
+// --- levels: who a module is for ---
+{
+  const mk = level => validateModule({ title: 'L', level, cards: [{ front: 'q', back: 'a' }] });
+  assert.equal(mk('undergrad').level, 'undergrad', 'a known level is kept');
+  assert.ok(!('level' in mk('<b>')), 'an unknown one is dropped');
+  assert.ok(LEVELS.filter(l => !kidSafe({ level: l })).join() === 'undergrad,advanced', 'only university is kept from children');
+  assert.ok(kidSafe({}) && atLevel({}, 'early'), 'a module without a level shows everywhere');
+  assert.ok(atLevel({ level: 'early' }, '') && !atLevel({ level: 'early' }, 'middle'), 'a chosen level narrows');
 }
 
 console.log('core.js ok');

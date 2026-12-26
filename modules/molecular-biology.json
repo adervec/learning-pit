@@ -1,0 +1,116 @@
+{
+  "id": "molecular-biology",
+  "title": "Molecular Biology",
+  "description": "From DNA to protein, how it is controlled and how it is studied.",
+  "icon": "🧬",
+  "level": "undergrad",
+  "tags": [
+    "science",
+    "biology"
+  ],
+  "cards": [
+    {
+      "front": "In which direction do DNA polymerases build a new strand?",
+      "back": "5′ to 3′"
+    },
+    {
+      "front": "Why is the lagging strand made in fragments?",
+      "back": "Polymerase only extends 5′ to 3′, so it must work away from the fork in pieces",
+      "note": "These are Okazaki fragments, later joined by DNA ligase."
+    },
+    {
+      "front": "Why does DNA replication need a primer?",
+      "back": "DNA polymerase can only extend an existing 3′-OH end"
+    },
+    {
+      "front": "What did the Meselson–Stahl experiment show about replication?",
+      "back": "It is semiconservative: each new duplex keeps one old strand"
+    },
+    {
+      "front": "Which problem does telomerase solve?",
+      "back": "Linear chromosomes losing sequence from their ends at each replication"
+    },
+    {
+      "front": "Why is a G–C pair harder to separate than an A–T pair?",
+      "back": "Three hydrogen bonds against two, and stronger base stacking"
+    },
+    {
+      "front": "Which RNA polymerase transcribes protein-coding genes in eukaryotes?",
+      "back": "RNA polymerase II"
+    },
+    {
+      "front": "What three changes turn a typical eukaryotic pre-mRNA into mature mRNA?",
+      "back": "A 5′ cap, splicing out of introns, and a poly-A tail"
+    },
+    {
+      "front": "What does alternative splicing make possible?",
+      "back": "Several different proteins from one gene"
+    },
+    {
+      "front": "What does it mean that the genetic code is degenerate?",
+      "back": "Most amino acids are specified by more than one codon",
+      "note": "So many third-position mutations are silent."
+    },
+    {
+      "front": "Which part of the ribosome catalyses peptide bond formation?",
+      "back": "Its ribosomal RNA, which makes it a ribozyme"
+    },
+    {
+      "front": "What pairs each tRNA with the right amino acid?",
+      "back": "Aminoacyl-tRNA synthetases"
+    },
+    {
+      "front": "Why is inserting one base in a coding region usually worse than swapping one?",
+      "back": "It shifts the reading frame of every codon after it"
+    },
+    {
+      "front": "When is the E. coli lac operon transcribed strongly?",
+      "back": "When lactose is present and glucose is low",
+      "note": "Allolactose removes the repressor, and CAP–cAMP activates."
+    },
+    {
+      "front": "What does histone acetylation usually do to transcription?",
+      "back": "Increases it, by loosening chromatin",
+      "note": "Acetyl groups neutralise the positive charge on lysines that grips DNA."
+    },
+    {
+      "front": "What does methylation of CpG islands at a promoter usually do?",
+      "back": "Silences the gene"
+    },
+    {
+      "front": "How do microRNAs typically lower expression of a gene?",
+      "back": "They base-pair with its mRNA, blocking translation or speeding its decay"
+    },
+    {
+      "front": "What are the three temperature steps of a PCR cycle for?",
+      "back": "Separating strands, annealing primers, extending them"
+    },
+    {
+      "front": "Why does PCR use Taq polymerase?",
+      "back": "It survives the heating step",
+      "note": "It comes from a hot-spring bacterium, Thermus aquaticus."
+    },
+    {
+      "front": "Which molecule directs Cas9 to its target?",
+      "back": "A guide RNA complementary to the DNA",
+      "note": "A short PAM sequence must also sit next to the target."
+    },
+    {
+      "front": "Which repair pathway after a Cas9 cut often causes small insertions or deletions?",
+      "back": "Non-homologous end joining"
+    },
+    {
+      "front": "What does a Western blot detect?",
+      "back": "A specific protein, using antibodies",
+      "note": "Southern blots detect DNA; Northern blots detect RNA."
+    },
+    {
+      "front": "What does reverse transcriptase make?",
+      "back": "DNA from an RNA template"
+    },
+    {
+      "front": "What usually sends a protein to the endoplasmic reticulum as it is being made?",
+      "back": "An N-terminal signal sequence, recognised by the signal recognition particle"
+    }
+  ]
+}

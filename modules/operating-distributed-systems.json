@@ -1,0 +1,110 @@
+{
+  "id": "operating-distributed-systems",
+  "title": "Operating & Distributed Systems",
+  "description": "Processes, memory, concurrency, and agreeing across machines that fail.",
+  "icon": "🖧",
+  "level": "advanced",
+  "tags": [
+    "computing",
+    "systems"
+  ],
+  "cards": [
+    {
+      "front": "What do threads of one process share that separate processes do not?",
+      "back": "The address space",
+      "note": "Each thread still has its own stack and registers."
+    },
+    {
+      "front": "What does a TLB cache?",
+      "back": "Recent virtual-to-physical address translations"
+    },
+    {
+      "front": "What happens on a page fault for a valid page that is on disk?",
+      "back": "The kernel loads the page, updates the page table and restarts the instruction"
+    },
+    {
+      "front": "What is thrashing?",
+      "back": "Spending more time swapping pages than doing work, because working sets do not fit in memory"
+    },
+    {
+      "front": "What are the four conditions needed for deadlock?",
+      "back": "Mutual exclusion, hold and wait, no preemption, circular wait"
+    },
+    {
+      "front": "Which deadlock condition does a global lock ordering remove?",
+      "back": "Circular wait"
+    },
+    {
+      "front": "Why wait on a condition variable in a loop, not an if?",
+      "back": "The condition may be false again on waking",
+      "note": "Wake-ups can be spurious, or another thread may get there first."
+    },
+    {
+      "front": "What is priority inversion?",
+      "back": "A high-priority task waits on a lock held by a low-priority one that medium-priority tasks keep preempting",
+      "note": "Priority inheritance fixes it; it famously hit Mars Pathfinder."
+    },
+    {
+      "front": "Why does a file system keep a journal?",
+      "back": "To recover to a consistent state after a crash in the middle of an update"
+    },
+    {
+      "front": "What does fork() with copy-on-write avoid?",
+      "back": "Copying memory pages until one side writes to them"
+    },
+    {
+      "front": "During a network partition, what must a replicated system choose between, by the CAP theorem?",
+      "back": "Consistency (linearizability) and availability"
+    },
+    {
+      "front": "What does linearizability promise?",
+      "back": "Each operation appears to take effect at one instant between its call and its return"
+    },
+    {
+      "front": "How does serializability differ from linearizability?",
+      "back": "It is about whole transactions matching some serial order, not necessarily the real-time one"
+    },
+    {
+      "front": "What does eventual consistency promise?",
+      "back": "Replicas converge if updates stop"
+    },
+    {
+      "front": "What does the FLP result say about consensus in an asynchronous system?",
+      "back": "No deterministic algorithm guarantees termination if even one process may crash"
+    },
+    {
+      "front": "How many crash failures can a majority-quorum system of 2f + 1 nodes tolerate?",
+      "back": "f",
+      "note": "Any two majorities overlap in at least one node."
+    },
+    {
+      "front": "How many nodes does classic Byzantine agreement need to tolerate f traitors, without signatures?",
+      "back": "3f + 1"
+    },
+    {
+      "front": "In Raft, what stops two leaders being elected in the same term?",
+      "back": "Each node votes at most once per term, and a win needs a majority"
+    },
+    {
+      "front": "What is the weakness of two-phase commit?",
+      "back": "If the coordinator fails after participants vote yes, they block"
+    },
+    {
+      "front": "What do Lamport clocks guarantee if event a happened before event b?",
+      "back": "a's timestamp is smaller",
+      "note": "The converse fails; vector clocks are needed to detect concurrency."
+    },
+    {
+      "front": "Why should a retried request be idempotent?",
+      "back": "A timeout does not say whether the first attempt was carried out"
+    },
+    {
+      "front": "With N replicas, which rule makes read and write quorums overlap?",
+      "back": "R + W > N"
+    },
+    {
+      "front": "What does consistent hashing limit when a node joins or leaves?",
+      "back": "The share of keys that must move, to about 1/n of them"
+    }
+  ]
+}

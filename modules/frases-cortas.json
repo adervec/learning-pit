@@ -7,6 +7,7 @@
     "language",
     "phrases"
   ],
+  "level": "middle",
   "lang": "es",
   "cards": [
     { "front": "Good morning!", "back": "¡Buenos días!" },

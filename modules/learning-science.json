@@ -4,6 +4,7 @@
   "description": "How memory actually works — the rules this app is built on.",
   "icon": "🧠",
   "tags": ["learning", "meta"],
+  "level": "secondary",
   "cards": [
     {
       "front": "What is the spacing effect?",

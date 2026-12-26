@@ -7,6 +7,7 @@
     "words",
     "kids"
   ],
+  "level": "early",
   "cards": [
     { "front": "The opposite of big", "back": "small", "alt": ["little", "tiny"] },
     { "front": "The opposite of hot", "back": "cold", "alt": ["cool"] },

@@ -1,0 +1,116 @@
+{
+  "id": "probability-statistics",
+  "title": "Probability & Statistics",
+  "description": "Reasoning about chance and data, and the misreadings to avoid.",
+  "icon": "🎲",
+  "level": "undergrad",
+  "tags": [
+    "maths",
+    "statistics"
+  ],
+  "cards": [
+    {
+      "front": "What does Bayes' theorem say P(A given B) equals?",
+      "back": "P(B given A) · P(A) / P(B)"
+    },
+    {
+      "front": "A disease affects 1 in 1,000; a test catches every case, with 5% false positives. Roughly how likely is a positive person to have it?",
+      "back": "About 2%",
+      "note": "Of 1,000 people about 1 is ill and about 50 are false alarms. Ignoring this is base-rate neglect."
+    },
+    {
+      "front": "What is the difference between disjoint and independent events?",
+      "back": "Disjoint events cannot happen together; independent ones do not affect each other's probability",
+      "note": "Two disjoint events with positive probability are never independent."
+    },
+    {
+      "front": "What does expectation being linear let you ignore?",
+      "back": "Dependence between the variables",
+      "note": "E[X + Y] = E[X] + E[Y] always holds."
+    },
+    {
+      "front": "When is Var(X + Y) = Var(X) + Var(Y)?",
+      "back": "When X and Y are uncorrelated",
+      "note": "In general, add 2 Cov(X, Y)."
+    },
+    {
+      "front": "Does zero correlation imply independence?",
+      "back": "No",
+      "note": "Take X symmetric about 0 and Y = X²: uncorrelated, yet Y is determined by X."
+    },
+    {
+      "front": "Which distribution counts rare independent events at a constant rate in a fixed interval?",
+      "back": "The Poisson distribution",
+      "note": "Its mean and variance are equal."
+    },
+    {
+      "front": "Which continuous distribution is memoryless?",
+      "back": "The exponential distribution",
+      "note": "Having waited already tells you nothing about how much longer you will wait."
+    },
+    {
+      "front": "What does the law of large numbers say about the sample mean?",
+      "back": "It converges to the true mean as the sample grows"
+    },
+    {
+      "front": "What does the central limit theorem say about sums of many i.i.d. variables with finite variance?",
+      "back": "Suitably standardised, they are approximately normal, whatever the original distribution"
+    },
+    {
+      "front": "How does the standard error of the mean shrink with sample size n?",
+      "back": "As 1/√n",
+      "note": "Halving the error takes four times the data."
+    },
+    {
+      "front": "What is a p-value?",
+      "back": "The probability of data at least this extreme if the null hypothesis were true",
+      "note": "It is not the probability that the null hypothesis is true."
+    },
+    {
+      "front": "What is a Type I error?",
+      "back": "Rejecting a null hypothesis that is true",
+      "note": "Its rate is capped by the significance level α."
+    },
+    {
+      "front": "What is the power of a test?",
+      "back": "The probability of rejecting the null when it is in fact false",
+      "note": "It grows with sample size and with effect size."
+    },
+    {
+      "front": "What does the 95% in a 95% confidence interval describe?",
+      "back": "The long-run share of intervals, built this way, that contain the true value",
+      "note": "It is a property of the method, not of the one interval you computed."
+    },
+    {
+      "front": "Why divide by n − 1 in the sample variance?",
+      "back": "To remove the bias from measuring spread around the sample mean, not the true mean"
+    },
+    {
+      "front": "What does maximum likelihood estimation choose?",
+      "back": "The parameter value that makes the observed data most probable"
+    },
+    {
+      "front": "An estimator's mean squared error splits into which two parts?",
+      "back": "Variance plus squared bias"
+    },
+    {
+      "front": "You run 20 independent tests at α = 0.05 with every null true. How likely is at least one false positive?",
+      "back": "About 64%",
+      "note": "1 − 0.95²⁰. Corrections such as Bonferroni exist for this."
+    },
+    {
+      "front": "In Simpson's paradox, what happens when groups are combined?",
+      "back": "A trend present in every group reverses or disappears",
+      "note": "A confounder is distributed unevenly across the groups."
+    },
+    {
+      "front": "What does randomised assignment buy an experiment?",
+      "back": "Confounders are balanced on average, so differences can be read as causal"
+    },
+    {
+      "front": "In linear regression, what does R² measure?",
+      "back": "The share of the outcome's variance that the model accounts for",
+      "note": "A high R² shows neither causation nor that the model has the right form."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "microeconomics",
+  "title": "Microeconomics",
+  "description": "Choice, markets, strategy and where markets fail.",
+  "icon": "📈",
+  "level": "undergrad",
+  "tags": [
+    "economics",
+    "social science"
+  ],
+  "cards": [
+    {
+      "front": "What is the opportunity cost of a choice?",
+      "back": "The value of the best alternative given up"
+    },
+    {
+      "front": "What is the difference between a change in demand and in quantity demanded?",
+      "back": "The first shifts the curve; the second moves along it when the good's own price changes"
+    },
+    {
+      "front": "Demand is price-elastic and the price rises. What happens to total revenue?",
+      "back": "It falls",
+      "note": "Quantity drops by a larger percentage than the price rises."
+    },
+    {
+      "front": "Who bears more of a tax, buyers or sellers?",
+      "back": "Whichever side is less elastic, regardless of who legally pays it"
+    },
+    {
+      "front": "What is deadweight loss?",
+      "back": "Total surplus lost because mutually beneficial trades do not happen"
+    },
+    {
+      "front": "At a consumer's interior optimum, what does the marginal rate of substitution equal?",
+      "back": "The ratio of the two prices"
+    },
+    {
+      "front": "Into which two effects does a price change split?",
+      "back": "The substitution effect and the income effect"
+    },
+    {
+      "front": "What makes a good inferior?",
+      "back": "Demand for it falls as income rises"
+    },
+    {
+      "front": "What must be true of a Giffen good?",
+      "back": "It is so strongly inferior that the income effect outweighs the substitution effect"
+    },
+    {
+      "front": "Which output maximises profit for any firm that produces?",
+      "back": "The one where marginal revenue equals marginal cost, with marginal cost rising"
+    },
+    {
+      "front": "When should a competitive firm shut down in the short run?",
+      "back": "When price is below minimum average variable cost",
+      "note": "Fixed costs are sunk in the short run, so they do not matter."
+    },
+    {
+      "front": "What is long-run economic profit in perfect competition, with free entry?",
+      "back": "Zero",
+      "note": "Accounting profit can be positive, because economic cost includes opportunity cost."
+    },
+    {
+      "front": "Why is a single-price monopolist's marginal revenue below its price?",
+      "back": "Selling one more unit means cutting the price on all the others"
+    },
+    {
+      "front": "What determines who gains from trade: absolute or comparative advantage?",
+      "back": "Comparative advantage, that is, lower opportunity cost"
+    },
+    {
+      "front": "What defines a Nash equilibrium?",
+      "back": "No player can gain by changing strategy alone"
+    },
+    {
+      "front": "Why is mutual defection the outcome of a one-shot prisoner's dilemma?",
+      "back": "Defecting is a dominant strategy for each player",
+      "note": "Both would be better off cooperating, so the equilibrium is not Pareto efficient."
+    },
+    {
+      "front": "What does Pareto efficient mean?",
+      "back": "Nobody can be made better off without making someone worse off",
+      "note": "It says nothing about fairness."
+    },
+    {
+      "front": "How does a Pigouvian tax correct a negative externality?",
+      "back": "It adds the marginal external cost to the private cost"
+    },
+    {
+      "front": "What does the Coase theorem need for bargaining to fix an externality?",
+      "back": "Clear property rights and negligible transaction costs"
+    },
+    {
+      "front": "Which two properties define a public good?",
+      "back": "Non-rival and non-excludable",
+      "note": "Free riding then leads markets to underprovide it."
+    },
+    {
+      "front": "What is the difference between adverse selection and moral hazard?",
+      "back": "Hidden information before the deal, against hidden action after it"
+    },
+    {
+      "front": "In Akerlof's market for lemons, why do good cars leave the market?",
+      "back": "Buyers pay only for average quality, which is too little for owners of good cars"
+    },
+    {
+      "front": "Under the standard assumptions, what does the first welfare theorem say about a competitive equilibrium?",
+      "back": "It is Pareto efficient"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "real-analysis",
+  "title": "Real Analysis",
+  "description": "The theorems underneath calculus, and the counterexamples that shape them.",
+  "icon": "ε",
+  "level": "advanced",
+  "tags": [
+    "maths",
+    "analysis"
+  ],
+  "cards": [
+    {
+      "front": "Which axiom separates the real numbers from the rationals?",
+      "back": "Completeness: every nonempty set bounded above has a least upper bound",
+      "note": "The rationals with square below 2 have no rational supremum."
+    },
+    {
+      "front": "What does it mean for a sequence to be Cauchy?",
+      "back": "Its terms eventually get, and stay, arbitrarily close to each other",
+      "note": "Unlike convergence, the definition never mentions a limit."
+    },
+    {
+      "front": "In which metric spaces does every Cauchy sequence converge?",
+      "back": "Exactly the complete ones, by definition"
+    },
+    {
+      "front": "What does the Bolzano–Weierstrass theorem say about a bounded sequence in ℝⁿ?",
+      "back": "It has a convergent subsequence"
+    },
+    {
+      "front": "What does the Heine–Borel theorem say about compact subsets of ℝⁿ?",
+      "back": "They are exactly the closed and bounded sets",
+      "note": "This fails in general: the closed unit ball of an infinite-dimensional normed space is not compact."
+    },
+    {
+      "front": "What is the open-cover definition of a compact set?",
+      "back": "Every open cover has a finite subcover"
+    },
+    {
+      "front": "How does uniform continuity differ from continuity?",
+      "back": "One δ works for every point at once",
+      "note": "1/x is continuous on (0, 1) but not uniformly continuous."
+    },
+    {
+      "front": "On which sets is a continuous real function automatically uniformly continuous?",
+      "back": "Compact sets",
+      "note": "The Heine–Cantor theorem."
+    },
+    {
+      "front": "What must a continuous real function do on a nonempty compact set?",
+      "back": "Attain a maximum and a minimum",
+      "note": "The extreme value theorem."
+    },
+    {
+      "front": "What does a continuous map do to a connected set?",
+      "back": "Sends it to a connected set",
+      "note": "The intermediate value theorem is the special case of intervals."
+    },
+    {
+      "front": "What does fₙ(x) = xⁿ on [0, 1] show about pointwise limits?",
+      "back": "A pointwise limit of continuous functions can be discontinuous",
+      "note": "The limit is 0 for x < 1 and 1 at x = 1."
+    },
+    {
+      "front": "Which mode of convergence passes continuity on to the limit function?",
+      "back": "Uniform convergence"
+    },
+    {
+      "front": "What does the Weierstrass M-test need in order to conclude uniform convergence of Σ fₙ?",
+      "back": "Bounds |fₙ| ≤ Mₙ on the whole set, with Σ Mₙ convergent"
+    },
+    {
+      "front": "What does the Weierstrass approximation theorem say about continuous functions on [a, b]?",
+      "back": "Polynomials approximate them uniformly, as closely as you like"
+    },
+    {
+      "front": "Which bounded functions on [a, b] are Riemann integrable, by Lebesgue's criterion?",
+      "back": "Those whose discontinuities form a set of measure zero"
+    },
+    {
+      "front": "Why is the indicator function of the rationals not Riemann integrable on [0, 1]?",
+      "back": "Every upper sum is 1 and every lower sum is 0",
+      "note": "It is Lebesgue integrable, with integral 0, because the rationals have measure zero."
+    },
+    {
+      "front": "What is surprising about the Cantor set's size?",
+      "back": "It is uncountable yet has measure zero"
+    },
+    {
+      "front": "What does the Riemann rearrangement theorem say about a conditionally convergent real series?",
+      "back": "Its terms can be reordered to reach any sum, or to diverge"
+    },
+    {
+      "front": "What does the Banach fixed-point theorem say about a contraction of a nonempty complete metric space?",
+      "back": "It has exactly one fixed point",
+      "note": "Iterating from any start converges to it, which is how existence for ODEs is often proved."
+    },
+    {
+      "front": "What does the dominated convergence theorem require of an a.e. convergent sequence fₙ, to swap limit and integral?",
+      "back": "One integrable g with |fₙ| ≤ g almost everywhere, for all n"
+    },
+    {
+      "front": "What does the Baire category theorem say about a countable intersection of dense open sets in a complete metric space?",
+      "back": "It is still dense"
+    },
+    {
+      "front": "Is an arbitrary intersection of open sets open?",
+      "back": "Not necessarily; only finite intersections are guaranteed",
+      "note": "The intervals (−1/n, 1/n) intersect in the single point {0}."
+    }
+  ]
+}

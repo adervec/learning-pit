@@ -4,6 +4,7 @@
   "description": "A clue, and one word to spell. Made for Spell it and Hands free.",
   "icon": "🔤",
   "tags": ["words", "kids"],
+  "level": "early",
   "cards": [
     { "front": "The animal that says meow", "back": "cat" },
     { "front": "The animal that says woof", "back": "dog" },

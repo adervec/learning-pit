@@ -1667,6 +1667,22 @@ try {
   check(!rolledGames.has('duel'), 'and never lands on a duel alone', [...rolledGames].join(','));
   check(!rolledGames.has('type') && !rolledGames.has('explain'), 'nor on a typing exercise');
 
+  // ---- 74b. the level picker, and what kid mode never shows ----
+  check(!$('[data-id="real-analysis"]') && !$('#level option[value="undergrad"]'), 'a child is never offered university');
+  const pickLevel = async v => {
+    const sel = $('#level');
+    sel.value = v; sel.dispatchEvent(new (frame.contentWindow.Event)('change', { bubbles: true }));
+    await wait(200);
+  };
+  await pickLevel('early');
+  check(!!$('.tile[data-id="counting"]') && !$('.tile[data-id="times-tables"]'), 'a level narrows the shelf in kid mode');
+  await boot();
+  await pickLevel('advanced');
+  check(!!$('.tile[data-id="real-analysis"]') && !$('.tile[data-id="counting"]'), 'advanced shows only advanced');
+  check(profile().opts.level === 'advanced', 'and the choice is remembered');
+  await pickLevel('');
+  check(!!$('.tile[data-id="counting"]'), 'all levels brings the rest back');
+
   // ---- 75. a URL in the paste box is fetched, and sittings count aloud ----
   await boot();
   await click('[data-act="import"]', 250);

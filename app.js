@@ -1,6 +1,6 @@
 import { STICKERS, auditModule, bestTime, bumpStreak, cardKey, cloze, counts, coverage, dayStr, deadlinePlan, decoys, distractors, dueAcross, duplicatesAcross, esc, examScore, examSet, fmt, forecast, growPrompt, hash, ident, judgeTyped,
   letterTiles, mergeConfusions, mergeState, minutesFor, newCards, parseImport, pickSession, rankFor, reminderIcs, schedule, sharpenPrompt, shuffle, slowAfter, spellable, spreadDue, tagTotals, starred, toMarkdown, stickerEarned, troubleSpots,
-  stickersFor, validateModule, weekSummary, weeklyTotals, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
+  LEVELS, atLevel, kidSafe, stickersFor, validateModule, weekSummary, weeklyTotals, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
 
 // Every word on screen is written in English straight into the code as t('…') or t.n(one, other, n);
 // font.js swaps in the reader's language from locales/ (machine translated, and it says so). Without
@@ -64,7 +64,7 @@ const newProfile = (avatar = '◎') => ({
 // Fills gaps in place and returns the SAME object every time — an earlier version rebuilt it
 // on each call, so `opt().x = opt().y` wrote into an object that was already orphaned.
 const OPT_DEFAULTS = { avatar: '◎', kid: false, sound: true, voice: '', size: 12, goal: 20, sort: '',
-  lastAdd: '', theme: 'auto', lastGame: '', text: 100, rate: 0 };
+  lastAdd: '', theme: 'auto', lastGame: '', text: 100, rate: 0, level: '' };
 
 function opt() {
   const p = P();
@@ -85,7 +85,16 @@ function setOpt(patch) {
 
 // The modules this learner should see. Hiding is per profile: one tablet, several kids,
 // and a five-year-old should not have to scroll past Logical Fallacies.
-const visible = () => modules.filter(m => !opt().hidden.includes(m.id));
+// Kid mode never shows university modules, including ones added after the child was set up.
+const visible = () => modules.filter(m => !opt().hidden.includes(m.id) && (!opt().kid || kidSafe(m)));
+
+const LEVEL_NAMES = () => ({ early: t('Early years (3–6)'), primary: t('Primary (6–11)'),
+  middle: t('Middle school (11–14)'), secondary: t('High school (14–18)'),
+  undergrad: t('University, years 1–2'), advanced: t('University, years 3–4') });
+// The chosen level, ignored when nothing on the shelf has it any more — never an empty shelf.
+const shelfLevel = () => visible().some(m => m.level === opt().level) ? opt().level : '';
+// What to pick something new from. What is due stays due whatever the level says.
+const shelf = () => { const level = shelfLevel(); return visible().filter(m => atLevel(m, level)); };
 
 // "The test is on the 24th" is a fact about this learner, not about the module file.
 const deadlines = () => (opt().deadlines ||= {});
@@ -670,7 +679,7 @@ function tile(m) {
 function libraryHtml(q, tag) {
   const srs = P().srs, now = Date.now();
   const workload = m => { const c = counts(m.cards, srs, m.id, now); return c.due * 10 + c.fresh; };
-  const shown = visible()
+  const shown = shelf()
     .filter(m => !tag || m.tags.includes(tag))
     // Alphabetical by default so the shelf stays where a child left it; by workload on request.
     .sort((a, b) => opt().sort === 'due' ? workload(b) - workload(a) || a.title.localeCompare(b.title) : 0);
@@ -715,7 +724,11 @@ let matches = [];
 
 function home() {
   const due = dueEverything();
-  const tags = [...new Set(visible().flatMap(m => m.tags))].slice(0, 10);
+  // The tags most modules share come first, so a big shelf still offers the useful ten.
+  const uses = {};
+  for (const x of shelf().flatMap(m => m.tags)) uses[x] = (uses[x] || 0) + 1;
+  const tags = Object.keys(uses).sort((a, b) => uses[b] - uses[a]).slice(0, 10);
+  const levels = LEVELS.filter(l => visible().some(m => m.level === l));
   const { q = '', tag = '' } = view;
   const doneToday = (P().stats.days || {})[today()] || 0;
   const goal = opt().goal || 0;
@@ -774,6 +787,9 @@ function home() {
     ${!opt().kid && modules.length > 1 ? `<button class="linky addcard" data-act="mockexam">◷ ${t('mock exam')}</button>` : ''}
     ${modules.length > 1 ? `<input id="q" type="search" aria-label="${esc(t('Search cards and modules'))}"
       placeholder="${esc(t('Search cards and modules'))}" value="${esc(q)}">` : ''}
+    ${levels.length > 1 ? `<label class="row">${t('Level')}
+      <select id="level" data-tiles><option value="">${t('All levels')}</option>${levels.map(l =>
+        `<option value="${l}" ${shelfLevel() === l ? 'selected' : ''}>${LEVEL_NAMES()[l]}</option>`).join('')}</select></label>` : ''}
     ${tags.length > 1 || modules.length > 4 ? `<div class="row wrap tagrow">
       ${tags.map(t => `<button class="chip ${t === tag ? 'on' : ''}" data-act="tag" data-k="${esc(t)}">${esc(t)}</button>`).join('')}
       ${modules.length > 4 ? `<button class="chip ${opt().sort === 'due' ? 'on' : ''}" data-act="sort">
@@ -783,6 +799,11 @@ function home() {
     <div id="results">${libraryHtml(q, tag)}</div>
     ${loadErrors.length ? `<p class="warn">${t.n('{n} module could not be loaded:', '{n} modules could not be loaded:', loadErrors.length)}
       ${esc(loadErrors.slice(0, 3).join('; '))}</p>` : ''}`;
+  document.getElementById('level')?.addEventListener('change', e => {
+    view.tag = '';                       // a tag from the old level may match nothing here
+    setOpt({ level: e.target.value });
+    render();
+  });
   const input = document.getElementById('q');
   if (input) {
     input.addEventListener('input', e => {
@@ -1433,6 +1454,9 @@ function editView(id) {
       <label class="stack icon-field">${t('Spoken as')} <small class="dim">(fr, de…)</small>
         <input data-field="lang" value="${esc(m.lang || '')}" maxlength="12" placeholder="—"></label>
     </div>
+    <label class="row">${t('Level')}
+      <select data-field="level" data-tiles><option value="">${t('Any level')}</option>${LEVELS.map(l =>
+        `<option value="${l}" ${m.level === l ? 'selected' : ''}>${LEVEL_NAMES()[l]}</option>`).join('')}</select></label>
     ${auditBanner(m)}
     <h2>${m.cards.length} cards</h2>
     ${m.cards.length > 12 ? `<input id="cardq" type="search" aria-label="${esc(t('Filter cards'))}" placeholder="${esc(t('Filter cards'))}" value="${esc(view.cq || '')}">` : ''}
@@ -1553,7 +1577,7 @@ function editView(id) {
     if (view.cq) { cq.focus(); cq.setSelectionRange(cq.value.length, cq.value.length); }
   }
 
-  const LIMITS = { title: 120, description: 500, icon: 4, tags: 200, lang: 12 };
+  const LIMITS = { title: 120, description: 500, icon: 4, tags: 200, lang: 12, level: 12 };
   for (const el of app.querySelectorAll('[data-field]')) {
     el.addEventListener('change', e => {
       const f = e.target.dataset.field;
@@ -2070,7 +2094,7 @@ function settings() {
       <select data-opt="goal">${[0, 10, 20, 40, 80].map(n => `<option value="${n}" ${opt().goal === n ? 'selected' : ''}>${n || t('off')}</option>`).join('')}</select>
     </label>
     ${modules.length > 1 ? `<h2>${t('Modules {name} can see', { name: esc(state.active) })}</h2>
-      <div class="list">${modules.map(m => `<label class="li">
+      <div class="list">${modules.filter(m => !opt().kid || kidSafe(m)).map(m => `<label class="li">
         <span><span aria-hidden="true">${esc(m.icon || '◈')}</span> ${esc(m.title)} <small>${t.n('{n} card', '{n} cards', m.cards.length)}</small></span>
         <input type="checkbox" data-show="${esc(m.id)}" ${opt().hidden.includes(m.id) ? '' : 'checked'}>
       </label>`).join('')}</div>` : ''}
@@ -3303,7 +3327,7 @@ const ACT = {
   kidplay: () => {
     const srs = P().srs;
     const load = m => { const c = counts(m.cards, srs, m.id); return c.due * 10 + c.fresh; };
-    const pick = visible().slice().sort((a, b) => load(b) - load(a))[0];
+    const pick = shelf().sort((a, b) => load(b) - load(a))[0];
     if (!pick) return;
     ACT.surprise({ dataset: { id: pick.id } });
   },
@@ -3898,7 +3922,7 @@ ${toMarkdown(visible())}`;
     if (matching.length === m.cards.length) return toast(t('That is every card — nothing to split.'));
     const title = await askText(t('Move {n} matching cards into a new module called…', { n: matching.length }), view.cq);
     if (!title) return;
-    const fresh = validateModule({ title, tags: m.tags, icon: m.icon, cards: matching });
+    const fresh = validateModule({ title, tags: m.tags, icon: m.icon, level: m.level, cards: matching });
     fresh.savedAt = Date.now();
     m.cards = m.cards.filter(c => !matching.includes(c));
     state.custom = [...(state.custom || []).filter(c => c.id !== fresh.id), fresh];
@@ -4060,7 +4084,12 @@ ${toMarkdown(visible())}`;
     if (!matches.length) return;
     launch({ id: 'search', title: 'Search results', cards: matches }, 'recall', matches.slice(0, 20), null, false, ACT.drill);
   },
-  subject: el => { hushSpeech(); session = null; view = { name: 'home', tag: el.dataset.k }; render(); },
+  subject: el => {
+    hushSpeech(); session = null;
+    const tag = el.dataset.k;
+    if (!shelf().some(m => m.tags.includes(tag))) setOpt({ level: '' });   // the chosen level has none of it
+    view = { name: 'home', tag }; render();
+  },
   drillconfusion: el => {
     const wanted = new Set([el.dataset.a, el.dataset.b]);
     const cards = [];
@@ -4093,7 +4122,7 @@ ${toMarkdown(visible())}`;
   drilltag: () => {
     // Due cards from every module carrying this tag, oldest first, then anything new.
     const tag = view.tag, srs = P().srs, now = Date.now(), due = [], fresh = [];
-    for (const m of visible().filter(x => x.tags.includes(tag))) {
+    for (const m of shelf().filter(x => x.tags.includes(tag))) {
       for (const c of m.cards) {
         const s = srs[cardKey(m.id, c)];
         const card = { ...c, mid: m.id, from: m.title };
@@ -4139,7 +4168,7 @@ ${toMarkdown(visible())}`;
   learnnew: () => {
     // Whichever module has the most unseen cards — no menu, just start.
     const p = P();
-    const best = visible()
+    const best = shelf()
       .map(m => ({ m, n: counts(m.cards, p.srs, m.id).fresh }))
       .sort((a, b) => b.n - a.n)[0];
     if (!best?.n) return toast(t('Every card has been seen — import or write a new module.'));

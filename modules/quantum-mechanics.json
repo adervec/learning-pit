@@ -1,0 +1,112 @@
+{
+  "id": "quantum-mechanics",
+  "title": "Quantum Mechanics",
+  "description": "States, operators, measurement and the standard solvable systems.",
+  "icon": "⚛️",
+  "level": "advanced",
+  "tags": [
+    "science",
+    "physics"
+  ],
+  "cards": [
+    {
+      "front": "What does |ψ(x)|² give for a normalised wavefunction?",
+      "back": "The probability density of finding the particle at x"
+    },
+    {
+      "front": "Which property of an operator guarantees real measurement results?",
+      "back": "Being Hermitian (self-adjoint)",
+      "note": "Its eigenvectors can also be chosen to form an orthonormal basis."
+    },
+    {
+      "front": "What are the possible results of measuring an observable?",
+      "back": "The eigenvalues of its operator"
+    },
+    {
+      "front": "What is the state immediately after an ideal measurement gives a non-degenerate eigenvalue?",
+      "back": "The corresponding eigenstate"
+    },
+    {
+      "front": "Which equation governs a quantum state between measurements?",
+      "back": "The time-dependent Schrödinger equation, iℏ ∂ψ/∂t = Ĥψ",
+      "note": "The evolution is unitary, so total probability is preserved."
+    },
+    {
+      "front": "What is the commutator of position and momentum, [x̂, p̂]?",
+      "back": "iℏ"
+    },
+    {
+      "front": "What does it mean physically for two observables to commute?",
+      "back": "They share a complete set of eigenstates, so both can be sharp at once"
+    },
+    {
+      "front": "What is the lower bound on Δx·Δp?",
+      "back": "ℏ/2",
+      "note": "It limits the spreads in the state itself, not merely the skill of the experimenter."
+    },
+    {
+      "front": "Why is an energy eigenstate called stationary?",
+      "back": "Only its overall phase changes, so every probability stays constant in time"
+    },
+    {
+      "front": "How do the energy levels of an infinite square well scale with n?",
+      "back": "As n²"
+    },
+    {
+      "front": "What are the energy levels of a quantum harmonic oscillator?",
+      "back": "(n + ½)ℏω, for n = 0, 1, 2, …"
+    },
+    {
+      "front": "Why does the harmonic oscillator have zero-point energy?",
+      "back": "Zero energy would need exact position and exact momentum together, which uncertainty forbids"
+    },
+    {
+      "front": "How do the bound-state energies of hydrogen depend on n?",
+      "back": "As −1/n²",
+      "note": "E = −13.6 eV / n², ignoring fine structure."
+    },
+    {
+      "front": "How does the probability of tunnelling through a wide barrier change with its width?",
+      "back": "It falls off roughly exponentially"
+    },
+    {
+      "front": "For orbital quantum number l, which values can m take?",
+      "back": "The integers from −l to l, 2l + 1 in all"
+    },
+    {
+      "front": "What did the Stern–Gerlach experiment show with silver atoms?",
+      "back": "The beam split into two, so spin is quantised"
+    },
+    {
+      "front": "What happens to a spin-½ state under a 360° rotation?",
+      "back": "It changes sign; it takes 720° to return"
+    },
+    {
+      "front": "What symmetry must a state of identical fermions have under exchange?",
+      "back": "Antisymmetry",
+      "note": "Putting two in the same state gives zero, which is the Pauli exclusion principle."
+    },
+    {
+      "front": "In non-degenerate perturbation theory, what is the first-order energy shift?",
+      "back": "The expectation value of the perturbation in the unperturbed state"
+    },
+    {
+      "front": "What does the variational principle guarantee about the energy of any trial state?",
+      "back": "It is at least the true ground-state energy"
+    },
+    {
+      "front": "What makes a two-particle pure state entangled?",
+      "back": "It cannot be written as a product of one state for each particle"
+    },
+    {
+      "front": "What do violations of Bell inequalities rule out?",
+      "back": "Local hidden-variable theories",
+      "note": "They still allow no faster-than-light signalling."
+    },
+    {
+      "front": "What does the no-cloning theorem forbid?",
+      "back": "Copying an arbitrary unknown quantum state",
+      "note": "It follows from the linearity of quantum evolution."
+    }
+  ]
+}

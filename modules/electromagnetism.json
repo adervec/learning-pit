@@ -1,0 +1,111 @@
+{
+  "id": "electromagnetism",
+  "title": "Electromagnetism",
+  "description": "Fields, circuits and Maxwell's equations.",
+  "icon": "🧲",
+  "level": "undergrad",
+  "tags": [
+    "science",
+    "physics"
+  ],
+  "cards": [
+    {
+      "front": "What does Gauss's law relate the electric flux through a closed surface to?",
+      "back": "The charge enclosed, divided by ε₀"
+    },
+    {
+      "front": "What does Gauss's law for magnetism say does not exist?",
+      "back": "Magnetic monopoles",
+      "note": "The magnetic flux through any closed surface is zero."
+    },
+    {
+      "front": "What induces an EMF around a loop, by Faraday's law?",
+      "back": "A changing magnetic flux through it"
+    },
+    {
+      "front": "What does Lenz's law say about the direction of an induced current?",
+      "back": "It opposes the change in flux that caused it",
+      "note": "The opposite sign would let the current feed itself and break energy conservation."
+    },
+    {
+      "front": "Which term did Maxwell add to Ampère's law?",
+      "back": "The displacement current, from a changing electric field",
+      "note": "Without it charge conservation fails, and there are no electromagnetic waves."
+    },
+    {
+      "front": "What speed do Maxwell's equations predict for waves in a vacuum?",
+      "back": "1/√(μ₀ε₀)",
+      "note": "This matched the measured speed of light, showing light to be an electromagnetic wave."
+    },
+    {
+      "front": "What is the force on a charge q moving with velocity v in fields E and B?",
+      "back": "F = q(E + v × B)"
+    },
+    {
+      "front": "Why does a static magnetic field never change a free charge's speed?",
+      "back": "Its force is always perpendicular to the velocity, so it does no work"
+    },
+    {
+      "front": "What path does a charge follow when moving perpendicular to a uniform magnetic field?",
+      "back": "A circle, of radius mv/(qB)"
+    },
+    {
+      "front": "In electrostatic equilibrium, what is the electric field inside the material of a conductor?",
+      "back": "Zero",
+      "note": "Any field would move free charges until it was cancelled."
+    },
+    {
+      "front": "Where does the excess charge sit on a conductor in electrostatic equilibrium?",
+      "back": "On its surface"
+    },
+    {
+      "front": "How are the electrostatic field and the potential V related?",
+      "back": "E = −∇V",
+      "note": "The field points downhill in potential, perpendicular to equipotentials."
+    },
+    {
+      "front": "How does the field of an infinite line of charge fall off with distance r?",
+      "back": "As 1/r"
+    },
+    {
+      "front": "How does the field of an infinite uniformly charged plane change with distance?",
+      "back": "It does not; it is uniform"
+    },
+    {
+      "front": "At large distances, how does a static electric dipole's field fall off?",
+      "back": "As 1/r³",
+      "note": "The two opposite charges nearly cancel, losing one power of r."
+    },
+    {
+      "front": "How is the energy stored in a capacitor written in terms of C and V?",
+      "back": "½CV²"
+    },
+    {
+      "front": "What happens to the capacitance of an isolated capacitor when a dielectric fills the gap?",
+      "back": "It rises by the dielectric constant κ",
+      "note": "The material polarises and partly cancels the field between the plates."
+    },
+    {
+      "front": "What is the time constant of a series RC circuit?",
+      "back": "RC",
+      "note": "After one time constant, a charging capacitor is about 63% full."
+    },
+    {
+      "front": "Why does the current through an inductor not jump instantly?",
+      "back": "That would need an infinite voltage, since V = L dI/dt"
+    },
+    {
+      "front": "At what angular frequency does an ideal LC circuit oscillate?",
+      "back": "1/√(LC)"
+    },
+    {
+      "front": "What does the Poynting vector describe?",
+      "back": "Energy flow per unit area per unit time in the electromagnetic field",
+      "note": "S = (1/μ₀) E × B."
+    },
+    {
+      "front": "In a plane electromagnetic wave in a vacuum, how are E, B and the direction of travel arranged?",
+      "back": "Mutually perpendicular, with E and B in phase"
+    }
+  ]
+}

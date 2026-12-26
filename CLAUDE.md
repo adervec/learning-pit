@@ -58,7 +58,7 @@ only passes `node --check` has not been tested.
 ## Shape of the data
 
 ```js
-module = { id, title, description, icon, tags[], src?,
+module = { id, title, description, icon, tags[], level?, src?,
            cards: [{ id?, front, back, hint?, note?, image?, audio?, source?, alt?[], options?[] }] }
 state  = { active, settings: {clientId, lastSync, lastBackup, nudged}, custom: [module…],
            profiles: { name: { srs: { "moduleId:cardId": {reps,lapses,ease,interval,due,t,susp?,log?} },
