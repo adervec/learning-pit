@@ -834,7 +834,8 @@ try {
   check(profile().stats.correct === 1, 'and scores a hit');
   check($('.verdict').textContent.includes(realAnswer[asked2]), 'the real answer is always shown');
   await click('[data-act="next"]', 250);
-  check(!!$('.claim') && $('.claim').textContent.trim() !== claimed, 'then a fresh claim');
+  // The question, not the claim: a lie is drawn at random and may borrow the same answer twice.
+  check(!!$('.claim') && $('.card .face').textContent.trim().split('\n')[0].trim() !== asked2, 'then a fresh claim');
 
   // ---- 40. one button starts something suitable, and varies it ----
   await boot();
@@ -1682,6 +1683,27 @@ try {
   check(profile().opts.level === 'advanced', 'and the choice is remembered');
   await pickLevel('');
   check(!!$('.tile[data-id="counting"]'), 'all levels brings the rest back');
+
+  // ---- 74c. find it on the map ----
+  await boot();
+  await click('[data-act="open"][data-id="where-on-earth"]');
+  await click('[data-game="place"]', 300);
+  check(await until(() => $('#map .land')), 'the map is drawn');
+  check($('[data-act="mapguess"]').disabled, 'and there is nothing to guess until a pin is down');
+  const tapMap = () => {
+    const box = $('#map').getBoundingClientRect();
+    $('#map').dispatchEvent(new (frame.contentWindow.MouseEvent)('click',
+      { bubbles: true, clientX: box.left + box.width / 2, clientY: box.top + box.height / 2 }));
+  };
+  tapMap();
+  await wait(150);
+  check(+$('#map').getAttribute('viewBox').split(' ')[2] < 100, 'the first tap flies in');
+  check(Math.abs(+$('#map .pin').getAttribute('cx')) < 1, 'with the pin where the finger was', $('#map .pin').getAttribute('cx'));
+  await click('[data-act="mapguess"]', 200);
+  check(!!$('#map .there') && !!$('.verdict b')?.textContent, 'guessing shows the real place');
+  check(profile().stats.reviews === 1, 'and grades the card once');
+  await click('[data-act="next"]', 200);
+  check(!$('#map .pin') && $('.pcount').textContent.startsWith('1 '), 'the next card starts with a clear map');
 
   // ---- 75. a URL in the paste box is fetched, and sittings count aloud ----
   await boot();

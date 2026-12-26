@@ -374,6 +374,18 @@ label.row small { margin-inline-start: -6px; }
 .asking { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 16px 0 18px; }
 .asking b { font-size: clamp(1.7rem, 9vw, 2.6rem); font-weight: 650; }
 .asking .speak { position: static; opacity: .6; }
+.place-clue { text-align: center; margin: 12px 0; }
+.place-clue .cardimg { max-height: 18dvh; margin: 0 auto 8px; display: block; }
+.map { display: block; width: 100%; aspect-ratio: 3 / 2; max-height: 44dvh; margin-bottom: 12px; cursor: crosshair;
+  background: var(--sunk); border: 1px solid var(--line); border-radius: var(--r); touch-action: manipulation; }
+.map + .row > * { margin: 0; }
+.map .land { fill: color-mix(in srgb, var(--good) 28%, var(--surface)); stroke: var(--dim); stroke-width: 1px; }
+.map .borders { fill: none; stroke: var(--dim); stroke-width: .6px; opacity: .7; }
+.map .off { fill: none; stroke: var(--ink); stroke-width: 2px; stroke-dasharray: 5 4; }
+.map circle { stroke: var(--ink); stroke-width: 2px; }
+.map .pin { fill: var(--copper); }
+.map .there { fill: var(--good); }
+.map path, .map circle { vector-effect: non-scaling-stroke; pointer-events: none; }
 .pics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 .pictile {
   background: var(--raised); border: 2px solid var(--line); border-radius: 18px; padding: 8px;

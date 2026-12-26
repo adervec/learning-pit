@@ -747,6 +747,18 @@ const GROWN_UP = ['undergrad', 'advanced'];
 export const kidSafe = m => !GROWN_UP.includes(m.level);
 export const atLevel = (m, level) => !level || !m.level || m.level === level;
 
+/** Great-circle distance in kilometres between two [latitude, longitude] pairs. */
+export function distanceKm([lat1, lon1], [lat2, lon2]) {
+  const rad = Math.PI / 180, dLat = (lat2 - lat1) * rad, dLon = (lon2 - lon1) * rad;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(lat1 * rad) * Math.cos(lat2 * rad) * Math.sin(dLon / 2) ** 2;
+  return 2 * 6371 * Math.asin(Math.min(1, Math.sqrt(h)));
+}
+
+/** 5000 for the exact spot, falling away with distance; a guess across the world is worth nearly nothing. */
+export const placePoints = km => Math.round(5000 * Math.exp(-km / 2000));
+// ponytail: one tolerance for everywhere. A country the size of Russia could use a wider one per card.
+export const placeGrade = (km, kid = false) => km <= 250 ? 'easy' : km <= (kid ? 2000 : 1000) ? 'good' : 'again';
+
 export function validateModule(m) {
   if (!m || typeof m !== 'object' || Array.isArray(m)) throw new Error('module must be an object');
   const name = str(m.id, 64) || str(m.title, 64);
@@ -774,6 +786,9 @@ export function validateModule(m) {
     // data URIs and http(s) — never javascript: or anything else that could execute.
     const img = str(c.image ?? c.img ?? c.picture, 400000);
     if (/^(data:image\/(png|jpe?g|webp|gif|avif);base64,|https?:\/\/)/i.test(img)) out.image = img;
+    // Where on Earth the answer is, [latitude, longitude], for the map game.
+    if (Array.isArray(c.at) && c.at.length === 2 && c.at.every(Number.isFinite)
+      && Math.abs(c.at[0]) <= 90 && Math.abs(c.at[1]) <= 180) out.at = [c.at[0], c.at[1]];
     // Other wordings this card will accept: "USA" as well as "the United States".
     const alts = (Array.isArray(c.alt ?? c.also ?? c.accept) ? (c.alt ?? c.also ?? c.accept) : [])
       .map(x => str(x, 200)).filter(x => x && x !== back).slice(0, 5);

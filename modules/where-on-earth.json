@@ -1,0 +1,283 @@
+{
+  "id": "where-on-earth",
+  "title": "Where on Earth?",
+  "description": "A clue, a map, and how far off you were. Landmarks and natural wonders.",
+  "icon": "🌍",
+  "level": "secondary",
+  "tags": [
+    "geography",
+    "places"
+  ],
+  "cards": [
+    {
+      "front": "Incan citadel on a ridge above the Urubamba river, abandoned in the 1500s",
+      "back": "Machu Picchu",
+      "note": "Peru, about 2,430 m up in the Andes.",
+      "at": [
+        -13.16,
+        -72.55
+      ]
+    },
+    {
+      "front": "Rose-coloured tombs cut into sandstone cliffs by the Nabataeans",
+      "back": "Petra",
+      "note": "Jordan. Its wealth came from controlling water and caravan routes.",
+      "at": [
+        30.33,
+        35.44
+      ]
+    },
+    {
+      "front": "The largest religious monument on Earth, ringed by a wide moat in the jungle",
+      "back": "Angkor Wat",
+      "note": "Cambodia. Built for Vishnu in the 12th century, later Buddhist.",
+      "at": [
+        13.41,
+        103.87
+      ]
+    },
+    {
+      "front": "White marble tomb a Mughal emperor raised for his wife",
+      "back": "Taj Mahal",
+      "note": "Agra, India. Shah Jahan built it for Mumtaz Mahal.",
+      "at": [
+        27.18,
+        78.04
+      ]
+    },
+    {
+      "front": "Nearly 900 stone figures on a volcanic island over 3,000 km from the mainland",
+      "back": "Easter Island (Rapa Nui)",
+      "note": "A territory of Chile in the Pacific.",
+      "at": [
+        -27.12,
+        -109.35
+      ]
+    },
+    {
+      "front": "Red sandstone monolith sacred to the Anangu people",
+      "back": "Uluru",
+      "note": "Central Australia.",
+      "at": [
+        -25.34,
+        131.04
+      ]
+    },
+    {
+      "front": "The highest point above sea level",
+      "back": "Mount Everest",
+      "note": "8,849 m, on the border of Nepal and China.",
+      "at": [
+        27.99,
+        86.93
+      ]
+    },
+    {
+      "front": "Africa's highest mountain, with ice near its summit close to the equator",
+      "back": "Kilimanjaro",
+      "note": "Tanzania. A dormant volcano, 5,895 m.",
+      "at": [
+        -3.07,
+        37.36
+      ]
+    },
+    {
+      "front": "A curtain of water called \"the smoke that thunders\", on the Zambezi",
+      "back": "Victoria Falls",
+      "note": "Mosi-oa-Tunya, on the border of Zambia and Zimbabwe.",
+      "at": [
+        -17.92,
+        25.86
+      ]
+    },
+    {
+      "front": "The world's highest uninterrupted waterfall, dropping off a table mountain",
+      "back": "Angel Falls",
+      "note": "Venezuela, about 979 m.",
+      "at": [
+        5.97,
+        -62.54
+      ]
+    },
+    {
+      "front": "A mile-deep canyon cut by the Colorado River",
+      "back": "Grand Canyon",
+      "note": "Arizona, United States.",
+      "at": [
+        36.1,
+        -112.1
+      ]
+    },
+    {
+      "front": "A buried Roman town, preserved by ash in AD 79",
+      "back": "Pompeii",
+      "note": "Near Naples, Italy, beneath Vesuvius.",
+      "at": [
+        40.75,
+        14.49
+      ]
+    },
+    {
+      "front": "Prehistoric ring of sarsens lined up with the solstices",
+      "back": "Stonehenge",
+      "note": "Wiltshire, England.",
+      "at": [
+        51.18,
+        -1.83
+      ]
+    },
+    {
+      "front": "Cathedral turned mosque in the city that spans two continents",
+      "back": "Hagia Sophia",
+      "note": "Istanbul, Turkey. Completed in 537.",
+      "at": [
+        41.01,
+        28.98
+      ]
+    },
+    {
+      "front": "The last surviving wonder of the ancient world",
+      "back": "Great Pyramid of Giza",
+      "note": "Egypt, built for the pharaoh Khufu around 2560 BC.",
+      "at": [
+        29.98,
+        31.13
+      ]
+    },
+    {
+      "front": "The canal that saves ships the trip around South America",
+      "back": "Panama Canal",
+      "note": "Opened in 1914. Its locks lift ships about 26 m.",
+      "at": [
+        9.08,
+        -79.68
+      ]
+    },
+    {
+      "front": "The canal that joins the Mediterranean to the Red Sea",
+      "back": "Suez Canal",
+      "note": "Egypt, opened in 1869. It has no locks.",
+      "at": [
+        30.5,
+        32.35
+      ]
+    },
+    {
+      "front": "The deepest lake, holding about a fifth of the world's unfrozen fresh surface water",
+      "back": "Lake Baikal",
+      "note": "Siberia, Russia, about 1,640 m deep.",
+      "at": [
+        53.5,
+        108
+      ]
+    },
+    {
+      "front": "The lowest exposed land on Earth, beside water too salty for fish",
+      "back": "Dead Sea",
+      "note": "About 430 m below sea level.",
+      "at": [
+        31.5,
+        35.48
+      ]
+    },
+    {
+      "front": "Islands whose finches and tortoises helped shape Darwin's thinking",
+      "back": "Galápagos Islands",
+      "note": "Ecuador.",
+      "at": [
+        -0.6,
+        -90.6
+      ]
+    },
+    {
+      "front": "The largest coral reef system in the world",
+      "back": "Great Barrier Reef",
+      "note": "Off Queensland, Australia, over 2,300 km long.",
+      "at": [
+        -18.3,
+        147.7
+      ]
+    },
+    {
+      "front": "The world's largest salt flat, a mirror after rain",
+      "back": "Salar de Uyuni",
+      "note": "Bolivia, at about 3,650 m.",
+      "at": [
+        -20.13,
+        -67.49
+      ]
+    },
+    {
+      "front": "Desert city of manuscripts at the edge of the Sahara, once a hub of Islamic learning",
+      "back": "Timbuktu",
+      "note": "Mali.",
+      "at": [
+        16.77,
+        -3.01
+      ]
+    },
+    {
+      "front": "Eleven churches carved downward out of solid rock",
+      "back": "Lalibela",
+      "note": "Ethiopia, around the 12th and 13th centuries.",
+      "at": [
+        12.03,
+        39.04
+      ]
+    },
+    {
+      "front": "A city abandoned after a reactor exploded in 1986",
+      "back": "Pripyat, by Chernobyl",
+      "note": "Ukraine.",
+      "at": [
+        51.4,
+        30.06
+      ]
+    },
+    {
+      "front": "An army of thousands of life-sized clay soldiers guarding an emperor",
+      "back": "Terracotta Army",
+      "note": "Near Xi'an, China, for Qin Shi Huang.",
+      "at": [
+        34.38,
+        109.28
+      ]
+    },
+    {
+      "front": "The strait that separates Asia from North America",
+      "back": "Bering Strait",
+      "note": "About 85 km wide at its narrowest.",
+      "at": [
+        65.8,
+        -169
+      ]
+    },
+    {
+      "front": "A narrow sea passage between Europe and Africa, guarded by a famous rock",
+      "back": "Strait of Gibraltar",
+      "note": "About 14 km wide at its narrowest.",
+      "at": [
+        35.97,
+        -5.5
+      ]
+    },
+    {
+      "front": "Maya city whose stepped pyramid shows a serpent of shadow at the equinoxes",
+      "back": "Chichén Itzá",
+      "note": "Yucatán, Mexico.",
+      "at": [
+        20.68,
+        -88.57
+      ]
+    },
+    {
+      "front": "The vault that stores the world's spare seeds in Arctic permafrost",
+      "back": "Svalbard Global Seed Vault",
+      "note": "Norway, far north of the mainland.",
+      "at": [
+        78.24,
+        15.49
+      ]
+    }
+  ]
+}

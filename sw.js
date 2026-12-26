@@ -1,7 +1,7 @@
 // ponytail: network-first, cache as fallback. Always fresh when online, works on a
 // tablet in a car when not. Bump VERSION only if you ever need to evict the cache.
 const VERSION = 'pit-v1';
-const SHELL = ['./', './index.html', './app.css', './app.js', './core.js',
+const SHELL = ['./', './index.html', './app.css', './app.js', './core.js', './world.js',
   './icon.svg', './icon-180.png', './icon-192.png', './manifest.webmanifest', './PROMPT.md'];
 
 self.addEventListener('install', e => {

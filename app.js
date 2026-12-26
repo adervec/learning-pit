@@ -1,6 +1,6 @@
 import { STICKERS, auditModule, bestTime, bumpStreak, cardKey, cloze, counts, coverage, dayStr, deadlinePlan, decoys, distractors, dueAcross, duplicatesAcross, esc, examScore, examSet, fmt, forecast, growPrompt, hash, ident, judgeTyped,
   letterTiles, mergeConfusions, mergeState, minutesFor, newCards, parseImport, pickSession, rankFor, reminderIcs, schedule, sharpenPrompt, shuffle, slowAfter, spellable, spreadDue, tagTotals, starred, toMarkdown, stickerEarned, troubleSpots,
-  LEVELS, atLevel, kidSafe, stickersFor, validateModule, weekSummary, weeklyTotals, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
+  LEVELS, atLevel, distanceKm, kidSafe, placeGrade, placePoints, stickersFor, validateModule, weekSummary, weeklyTotals, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
 
 // Every word on screen is written in English straight into the code as t('…') or t.n(one, other, n);
 // font.js swaps in the reader's language from locales/ (machine translated, and it says so). Without
@@ -2448,6 +2448,7 @@ function clearCardState(s) {
   s.peek = false;
   s.sub = null;
   s.steps = null;
+  s.pin = s.zoom = s.off = null;
 }
 
 function progress() {
@@ -2483,7 +2484,14 @@ function finish() {
 }
 
 // Exercise names and hints are shown through t(g.label) / t(g.hint).
-// i18n-keys: Recall | Flip the card, rate yourself | Study first | See a few, then be asked them | Identify | Pick the right answer | Write it | Type the answer from memory | Explain it | Write what you remember, then check yourself | Fill the blank | One word missing from the answer | Hands free | It asks aloud, you answer out loud | Say it | Hear it, then say it yourself | Ladder | Each card asked the way it has earned | Duel | Everyone on this device takes turns | Sort | Which module does this card belong to? | Number pad | Tap the digits, no keyboard | True or false | Is that really the answer? | Point at it | Hear the word, tap the picture | Write it out | Trace the word with a finger | Spell it | Build the answer from letters | Order it | Put the steps in the right order | Speed round | One minute, as many as you can | Match | Pair them up, no timer
+// i18n-keys: Recall | Flip the card, rate yourself | Study first | See a few, then be asked them | Identify | Pick the right answer | Write it | Type the answer from memory | Explain it | Write what you remember, then check yourself | Fill the blank | One word missing from the answer | Hands free | It asks aloud, you answer out loud | Say it | Hear it, then say it yourself | Ladder | Each card asked the way it has earned | Duel | Everyone on this device takes turns | Sort | Which module does this card belong to? | Number pad | Tap the digits, no keyboard | True or false | Is that really the answer? | Point at it | Hear the word, tap the picture | Find it on the map | Tap where it is, scored by distance | Write it out | Trace the word with a finger | Spell it | Build the answer from letters | Order it | Put the steps in the right order | Speed round | One minute, as many as you can | Match | Pair them up, no timer
+let world = null;       // the map's outlines, once the map game has asked for them
+const numText = n => window.appFont?.fmt?.number ? window.appFont.fmt.number(n, { max: 0 }) : String(n);
+const farText = km => window.appFont?.fmt?.distance ? window.appFont.fmt.distance(km * 1000, 0) : Math.round(km) + ' km';
+function movePin(x, y) {
+  session.pin = [Math.max(-180, Math.min(180, x)), Math.max(-85, Math.min(60, y))];
+}
+
 const GAMES = {
   recall: {
     label: 'Recall', glyph: '◈', hint: 'Flip the card, rate yourself', min: 1, group: 'drill',
@@ -2981,6 +2989,57 @@ const GAMES = {
     },
   },
 
+  // Guess the place, scored by how far off you were. The map is Natural Earth's outline, shipped
+  // with the app (world.js) and loaded only when the game is: no tiles, no network, no key.
+  // The first tap flies in, because on a phone a fingertip on the whole world covers a country.
+  place: {
+    label: 'Find it on the map', glyph: '📍', hint: 'Tap where it is, scored by distance', min: 1, group: 'play',
+    filter: c => !!c.at,
+    start(s) {
+      s.queue = s.cards.slice(); s.total = s.queue.length; s.points = 0; s.pin = s.zoom = s.off = null;
+      if (!world) import('./world.js').then(w => { world = w; if (session === s) render(); })
+        .catch(() => toast(t('The map could not be loaded. Try again online.')));
+    },
+    frame() {
+      const s = session, c = s.queue[0];
+      if (!c) return finish();
+      const done = s.off != null, there = [c.at[1], -c.at[0]], pin = s.pin;
+      const across = done && Math.abs(there[0] - pin[0]) > 180;      // the short way round leaves the map
+      let v = { x: 0, y: -13, w: 360 };
+      if (done && !across) {
+        const w = Math.max(60, Math.abs(there[0] - pin[0]) * 1.7, Math.abs(there[1] - pin[1]) * 2.6);
+        if (w < 360) v = { x: (there[0] + pin[0]) / 2, y: (there[1] + pin[1]) / 2, w };
+      } else if (s.zoom) v = { x: s.zoom[0], y: s.zoom[1], w: 72 };
+      const h = v.w * 2 / 3, px = v.w / 360, dot = (p, cls) =>
+        `<circle class="${cls}" cx="${p[0]}" cy="${p[1]}" r="${5 * px}"/>`;
+      app.innerHTML = `
+        ${progress()}
+        <div class="place-clue">${pic(c)}<b>${fmt(c.front)}</b></div>
+        <svg class="map" id="map" tabindex="0" role="application" aria-label="${esc(t('World map. Arrow keys move the pin, Enter guesses.'))}"
+          viewBox="${v.x - v.w / 2} ${v.y - h / 2} ${v.w} ${h}">
+          ${world ? `<path class="land" d="${world.LAND}"/><path class="borders" d="${world.BORDERS}"/>` : ''}
+          ${done && !across ? `<path class="off" d="M${pin}L${there}"/>` : ''}
+          ${done ? dot(there, 'there') : ''}${pin ? dot(pin, 'pin') : ''}
+        </svg>
+        ${done ? `<div class="verdict ${placeGrade(s.off, opt().kid) === 'again' ? 'wrong' : 'exact'}" role="status"><b>${fmt(c.back)}</b>
+            <p>${t('{distance} away', { distance: esc(farText(s.off)) })} · ${t('{n} points', { n: numText(placePoints(s.off)) })}
+              · ${t('total {n}', { n: numText(s.points) })}</p></div>
+          ${note(c)}<div class="row"><button class="btn wide" data-act="next">${t('Continue')}</button></div>`
+        : `<div class="row"><button class="ghost" data-act="mapout" ${s.zoom ? '' : 'disabled'}>${t('Whole world')}</button>
+            <button class="btn grow" data-act="mapguess" ${pin ? '' : 'disabled'}>${pin ? t('Guess here') : t('Tap the map')}</button></div>`}`;
+      const map = document.getElementById('map');
+      if (!done) {
+        map.addEventListener('click', e => {
+          const at = new DOMPoint(e.clientX, e.clientY).matrixTransform(map.getScreenCTM().inverse());
+          movePin(at.x, at.y);
+          if (!s.zoom) s.zoom = s.pin;
+          render();
+        });
+        map.focus({ preventScroll: true });
+      }
+    },
+  },
+
   // Writing it is how a five-year-old learns a word, and a tablet is a slate. Nothing here
   // recognises handwriting — the child writes, then sees the answer and says whether they had
   // it. ponytail: a tracing scorer would be guesswork; the eye that matters is already there.
@@ -3307,7 +3366,7 @@ const ACT = {
       + '1–4 — pick an option or a picture · t / f — true or false · '
       + 'digits and enter — the number pad · '
       + 'ctrl/⌘ + enter — check a write-up · s — star this card · u — undo the last answer · '
-      + '1–8 — place the next step · swipe a revealed card left or right · '
+      + 'arrows, + and enter — the map · 1–8 — place the next step · swipe a revealed card left or right · '
       + '/ — search the library · esc — back · ? — this list',
     ok: 'Got it',
   }),
@@ -4193,6 +4252,8 @@ ${toMarkdown(visible())}`;
     if (u.queue) s.queue = u.queue;
     if (u.missed) s.missed = u.missed; else delete s.missed;
     s.flipped = false; s.opts = null; s.picked = null; s.verdict = null; s.guess = ''; s.sub = null; s.peek = false;
+    s.pin = s.zoom = s.off = null;
+    if (u.points != null) s.points = u.points;
     save();
     render();
     say(t('Undone.'));
@@ -4429,6 +4490,16 @@ ${toMarkdown(visible())}`;
     render();
   },
   sayback: () => { const c = session?.queue[0]; if (c) speak(c.back, true, null, c); },
+  mapout: () => { session.zoom = null; render(); },
+  mapguess: () => {
+    const s = session, c = s.queue[0];
+    if (!s.pin || s.off != null) return;
+    s.off = distanceKm(c.at, [-s.pin[1], s.pin[0]]);
+    grade(c, placeGrade(s.off, opt().kid));
+    if (s.undo) s.undo.points = s.points;
+    s.points += placePoints(s.off);
+    render();
+  },
   next: () => {
     const s = session;
     s.queue.shift();
@@ -4615,6 +4686,19 @@ document.addEventListener('keydown', e => {
     if (typing) return;
     if ('1234'.includes(k)) return hit(`[data-act="point"][data-i="${+k - 1}"]`);
     if (k === 'Enter' || k === ' ') return hit('[data-act="next"]');
+  } else if (s.key === 'place') {
+    if (typing) return;
+    const by = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[k];
+    if (by && s.off == null) {
+      e.preventDefault();
+      const step = s.zoom ? 1 : 5, [x, y] = s.pin || [0, 0];
+      movePin(x + by[0] * step, y + by[1] * step);
+      if (s.zoom) s.zoom = s.pin;
+      return render();
+    }
+    if ((k === '+' || k === '=') && s.pin && s.off == null) { s.zoom = s.pin; return render(); }
+    if (k === '-') return hit('[data-act="mapout"]');
+    if (k === 'Enter' || (k === ' ' && s.off != null)) return hit(s.off == null ? '[data-act="mapguess"]' : '[data-act="next"]');
   } else if (s.key === 'pad') {
     if (typing) return;
     if (/^[0-9]$/.test(k)) return hit(`[data-act="padtap"][data-n="${k}"]`);

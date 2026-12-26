@@ -176,6 +176,7 @@ running, and never one that kid mode hides — so studying is one tap rather tha
 | **Duel** | everyone on the device (up to four) takes turns, each answer scored to whoever gave it, ending on a table of who got what |
 | **Sort** | which of two modules does this card belong to? |
 | **True or false** | a question paired with an answer that is right half the time and borrowed from another card the rest; the real answer is always shown afterwards |
+| **Find it on the map** | tap where a place is on a world map, scored by how far off you were; cards need an `at` |
 | **Point at it** | hear the word, tap the right picture — the one game a child who cannot read yet can play alone |
 | **Number pad** | tap a numeric answer in on big keys, no keyboard covering half a tablet |
 | **Write it out** | a slate: write the answer with a finger, reveal it in faint outline to trace, then say whether you had it. Nothing here recognises handwriting — the eye that matters is already in the room |

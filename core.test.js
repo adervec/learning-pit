@@ -1,6 +1,6 @@
 // node core.test.js  — fails loudly if the scheduling / merge / validation logic breaks.
 import assert from 'node:assert/strict';
-import { DAY, LEECH_AT, STICKERS, stickersFor, stickerEarned, auditModule, bestTime, bumpStreak, cardKey, cloze, counts, dayStr, deadlinePlan, decoys, distractors, dueAcross, duplicatesAcross, weeklyTotals, esc, examScore, examSet, fmt, forecast, growPrompt, hash, ident, judgeTyped, newCards, keyPoints, coverage, letterTiles, levenshtein, mergeConfusions, mergeState, minutesFor, pace, parseImport, pickSession, rankFor, schedule, reminderIcs, sharpenPrompt, slowAfter, spreadDue, tagTotals, spellable, starred, toMarkdown, troubleSpots, validateModule, LEVELS, kidSafe, atLevel, weekSummary, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
+import { DAY, LEECH_AT, STICKERS, stickersFor, stickerEarned, auditModule, bestTime, bumpStreak, cardKey, cloze, counts, dayStr, deadlinePlan, decoys, distractors, dueAcross, duplicatesAcross, weeklyTotals, esc, examScore, examSet, fmt, forecast, growPrompt, hash, ident, judgeTyped, newCards, keyPoints, coverage, letterTiles, levenshtein, mergeConfusions, mergeState, minutesFor, pace, parseImport, pickSession, rankFor, schedule, reminderIcs, sharpenPrompt, slowAfter, spreadDue, tagTotals, spellable, starred, toMarkdown, troubleSpots, validateModule, distanceKm, placePoints, placeGrade, LEVELS, kidSafe, atLevel, weekSummary, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
 
 const T = 1_700_000_000_000;
 const cards = Array.from({ length: 10 }, (_, i) => ({ front: `q${i}`, back: `a${i}` }));
@@ -1089,6 +1089,20 @@ assert.equal(listItems({ front: 'Repeat', back: 'a; b; a' }), null, 'repeated it
   assert.ok(LEVELS.filter(l => !kidSafe({ level: l })).join() === 'undergrad,advanced', 'only university is kept from children');
   assert.ok(kidSafe({}) && atLevel({}, 'early'), 'a module without a level shows everywhere');
   assert.ok(atLevel({ level: 'early' }, '') && !atLevel({ level: 'early' }, 'middle'), 'a chosen level narrows');
+}
+
+// --- the map game: distance, points, and what counts as knowing it ---
+{
+  assert.ok(Math.abs(distanceKm([48.86, 2.35], [51.51, -0.13]) - 344) < 5, 'Paris to London is about 344 km');
+  assert.ok(Math.abs(distanceKm([0, 179], [0, -179]) - 222) < 2, 'and the date line is not a wall');
+  assert.equal(distanceKm([10, 20], [10, 20]), 0);
+  assert.equal(placePoints(0), 5000);
+  assert.ok(placePoints(20000) < 5, 'the far side of the world is worth nothing');
+  assert.deepEqual([100, 800, 1500].map(km => placeGrade(km)), ['easy', 'good', 'again']);
+  assert.equal(placeGrade(1500, true), 'good', 'a child gets more room');
+  const at = v => validateModule({ title: 'P', cards: [{ front: 'q', back: 'a', at: v }] }).cards[0].at;
+  assert.deepEqual(at([48.86, 2.35]), [48.86, 2.35]);
+  for (const bad of [[91, 0], [0, 181], ['1', 2], [1], 'x', [NaN, 0]]) assert.equal(at(bad), undefined, 'a bad place is dropped');
 }
 
 console.log('core.js ok');

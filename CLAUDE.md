@@ -59,7 +59,7 @@ only passes `node --check` has not been tested.
 
 ```js
 module = { id, title, description, icon, tags[], level?, src?,
-           cards: [{ id?, front, back, hint?, note?, image?, audio?, source?, alt?[], options?[] }] }
+           cards: [{ id?, front, back, hint?, note?, image?, audio?, source?, at?: [lat, lon], alt?[], options?[] }] }
 state  = { active, settings: {clientId, lastSync, lastBackup, nudged}, custom: [module…],
            profiles: { name: { srs: { "moduleId:cardId": {reps,lapses,ease,interval,due,t,susp?,log?} },
                                stats: {reviews,correct,streak,bestStreak,lastDay,rested,stars,rank,
