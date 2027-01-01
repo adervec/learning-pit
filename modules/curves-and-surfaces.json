@@ -47,7 +47,8 @@
     },
     {
       "front": "Gaussian curvature of a cylinder",
-      "back": "0, so it unrolls flat"
+      "back": "0",
+      "note": "So it unrolls flat."
     },
     {
       "front": "Sign of the Gaussian curvature at an ordinary (nondegenerate) saddle point",
@@ -76,7 +77,8 @@
     },
     {
       "front": "Total Gaussian curvature of any torus",
-      "back": "Zero, because its Euler characteristic is 0"
+      "back": "0",
+      "note": "Its Euler characteristic is 0."
     },
     {
       "front": "Angles of a geodesic triangle on the unit sphere add up to",
@@ -89,6 +91,46 @@
     {
       "front": "Hopf–Rinow theorem, for a connected surface or manifold",
       "back": "It is complete as a metric space exactly when geodesics can be extended for ever"
+    },
+    {
+      "front": "Curvature of the parabola y = x² at its lowest point",
+      "back": "2"
+    },
+    {
+      "front": "Curvature of a helix (a cos t, a sin t, bt), a > 0",
+      "back": "a/(a² + b²)"
+    },
+    {
+      "front": "Torsion of any curve that lies in a plane",
+      "back": "0"
+    },
+    {
+      "front": "Mean curvature of a sphere of radius r, up to sign",
+      "back": "1/r"
+    },
+    {
+      "front": "Surface swept out by a catenary turned round its axis, which is minimal",
+      "back": "The catenoid"
+    },
+    {
+      "front": "Minimal surface that the catenoid can be bent into without stretching",
+      "back": "The helicoid"
+    },
+    {
+      "front": "Which classic surface of revolution has constant Gaussian curvature −1?",
+      "back": "The pseudosphere"
+    },
+    {
+      "front": "Geodesics of a flat plane",
+      "back": "Straight lines"
+    },
+    {
+      "front": "Total curvature of a simple closed plane curve, by Hopf's Umlaufsatz",
+      "back": "2π or −2π, depending on direction"
+    },
+    {
+      "front": "Principal curvatures of a cylinder of radius r, up to sign",
+      "back": "One is 1/r, the other 0"
     }
   ]
 }

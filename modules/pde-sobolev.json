@@ -92,6 +92,46 @@
     {
       "front": "Is global smooth existence known for 3D incompressible Navier–Stokes?",
       "back": "No, it is a Millennium Prize problem"
+    },
+    {
+      "front": "Critical exponent p* for W^{1,2}(ℝ³)",
+      "back": "6"
+    },
+    {
+      "front": "Weak derivative of |x|",
+      "back": "The sign function"
+    },
+    {
+      "front": "Weak derivative of the Heaviside step, as a distribution",
+      "back": "The Dirac delta"
+    },
+    {
+      "front": "Dual space of H¹₀(Ω)",
+      "back": "H⁻¹(Ω)"
+    },
+    {
+      "front": "For which s is H^s(ℝⁿ) inside the bounded continuous functions?",
+      "back": "s > n/2"
+    },
+    {
+      "front": "Smallest Dirichlet eigenvalue of −d²/dx² on (0, π)",
+      "back": "1"
+    },
+    {
+      "front": "Dirichlet eigenvalues of −d²/dx² on (0, L)",
+      "back": "(kπ/L)², k = 1, 2, 3, …"
+    },
+    {
+      "front": "Energy kept constant by the wave equation u_tt = Δu",
+      "back": "½∫(|u_t|² + |∇u|²)"
+    },
+    {
+      "front": "What does the trace theorem let a W^{1,p} function have?",
+      "back": "Boundary values, as an Lᵖ function there"
+    },
+    {
+      "front": "Speed of the shock in Burgers' equation joining u_L and u_R",
+      "back": "(u_L + u_R)/2"
     }
   ]
 }

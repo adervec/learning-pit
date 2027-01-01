@@ -97,6 +97,46 @@
     {
       "front": "Donsker's theorem",
       "back": "Rescaled random walks with iid steps of mean zero and finite variance converge in distribution to Brownian motion"
+    },
+    {
+      "front": "Gambler's ruin, fair game: chance of reaching N before 0 from k",
+      "back": "k/N"
+    },
+    {
+      "front": "Expected time for a fair walk from k to hit 0 or N",
+      "back": "k(N − k)"
+    },
+    {
+      "front": "Covariance of Brownian motion at times s and t",
+      "back": "The smaller of s and t"
+    },
+    {
+      "front": "Chance that Brownian motion from 0 hits level 1 eventually",
+      "back": "1"
+    },
+    {
+      "front": "Mean time for Brownian motion from 0 to hit level 1",
+      "back": "Infinite"
+    },
+    {
+      "front": "Time between events of a Poisson process of rate λ has mean",
+      "back": "1/λ"
+    },
+    {
+      "front": "∫ from 0 to t of B dB, in Itô's sense",
+      "back": "(B_t² − t)/2"
+    },
+    {
+      "front": "Reflection principle: P(max of B up to t ≥ a) for a > 0",
+      "back": "2P(B_t ≥ a)"
+    },
+    {
+      "front": "A branching process dies out with certainty when the mean number of children is",
+      "back": "at most 1, apart from the case of always exactly one"
+    },
+    {
+      "front": "Long-run variance of dX = −θX dt + σ dB, θ > 0",
+      "back": "σ²/(2θ)"
     }
   ]
 }

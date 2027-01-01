@@ -96,6 +96,47 @@
     {
       "front": "Interpretation of β in ln y = α + β ln x?",
       "back": "An elasticity: a 1% rise in x goes with about a β% rise in y"
+    },
+    {
+      "front": "ln y = 2 + 0.05x. What does one more unit of x do to y, roughly?",
+      "back": "Raises it by 5%"
+    },
+    {
+      "front": "Estimate 1.2, standard error 0.4. What is the t statistic for zero effect?",
+      "back": "3"
+    },
+    {
+      "front": "Estimate 10, standard error 2. Rough 95% interval?",
+      "back": "6 to 14"
+    },
+    {
+      "front": "Treated go 5 → 9, controls 4 → 6. Difference-in-differences estimate?",
+      "back": "2"
+    },
+    {
+      "front": "Reduced form 0.6, first stage 0.3. What is the instrumental variable estimate?",
+      "back": "2",
+      "note": "The first over the second."
+    },
+    {
+      "front": "Rule of thumb for the first-stage F statistic of a strong instrument",
+      "back": "Above 10"
+    },
+    {
+      "front": "Test for a unit root in a time series",
+      "back": "Dickey–Fuller"
+    },
+    {
+      "front": "Test that compares fixed and random effects",
+      "back": "Hausman"
+    },
+    {
+      "front": "What does an IV estimate measure when effects differ between people, with a monotone binary instrument?",
+      "back": "The average effect on compliers"
+    },
+    {
+      "front": "Observations within a village are correlated. What should you do to the standard errors?",
+      "back": "Cluster them by village"
     }
   ]
 }

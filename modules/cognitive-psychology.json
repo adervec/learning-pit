@@ -22,7 +22,8 @@
       "note": "Slot machines use it."
     },
     {
-      "front": "Rough capacity of working memory for new items?",
+      "id": "13sm3uh",
+      "front": "Cowan's newer, lower estimate of working memory capacity?",
       "back": "About four chunks",
       "note": "Miller's 1956 estimate was seven, plus or minus two."
     },
@@ -98,6 +99,46 @@
       "front": "What does heritability of 0.5 mean?",
       "back": "Half the variation in that population goes with genetic differences",
       "note": "It says nothing about any one person."
+    },
+    {
+      "front": "Miller's famous number for short-term memory span",
+      "back": "Seven, plus or minus two"
+    },
+    {
+      "front": "Seeing a word first makes a related word quicker to read",
+      "back": "Priming"
+    },
+    {
+      "front": "Study spread over days beats cramming",
+      "back": "The spacing effect"
+    },
+    {
+      "front": "Being tested helps memory more than rereading",
+      "back": "The testing effect"
+    },
+    {
+      "front": "Failing to notice a gorilla while counting passes",
+      "back": "Inattentional blindness"
+    },
+    {
+      "front": "Skinner's kind of learning from consequences",
+      "back": "Operant conditioning"
+    },
+    {
+      "front": "A learned response fading when the bell comes without food",
+      "back": "Extinction"
+    },
+    {
+      "front": "Grouping digits into familiar units to remember more",
+      "back": "Chunking"
+    },
+    {
+      "front": "Kahneman's fast and slow thinking are called",
+      "back": "System 1 and System 2"
+    },
+    {
+      "front": "Memory for skills such as riding a bicycle",
+      "back": "Procedural memory"
     }
   ]
 }

@@ -111,6 +111,46 @@
     {
       "front": "What usually sends a protein to the endoplasmic reticulum as it is being made?",
       "back": "An N-terminal signal sequence, recognised by the signal recognition particle"
+    },
+    {
+      "front": "Start codon in most messenger RNAs",
+      "back": "AUG"
+    },
+    {
+      "front": "Three stop codons",
+      "back": "UAA, UAG and UGA"
+    },
+    {
+      "front": "How many codons does the genetic code have?",
+      "back": "64"
+    },
+    {
+      "front": "Base that replaces thymine in RNA",
+      "back": "Uracil"
+    },
+    {
+      "front": "A strand reads 5′-ATGC-3′. What is its complement, written 5′ to 3′?",
+      "back": "GCAT"
+    },
+    {
+      "front": "Copies of a target after 10 perfect PCR cycles from one molecule",
+      "back": "1,024"
+    },
+    {
+      "front": "Enzyme that joins Okazaki fragments",
+      "back": "DNA ligase"
+    },
+    {
+      "front": "Enzyme that unwinds the double helix at the fork",
+      "back": "Helicase"
+    },
+    {
+      "front": "What is an intron?",
+      "back": "A stretch of a gene that is cut out of the RNA"
+    },
+    {
+      "front": "What does a Southern blot detect?",
+      "back": "A particular DNA sequence"
     }
   ]
 }

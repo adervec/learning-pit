@@ -108,6 +108,46 @@
       "front": "In characteristic 0, when is a polynomial solvable by radicals?",
       "back": "Exactly when its Galois group is solvable",
       "note": "S₅ is not solvable, so the general quintic has no formula in radicals."
+    },
+    {
+      "front": "Number of Sylow 5-subgroups in a group of order 15",
+      "back": "1"
+    },
+    {
+      "front": "How many groups of order 6 are there, up to isomorphism?",
+      "back": "Two: a cyclic one and S₃"
+    },
+    {
+      "front": "Units of the ring ℤ[i]",
+      "back": "1, −1, i and −i"
+    },
+    {
+      "front": "Is 5 prime in ℤ[i]?",
+      "back": "No, since 5 = (2 + i)(2 − i)"
+    },
+    {
+      "front": "Characteristic of a field with 27 elements",
+      "back": "3"
+    },
+    {
+      "front": "Order of the multiplicative group of a field with 16 elements",
+      "back": "15, and it is cyclic"
+    },
+    {
+      "front": "Degree of ℚ(∛2) over ℚ",
+      "back": "3"
+    },
+    {
+      "front": "Quotient of ℝ[x] by the ideal (x² + 1)",
+      "back": "The field of complex numbers"
+    },
+    {
+      "front": "What does the class equation show about a nontrivial group of order pⁿ?",
+      "back": "Its centre is not trivial"
+    },
+    {
+      "front": "Commutator subgroup of S₄",
+      "back": "A₄"
     }
   ]
 }

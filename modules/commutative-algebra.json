@@ -93,6 +93,47 @@
     {
       "front": "What is a Cohen–Macaulay local ring?",
       "back": "One whose depth equals its dimension"
+    },
+    {
+      "front": "Krull dimension of ℤ",
+      "back": "1"
+    },
+    {
+      "front": "Krull dimension of k[x, y]/(xy), k a field",
+      "back": "1",
+      "note": "As the union of two lines."
+    },
+    {
+      "front": "Radical of the ideal (x²y³) in k[x, y]",
+      "back": "(xy)"
+    },
+    {
+      "front": "Integral closure of k[t², t³] in its fraction field",
+      "back": "k[t]"
+    },
+    {
+      "front": "Localisation of ℤ at the prime (5)",
+      "back": "Fractions whose denominator is not divisible by 5"
+    },
+    {
+      "front": "Is ℚ flat over ℤ?",
+      "back": "Yes, being a localisation"
+    },
+    {
+      "front": "Is k[x, y]/(y² − x³) regular at the origin?",
+      "back": "No, its maximal ideal needs two generators"
+    },
+    {
+      "front": "Associated primes of the ℤ-module ℤ/12",
+      "back": "(2) and (3)"
+    },
+    {
+      "front": "Completion of k[x] at the ideal (x)",
+      "back": "The power series ring k[[x]]"
+    },
+    {
+      "front": "Zero divisors in a reduced Noetherian ring are the union of",
+      "back": "the minimal primes"
     }
   ]
 }

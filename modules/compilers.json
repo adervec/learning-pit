@@ -92,6 +92,46 @@
     {
       "front": "How does mark-and-sweep find garbage?",
       "back": "Whatever it cannot reach from the roots"
+    },
+    {
+      "front": "Moving a computation out of a loop that never changes it",
+      "back": "Loop-invariant code motion"
+    },
+    {
+      "front": "Replacing a call with the body of the function",
+      "back": "Inlining"
+    },
+    {
+      "front": "Replacing x * 8 with x << 3",
+      "back": "Strength reduction"
+    },
+    {
+      "front": "What happens to a variable when the registers run out?",
+      "back": "It is spilled to memory"
+    },
+    {
+      "front": "Generator that turns a grammar into an LALR parser, from Unix",
+      "back": "Yacc"
+    },
+    {
+      "front": "Algorithm that turns a regular expression into an NFA",
+      "back": "Thompson's construction"
+    },
+    {
+      "front": "Classic conflict in LR parsers caused by the dangling else",
+      "back": "Shift–reduce"
+    },
+    {
+      "front": "What a block that lies on every path to block B does to B",
+      "back": "Dominates it"
+    },
+    {
+      "front": "Weakness of reference counting as garbage collection",
+      "back": "It misses cycles of garbage"
+    },
+    {
+      "front": "What does a peephole optimiser look at?",
+      "back": "A few neighbouring instructions at a time"
     }
   ]
 }

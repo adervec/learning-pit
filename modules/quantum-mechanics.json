@@ -107,6 +107,46 @@
       "front": "What does the no-cloning theorem forbid?",
       "back": "Copying an arbitrary unknown quantum state",
       "note": "It follows from the linearity of quantum evolution."
+    },
+    {
+      "front": "Ground-state energy of hydrogen",
+      "back": "−13.6 eV"
+    },
+    {
+      "front": "Energy of a hydrogen electron at n = 2",
+      "back": "−3.4 eV"
+    },
+    {
+      "front": "Spin-½ along z is measured along x. Chance of each result",
+      "back": "One half each"
+    },
+    {
+      "front": "Eigenvalues of each Pauli matrix",
+      "back": "+1 and −1"
+    },
+    {
+      "front": "Commutator [S_x, S_y]",
+      "back": "iℏS_z"
+    },
+    {
+      "front": "Total spins possible for two spin-½ particles",
+      "back": "0 and 1"
+    },
+    {
+      "front": "Degeneracy of the nth level of hydrogen, counting spin",
+      "back": "2n²"
+    },
+    {
+      "front": "de Broglie wavelength of a particle with momentum p",
+      "back": "h/p"
+    },
+    {
+      "front": "Ladder operator a† acting on the oscillator state |n⟩",
+      "back": "√(n + 1) |n + 1⟩"
+    },
+    {
+      "front": "Eigenvalue of L² in a state with orbital quantum number l",
+      "back": "l(l + 1)ℏ²"
     }
   ]
 }

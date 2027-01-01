@@ -89,6 +89,46 @@
     {
       "front": "Green–Tao theorem",
       "back": "The primes contain arithmetic progressions of every finite length"
+    },
+    {
+      "front": "Value of ζ(2)",
+      "back": "π²/6"
+    },
+    {
+      "front": "Value of ζ(−1)",
+      "back": "−1/12"
+    },
+    {
+      "front": "Value of ζ(0)",
+      "back": "−1/2"
+    },
+    {
+      "front": "Residue of ζ at s = 1",
+      "back": "1"
+    },
+    {
+      "front": "Share of whole numbers that are squarefree",
+      "back": "6/π²"
+    },
+    {
+      "front": "μ(30)",
+      "back": "−1"
+    },
+    {
+      "front": "Dirichlet series Σ μ(n)/nˢ",
+      "back": "1/ζ(s)"
+    },
+    {
+      "front": "Dirichlet series Σ d(n)/nˢ for the divisor function",
+      "back": "ζ(s)²"
+    },
+    {
+      "front": "Error term in Dirichlet's divisor problem that his hyperbola method gives",
+      "back": "O(√x)"
+    },
+    {
+      "front": "Brun's theorem about twin primes",
+      "back": "The sum of their reciprocals converges"
     }
   ]
 }

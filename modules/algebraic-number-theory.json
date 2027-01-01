@@ -93,6 +93,46 @@
     {
       "front": "Hilbert class field of K",
       "back": "The maximal abelian extension unramified everywhere, with Galois group the class group"
+    },
+    {
+      "front": "Ring of integers of ℚ(√−5)",
+      "back": "ℤ[√−5]"
+    },
+    {
+      "front": "Class number of ℚ(√−5)",
+      "back": "2"
+    },
+    {
+      "front": "Discriminant of ℚ(i)",
+      "back": "−4"
+    },
+    {
+      "front": "Discriminant of ℚ(√5)",
+      "back": "5"
+    },
+    {
+      "front": "Fundamental unit of ℚ(√2)",
+      "back": "1 + √2"
+    },
+    {
+      "front": "How does 2 behave in ℤ[i]?",
+      "back": "It ramifies: (2) = (1 + i)²"
+    },
+    {
+      "front": "How does 3 behave in ℤ[i]?",
+      "back": "It stays prime"
+    },
+    {
+      "front": "Rank of the unit group of ℚ(∛2)",
+      "back": "1"
+    },
+    {
+      "front": "5-adic absolute value of 50",
+      "back": "1/25"
+    },
+    {
+      "front": "Which single prime number ramifies in the pth cyclotomic field, p an odd prime?",
+      "back": "p itself"
     }
   ]
 }

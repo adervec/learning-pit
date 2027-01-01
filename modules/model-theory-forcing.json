@@ -92,6 +92,47 @@
     {
       "front": "What is an o-minimal structure?",
       "back": "One whose definable subsets of the line are finite unions of points and intervals"
+    },
+    {
+      "front": "In which infinite cardinals is the theory of dense linear orders without endpoints categorical?",
+      "back": "Only in ℵ₀"
+    },
+    {
+      "front": "In which infinite cardinals are algebraically closed fields of characteristic 0 categorical?",
+      "back": "Every uncountable one"
+    },
+    {
+      "front": "How many countable models can Vaught's theorem say a complete countable theory never has?",
+      "back": "Exactly two"
+    },
+    {
+      "front": "What does the compactness theorem give arithmetic besides the usual model?",
+      "back": "Nonstandard models with infinite numbers"
+    },
+    {
+      "front": "Is the theory of real closed fields decidable?",
+      "back": "Yes",
+      "note": "Tarski showed this by quantifier elimination."
+    },
+    {
+      "front": "What does the omitting types theorem need of a type to leave it out of some countable model?",
+      "back": "That it is not isolated"
+    },
+    {
+      "front": "Morley rank of an algebraically closed field",
+      "back": "1"
+    },
+    {
+      "front": "Martin's axiom together with ¬CH settles Suslin's problem how?",
+      "back": "There is no Suslin line"
+    },
+    {
+      "front": "What does forcing with finite partial functions from ω to 2 add?",
+      "back": "A Cohen real"
+    },
+    {
+      "front": "What does the Lévy collapse of an inaccessible help to show?",
+      "back": "It is consistent, without full choice, that every set of reals is measurable"
     }
   ]
 }

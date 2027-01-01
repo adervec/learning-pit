@@ -88,6 +88,47 @@
     {
       "front": "What does Hartogs' theorem give, without choice?",
       "back": "For any set, an ordinal that does not inject into it"
+    },
+    {
+      "front": "How many elements has the power set of the power set of ∅?",
+      "back": "2"
+    },
+    {
+      "front": "Von Neumann's ordinal 3 as a set",
+      "back": "{0, 1, 2}"
+    },
+    {
+      "front": "2 · ω compared with ω · 2",
+      "back": "2 · ω = ω, while ω · 2 = ω + ω"
+    },
+    {
+      "front": "ℵ₀ + ℵ₁ as cardinals",
+      "back": "ℵ₁"
+    },
+    {
+      "front": "Cofinality of ℵ_ω",
+      "back": "ω, so it is singular"
+    },
+    {
+      "front": "What does König's theorem rule out as a value of 2^(ℵ₀)?",
+      "back": "ℵ_ω, since the cofinality would be countable"
+    },
+    {
+      "front": "Cardinality of the set of all functions from ℝ to ℝ",
+      "back": "2^(2^(ℵ₀))"
+    },
+    {
+      "front": "Cardinality of the set of continuous functions from ℝ to ℝ",
+      "back": "2 to the power ℵ₀",
+      "note": "The same as ℝ, since a continuous function is fixed by its values on the rationals."
+    },
+    {
+      "front": "Which axiom gives the set {f(x) : x in A} for a definable function f?",
+      "back": "Replacement"
+    },
+    {
+      "front": "What is the rank of a set in the cumulative hierarchy?",
+      "back": "The least ordinal α with the set contained in V_α"
     }
   ]
 }

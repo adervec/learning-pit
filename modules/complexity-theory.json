@@ -94,6 +94,46 @@
     {
       "front": "Quantum analogue of BPP",
       "back": "BQP"
+    },
+    {
+      "front": "Class of problems whose no-answers have short proofs",
+      "back": "coNP"
+    },
+    {
+      "front": "Is primality testing in P?",
+      "back": "Yes, by the AKS algorithm of 2002"
+    },
+    {
+      "front": "Factoring, as a decision problem, has short proofs for both yes and no answers. Which two classes does that put it in?",
+      "back": "In both NP and coNP"
+    },
+    {
+      "front": "Which class captures efficient parallel computation?",
+      "back": "NC"
+    },
+    {
+      "front": "Reachability in directed graphs is complete for",
+      "back": "NL"
+    },
+    {
+      "front": "What is the smallest class that Reingold's theorem puts undirected reachability in?",
+      "back": "L"
+    },
+    {
+      "front": "Circuit value is complete for",
+      "back": "P, under log-space reductions"
+    },
+    {
+      "front": "Generalised chess on an n × n board is complete for",
+      "back": "EXP"
+    },
+    {
+      "front": "Best ratio for MAX-3SAT, unless P = NP",
+      "back": "7/8"
+    },
+    {
+      "front": "Number of random bits a BPP algorithm needs if strong circuit lower bounds hold for E",
+      "back": "None: then P = BPP"
     }
   ]
 }

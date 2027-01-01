@@ -88,6 +88,47 @@
     {
       "front": "Fundamental theorem of finite abelian groups",
       "back": "Each is a direct product of cyclic groups of prime power order"
+    },
+    {
+      "front": "Order of the permutation (1 2 3)(4 5)",
+      "back": "6"
+    },
+    {
+      "front": "How many elements has S₅?",
+      "back": "120"
+    },
+    {
+      "front": "Is the 3-cycle (1 2 3) even or odd?",
+      "back": "Even"
+    },
+    {
+      "front": "How many generators has the cyclic group ℤ/12?",
+      "back": "4"
+    },
+    {
+      "front": "Order of 4 in ℤ/10 under addition",
+      "back": "5"
+    },
+    {
+      "front": "Possible orders of subgroups of a group of order 15",
+      "back": "1, 3, 5 and 15"
+    },
+    {
+      "front": "How many abelian groups of order 8 are there, up to isomorphism?",
+      "back": "Three"
+    },
+    {
+      "front": "Which elements of S₃ commute with every element of S₃?",
+      "back": "Only the identity"
+    },
+    {
+      "front": "If g² = e for every g in a group, what follows?",
+      "back": "The group is abelian"
+    },
+    {
+      "front": "Number of conjugacy classes of S₄",
+      "back": "5",
+      "note": "One for each partition of 4."
     }
   ]
 }

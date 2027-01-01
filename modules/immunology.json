@@ -100,6 +100,46 @@
     {
       "front": "Which cells does HIV mainly destroy?",
       "back": "CD4⁺ T cells"
+    },
+    {
+      "front": "How many antigen-binding sites has one IgG molecule?",
+      "back": "2"
+    },
+    {
+      "front": "How many antigen-binding sites has the pentamer that IgM forms in blood?",
+      "back": "10"
+    },
+    {
+      "front": "Organ where T cells mature",
+      "back": "The thymus"
+    },
+    {
+      "front": "Cells that secrete antibodies",
+      "back": "Plasma cells"
+    },
+    {
+      "front": "Antigen and adjuvant: what does the adjuvant add?",
+      "back": "A stronger innate alarm"
+    },
+    {
+      "front": "Tissue-resident cells that release histamine in an allergic reaction",
+      "back": "Mast cells"
+    },
+    {
+      "front": "Small signalling proteins that attract white blood cells",
+      "back": "Chemokines"
+    },
+    {
+      "front": "Cytokine that Th1 cells use to activate macrophages",
+      "back": "Interferon-γ"
+    },
+    {
+      "front": "Coating a microbe so that phagocytes grip it",
+      "back": "Opsonisation"
+    },
+    {
+      "front": "Region of an antibody that fits the antigen most closely",
+      "back": "The complementarity-determining regions"
     }
   ]
 }

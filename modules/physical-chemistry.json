@@ -99,6 +99,47 @@
     {
       "front": "What do the van der Waals constants a and b correct for?",
       "back": "Attraction between molecules, and their own volume"
+    },
+    {
+      "front": "ΔG° when K = 1",
+      "back": "0"
+    },
+    {
+      "front": "pH of a buffer with equal amounts of acid and conjugate base, if the acid has pKa 4.76",
+      "back": "4.76",
+      "note": "When the amounts are equal, pH = pKa."
+    },
+    {
+      "front": "Half-life of a zero-order reaction starting at [A]₀",
+      "back": "[A]₀/(2k)"
+    },
+    {
+      "front": "A reaction has ΔH > 0 and ΔS > 0. When does it run by itself?",
+      "back": "At high temperature"
+    },
+    {
+      "front": "Slope of ln k plotted against 1/T",
+      "back": "−Ea/R"
+    },
+    {
+      "front": "Number of degrees of freedom at the triple point of water",
+      "back": "0"
+    },
+    {
+      "front": "Degrees of freedom of a linear molecule's vibrations, N atoms",
+      "back": "3N − 5"
+    },
+    {
+      "front": "Degrees of freedom of a nonlinear molecule's vibrations, N atoms",
+      "back": "3N − 6"
+    },
+    {
+      "front": "Faraday's constant, roughly",
+      "back": "96,500 C per mole of electrons"
+    },
+    {
+      "front": "Langmuir isotherm for surface coverage θ at pressure P",
+      "back": "θ = KP/(1 + KP)"
     }
   ]
 }

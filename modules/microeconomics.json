@@ -106,6 +106,46 @@
     {
       "front": "Under the standard assumptions, what does the first welfare theorem say about a competitive equilibrium?",
       "back": "It is Pareto efficient"
+    },
+    {
+      "front": "Demand Q = 100 − 2P and supply Q = 3P. What is the equilibrium price?",
+      "back": "20"
+    },
+    {
+      "front": "Price rises from 10 to 11 and quantity falls from 100 to 80. Rough elasticity of demand?",
+      "back": "−2"
+    },
+    {
+      "front": "Demand P = 12 − Q and constant marginal cost 2: a monopolist's output",
+      "back": "5"
+    },
+    {
+      "front": "Demand P = 12 − Q and constant marginal cost 2: output under perfect competition",
+      "back": "10"
+    },
+    {
+      "front": "Total cost is 50 + 4Q. What is the marginal cost?",
+      "back": "4"
+    },
+    {
+      "front": "Shape of indifference curves for perfect substitutes",
+      "back": "Straight lines"
+    },
+    {
+      "front": "Shape of indifference curves for perfect complements",
+      "back": "Right angles"
+    },
+    {
+      "front": "Area below the demand curve and above the price",
+      "back": "Consumer surplus"
+    },
+    {
+      "front": "Charging different buyers different prices for the same good",
+      "back": "Price discrimination"
+    },
+    {
+      "front": "Output per extra worker falling as more are hired, other inputs fixed",
+      "back": "Diminishing marginal returns"
     }
   ]
 }

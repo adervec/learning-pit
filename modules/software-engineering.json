@@ -92,6 +92,46 @@
     {
       "front": "What does a feature flag allow?",
       "back": "Turning a feature on or off without a new release"
+    },
+    {
+      "front": "What does the O in SOLID ask for?",
+      "back": "Open to extension, closed to change"
+    },
+    {
+      "front": "What does the L in SOLID refer to?",
+      "back": "Liskov substitution"
+    },
+    {
+      "front": "Pattern that makes one interface look like another",
+      "back": "Adapter"
+    },
+    {
+      "front": "Pattern that lets you swap one algorithm for another at run time",
+      "back": "Strategy"
+    },
+    {
+      "front": "What is a mock in a test?",
+      "back": "A stand-in object that checks how it is called"
+    },
+    {
+      "front": "What does `git stash` do?",
+      "back": "Puts uncommitted changes aside for later"
+    },
+    {
+      "front": "Releasing to a small share of users first",
+      "back": "Canary release"
+    },
+    {
+      "front": "Running two identical environments and switching traffic between them",
+      "back": "Blue–green deployment"
+    },
+    {
+      "front": "Tests written before the code they check",
+      "back": "Test-driven development"
+    },
+    {
+      "front": "What does code coverage not tell you?",
+      "back": "Whether the tests check the right results"
     }
   ]
 }

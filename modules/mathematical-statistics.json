@@ -92,6 +92,46 @@
     {
       "front": "Bonferroni correction for m tests at level α",
       "back": "Use α/m for each"
+    },
+    {
+      "front": "Maximum likelihood estimate of p after 7 successes in 10 trials",
+      "back": "0.7"
+    },
+    {
+      "front": "Maximum likelihood estimate of θ for a uniform sample on [0, θ]",
+      "back": "The sample maximum"
+    },
+    {
+      "front": "Fisher information about p in one Bernoulli trial",
+      "back": "1/(p(1 − p))"
+    },
+    {
+      "front": "Fisher information about μ in one N(μ, σ²) observation, σ known",
+      "back": "1/σ²"
+    },
+    {
+      "front": "Beta(2, 3) prior, then 4 successes and 1 failure. What are the two parameters of the Beta posterior?",
+      "back": "6 and 4"
+    },
+    {
+      "front": "For a normal sample of size n, (n − 1)S²/σ² is chi-squared with how many degrees of freedom?",
+      "back": "n − 1"
+    },
+    {
+      "front": "Distribution of the sample mean over its estimated standard error, normal data with mean 0",
+      "back": "Student's t with n − 1 degrees of freedom"
+    },
+    {
+      "front": "What does Basu's theorem say about a complete sufficient statistic and an ancillary one?",
+      "back": "They are independent"
+    },
+    {
+      "front": "Bayes estimator under squared error loss",
+      "back": "The posterior mean"
+    },
+    {
+      "front": "Bayes estimator under absolute error loss",
+      "back": "The posterior median"
     }
   ]
 }

@@ -89,6 +89,46 @@
     {
       "front": "The probabilistic method, in one line",
       "back": "If a random object works with positive probability, one that works exists"
+    },
+    {
+      "front": "The Catalan number C₄",
+      "back": "14"
+    },
+    {
+      "front": "Number of derangements of 4 things",
+      "back": "9"
+    },
+    {
+      "front": "Number of labelled trees on 5 vertices",
+      "back": "125"
+    },
+    {
+      "front": "Number of ways to split 4 labelled things into 2 nonempty groups",
+      "back": "7"
+    },
+    {
+      "front": "Chromatic number of a cycle with an odd number of vertices, at least 3",
+      "back": "3"
+    },
+    {
+      "front": "Number of partitions of the whole number 5",
+      "back": "7"
+    },
+    {
+      "front": "Edges of the complete bipartite graph K₃,₄",
+      "back": "12"
+    },
+    {
+      "front": "Chromatic polynomial of a tree on n vertices, in q colours",
+      "back": "q(q − 1)ⁿ⁻¹"
+    },
+    {
+      "front": "Theorem that counts spanning trees with a determinant",
+      "back": "Kirchhoff's matrix-tree theorem"
+    },
+    {
+      "front": "Necklaces of 4 beads in 2 colours, counting rotations as the same",
+      "back": "6"
     }
   ]
 }

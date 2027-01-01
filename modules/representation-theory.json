@@ -88,6 +88,46 @@
     {
       "front": "Character of a direct sum",
       "back": "The sum of the characters"
+    },
+    {
+      "front": "Number of irreducible complex representations of S₄",
+      "back": "5"
+    },
+    {
+      "front": "Dimensions of the irreducible complex representations of S₄",
+      "back": "1, 1, 2, 3 and 3"
+    },
+    {
+      "front": "Dimensions of the irreducible complex representations of the quaternion group Q₈",
+      "back": "1, 1, 1, 1 and 2"
+    },
+    {
+      "front": "Number of one-dimensional complex representations of a finite group G",
+      "back": "The index of the commutator subgroup"
+    },
+    {
+      "front": "Character of the permutation representation at g",
+      "back": "The number of points g fixes"
+    },
+    {
+      "front": "⟨χ, χ⟩ = 2 for a complex character χ. What follows?",
+      "back": "It is a sum of two different irreducibles"
+    },
+    {
+      "front": "Value of the regular character at any g other than the identity",
+      "back": "0"
+    },
+    {
+      "front": "Dimension of the representation induced from W on H up to G",
+      "back": "[G : H] · dim W"
+    },
+    {
+      "front": "What kind of numbers are character values of finite groups?",
+      "back": "Algebraic integers"
+    },
+    {
+      "front": "Dimension of the standard representation of Sₙ",
+      "back": "n − 1"
     }
   ]
 }

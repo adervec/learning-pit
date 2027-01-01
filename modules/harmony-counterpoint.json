@@ -95,6 +95,46 @@
     {
       "front": "Borrowing chords from the parallel key",
       "back": "modal mixture"
+    },
+    {
+      "front": "Roman numerals of the minor triads in a major key",
+      "back": "ii, iii and vi"
+    },
+    {
+      "front": "Notes of ii in C major",
+      "back": "D, F and A"
+    },
+    {
+      "front": "Notes of V7 in G major",
+      "back": "D, F♯, A and C"
+    },
+    {
+      "front": "Interval between the third and seventh of a dominant seventh",
+      "back": "A tritone"
+    },
+    {
+      "front": "Figured bass for a first-inversion triad",
+      "back": "6/3, usually written 6"
+    },
+    {
+      "front": "Figured bass for a dominant seventh in root position",
+      "back": "7"
+    },
+    {
+      "front": "Raised third in the final chord of a minor piece",
+      "back": "Picardy third"
+    },
+    {
+      "front": "Note of one chord held over into the next, then falling by step",
+      "back": "Suspension"
+    },
+    {
+      "front": "Long held bass note under changing harmony",
+      "back": "Pedal point"
+    },
+    {
+      "front": "Key with three sharps that is major",
+      "back": "A major"
     }
   ]
 }

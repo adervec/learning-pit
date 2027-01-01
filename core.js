@@ -377,10 +377,12 @@ export function cloze(text, rnd = Math.random) {
 // Wrong answers that are obviously the wrong *shape* — a sentence among one-word answers —
 // give the game away. Prefer options of comparable length, fall back to anything.
 // A card that authored its own options uses those instead.
+// "No" and "No, because…" are the same answer, so neither may stand beside the other as a wrong one.
+const gist = s => { const t = String(s).trim().toLowerCase(); return t.match(/^(yes|no)(?=$|\s*[,.:;(])/)?.[1] || t; };
 export function distractors(card, cards, n = 3, rnd = Math.random) {
   if (card.options?.length) return shuffle(card.options, rnd).slice(0, n);
   const len = card.back.length;
-  const pool = shuffle(cards.filter(c => c.back !== card.back), rnd);
+  const pool = shuffle(cards.filter(c => gist(c.back) !== gist(card.back)), rnd);
   const near = [], far = [];
   for (const c of pool) {
     const l = c.back.length;

@@ -88,6 +88,46 @@
     {
       "front": "What is the Mandelbrot set?",
       "back": "The c for which 0 has a bounded orbit under z ↦ z² + c"
+    },
+    {
+      "front": "Invariant probability measure with a density, for the Gauss map of continued fractions",
+      "back": "dx/((1 + x) log 2)"
+    },
+    {
+      "front": "Entropy of the Bernoulli shift with probabilities ½, ¼, ¼",
+      "back": "(3/2) log 2"
+    },
+    {
+      "front": "Entropy of an irrational rotation of the circle",
+      "back": "0"
+    },
+    {
+      "front": "Topological entropy of the full shift on k symbols",
+      "back": "log k"
+    },
+    {
+      "front": "How many points of period dividing n has the full shift on two symbols?",
+      "back": "2ⁿ"
+    },
+    {
+      "front": "Is an irrational rotation mixing?",
+      "back": "No, though it is ergodic"
+    },
+    {
+      "front": "Eigenvalues of Arnold's cat map, the matrix with rows (2, 1) and (1, 1)",
+      "back": "(3 ± √5)/2"
+    },
+    {
+      "front": "Logistic map x ↦ rx(1 − x): at which r does the fixed point first lose stability to a 2-cycle?",
+      "back": "3"
+    },
+    {
+      "front": "Ratio of successive period-doubling intervals, by Feigenbaum",
+      "back": "About 4.669"
+    },
+    {
+      "front": "What does the variational principle say topological entropy is?",
+      "back": "The supremum of the measure entropies"
     }
   ]
 }

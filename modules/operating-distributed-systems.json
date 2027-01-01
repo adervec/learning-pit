@@ -105,6 +105,46 @@
     {
       "front": "What does consistent hashing limit when a node joins or leaves?",
       "back": "The share of keys that must move, to about 1/n of them"
+    },
+    {
+      "front": "Page size 4 KiB: how many bits of an address are the offset?",
+      "back": "12"
+    },
+    {
+      "front": "Nodes needed to tolerate 2 crash failures with majority quorums",
+      "back": "5"
+    },
+    {
+      "front": "Nodes needed to tolerate 1 Byzantine fault, classically",
+      "back": "Four"
+    },
+    {
+      "front": "Scheduling that gives each task a short turn in order",
+      "back": "Round robin"
+    },
+    {
+      "front": "Best average waiting time when job lengths are known",
+      "back": "Shortest job first"
+    },
+    {
+      "front": "What does a mutex guarantee?",
+      "back": "Only one thread is inside the critical section at a time"
+    },
+    {
+      "front": "What do vector clocks reveal that Lamport clocks cannot?",
+      "back": "Whether two events were concurrent"
+    },
+    {
+      "front": "What is a zombie process?",
+      "back": "One that has ended but whose parent has not collected its status"
+    },
+    {
+      "front": "What can page replacement by FIFO do when given more frames?",
+      "back": "Fault more often (Belady's anomaly)"
+    },
+    {
+      "front": "What does a write-ahead log let a database skip on commit?",
+      "back": "Writing every changed page to its place at once"
     }
   ]
 }

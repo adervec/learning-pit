@@ -95,6 +95,46 @@
     {
       "front": "What is the zero lower bound?",
       "back": "Nominal rates cannot fall much below zero, which limits ordinary monetary policy"
+    },
+    {
+      "front": "Nominal GDP 120 and GDP deflator 110 (base 100). Real GDP, roughly?",
+      "back": "109"
+    },
+    {
+      "front": "Marginal propensity to consume 0.8. Simple spending multiplier?",
+      "back": "5"
+    },
+    {
+      "front": "Nominal interest rate 5%, inflation 3%. Real rate, roughly?",
+      "back": "2%"
+    },
+    {
+      "front": "Growth of 2% a year doubles income in about how many years?",
+      "back": "35"
+    },
+    {
+      "front": "Labour force 200, unemployed 10. Unemployment rate?",
+      "back": "5%"
+    },
+    {
+      "front": "Reserve ratio 10%. Largest simple money multiplier?",
+      "back": "10"
+    },
+    {
+      "front": "Output below its potential level is called",
+      "back": "a negative output gap"
+    },
+    {
+      "front": "Taxes and benefits that soften a slump without new laws",
+      "back": "Automatic stabilisers"
+    },
+    {
+      "front": "Okun's law links which two things?",
+      "back": "Output and unemployment"
+    },
+    {
+      "front": "What does purchasing power parity compare?",
+      "back": "The cost of the same basket in different currencies"
     }
   ]
 }

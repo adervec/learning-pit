@@ -89,6 +89,46 @@
     {
       "front": "What does the Tate–Shafarevich group measure?",
       "back": "The failure of the local-to-global principle for torsors of E"
+    },
+    {
+      "front": "j-invariant of y² = x³ + x",
+      "back": "1728"
+    },
+    {
+      "front": "j-invariant of y² = x³ + 1",
+      "back": "0"
+    },
+    {
+      "front": "Slope used to double the point (x, y) on y² = x³ + ax + b",
+      "back": "(3x² + a)/(2y)"
+    },
+    {
+      "front": "Inverse of the point (x, y) on y² = x³ + ax + b",
+      "back": "(x, −y)"
+    },
+    {
+      "front": "Dimension of the space of modular forms of weight 12 for SL₂(ℤ)",
+      "back": "2"
+    },
+    {
+      "front": "Product formula for Δ",
+      "back": "q ∏ (1 − qⁿ)²⁴"
+    },
+    {
+      "front": "Ramanujan's τ(2)",
+      "back": "−24"
+    },
+    {
+      "front": "Weight of the cusp forms matched to elliptic curves over ℚ",
+      "back": "2"
+    },
+    {
+      "front": "Largest order of a rational torsion point on an elliptic curve over ℚ",
+      "back": "12"
+    },
+    {
+      "front": "Curve over 𝔽_p with exactly p + 1 points, p > 3, is called",
+      "back": "supersingular"
     }
   ]
 }

@@ -101,6 +101,46 @@
     {
       "front": "What does Tarski's undefinability theorem say?",
       "back": "Arithmetic cannot define its own truth predicate"
+    },
+    {
+      "front": "Negation of ∀x ∃y R(x, y)",
+      "back": "∃x ∀y ¬R(x, y)"
+    },
+    {
+      "front": "How many rows has a truth table with four atoms?",
+      "back": "16"
+    },
+    {
+      "front": "Contrapositive of ¬P → Q",
+      "back": "¬Q → P"
+    },
+    {
+      "front": "What kind of formula is P → (Q → P)?",
+      "back": "A tautology"
+    },
+    {
+      "front": "Write P → Q using only ¬ and ∨",
+      "back": "¬P ∨ Q"
+    },
+    {
+      "front": "Disjunctive syllogism",
+      "back": "From P ∨ Q and ¬P, infer Q"
+    },
+    {
+      "front": "Fallacy of going from P → Q and ¬P to ¬Q",
+      "back": "Denying the antecedent"
+    },
+    {
+      "front": "Axiom 5 of modal logic, ◇P → □◇P, matches which accessibility?",
+      "back": "Euclidean"
+    },
+    {
+      "front": "Which single connective can define all the others?",
+      "back": "NAND (or NOR)"
+    },
+    {
+      "front": "Is ∃y ∀x R(x, y) stronger or weaker than ∀x ∃y R(x, y)?",
+      "back": "Stronger: it implies the other, but not the reverse"
     }
   ]
 }

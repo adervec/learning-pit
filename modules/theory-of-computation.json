@@ -31,11 +31,11 @@
     },
     {
       "front": "Is {aⁿbⁿcⁿ} context-free?",
-      "back": "No"
+      "back": "No, it fails the pumping lemma for context-free languages"
     },
     {
       "front": "Are context-free languages closed under intersection?",
-      "back": "No"
+      "back": "No, though they are closed under union"
     },
     {
       "front": "What does the Church–Turing thesis claim?",
@@ -83,7 +83,7 @@
     },
     {
       "front": "Is 2-SAT in P?",
-      "back": "Yes"
+      "back": "Yes, using strongly connected components of the implication graph"
     },
     {
       "front": "What does Savitch's theorem imply about PSPACE?",
@@ -96,6 +96,46 @@
     {
       "front": "Which of those containments is known to be strict?",
       "back": "P ≠ EXP, by the time hierarchy theorem"
+    },
+    {
+      "front": "Most states a DFA needs for an n-state NFA",
+      "back": "2ⁿ"
+    },
+    {
+      "front": "Fewest DFA states to accept binary strings with an even number of 1s",
+      "back": "2"
+    },
+    {
+      "front": "Are regular languages closed under complement?",
+      "back": "Yes: swap accepting and rejecting states of a DFA"
+    },
+    {
+      "front": "Regular expression for strings of a and b that end in b",
+      "back": "(a|b)*b"
+    },
+    {
+      "front": "What would a machine have to remember to accept palindromes over {a, b}, so that no finite automaton can do it?",
+      "back": "The first half of the string, however long it is"
+    },
+    {
+      "front": "Is it decidable whether two context-free grammars make the same language?",
+      "back": "No, equivalence of them is undecidable"
+    },
+    {
+      "front": "Is it decidable whether a context-free grammar makes any string at all?",
+      "back": "Yes, by marking symbols that can finish"
+    },
+    {
+      "front": "Is 3-SAT in P?",
+      "back": "Unknown, and it is NP-complete"
+    },
+    {
+      "front": "Who proved in 1936 that the Entscheidungsproblem has no solution, with abstract machines?",
+      "back": "Alan Turing"
+    },
+    {
+      "front": "Chomsky's four types, from widest to narrowest",
+      "back": "Recursively enumerable, context-sensitive, context-free, regular"
     }
   ]
 }

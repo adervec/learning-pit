@@ -93,6 +93,46 @@
     {
       "front": "Evidence of fusion that reaches us from the Sun's core within minutes",
       "back": "Neutrinos"
+    },
+    {
+      "front": "Surface temperature of the Sun, roughly",
+      "back": "5,800 K"
+    },
+    {
+      "front": "Temperature at the Sun's centre, roughly",
+      "back": "15 million K"
+    },
+    {
+      "front": "Main-sequence lifetime of the Sun, roughly",
+      "back": "10 billion years"
+    },
+    {
+      "front": "Spectral classes from hottest to coolest",
+      "back": "O, B, A, F, G, K, M"
+    },
+    {
+      "front": "A star five magnitudes brighter gives how much more light?",
+      "back": "100 times"
+    },
+    {
+      "front": "Distance at which apparent and absolute magnitude agree",
+      "back": "10 parsecs"
+    },
+    {
+      "front": "Star doubles its radius at the same temperature. What happens to its luminosity?",
+      "back": "It becomes four times greater"
+    },
+    {
+      "front": "Typical radius of a neutron star",
+      "back": "About 10 km"
+    },
+    {
+      "front": "Pulsing stars whose period gives their luminosity",
+      "back": "Cepheids"
+    },
+    {
+      "front": "Supernova of a massive star whose iron core falls in",
+      "back": "Core-collapse"
     }
   ]
 }

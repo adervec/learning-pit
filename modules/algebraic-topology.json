@@ -93,6 +93,46 @@
     {
       "front": "What does K(G, n) represent?",
       "back": "The cohomology functor Hⁿ(−; G), on CW complexes"
+    },
+    {
+      "front": "Homology of the Klein bottle in degree 1",
+      "back": "ℤ ⊕ ℤ/2"
+    },
+    {
+      "front": "Euler characteristic of ℂPⁿ",
+      "back": "n + 1"
+    },
+    {
+      "front": "π₁ of a graph with V vertices and E edges, connected",
+      "back": "Free of rank E − V + 1"
+    },
+    {
+      "front": "πₙ(Sⁿ) for n at least 1",
+      "back": "ℤ, measured by degree"
+    },
+    {
+      "front": "π₁ of the product X × Y",
+      "back": "π₁(X) × π₁(Y)"
+    },
+    {
+      "front": "πₙ of a torus for n at least 2",
+      "back": "0, since its universal cover is the plane"
+    },
+    {
+      "front": "Lens space L(p, q): its fundamental group",
+      "back": "ℤ/p"
+    },
+    {
+      "front": "What does the Borsuk–Ulam theorem say about a map Sⁿ → ℝⁿ?",
+      "back": "Some pair of opposite points has the same image"
+    },
+    {
+      "front": "H₂ of a closed connected surface that is not orientable, over ℤ",
+      "back": "Trivial in degree 2, as there is no fundamental class"
+    },
+    {
+      "front": "Example of an Eilenberg–MacLane space K(ℤ, 2)",
+      "back": "Infinite complex projective space"
     }
   ]
 }

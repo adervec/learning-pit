@@ -92,6 +92,46 @@
     {
       "front": "What does \"donkey sentence\" test theories of?",
       "back": "Pronouns bound by indefinites across clauses"
+    },
+    {
+      "front": "Head of the phrase \"in the garden\"",
+      "back": "The preposition \"in\""
+    },
+    {
+      "front": "Type of a quantifier phrase such as \"every dog\"",
+      "back": "⟨⟨e, t⟩, t⟩"
+    },
+    {
+      "front": "Type of a determiner such as \"every\"",
+      "back": "⟨⟨e, t⟩, ⟨⟨e, t⟩, t⟩⟩"
+    },
+    {
+      "front": "\"Every dog barks\" in logic",
+      "back": "∀x(dog(x) → barks(x))"
+    },
+    {
+      "front": "\"Some dog barks\" in logic",
+      "back": "∃x(dog(x) ∧ barks(x))"
+    },
+    {
+      "front": "Principle B concerns which words?",
+      "back": "Ordinary pronouns, which must be free locally"
+    },
+    {
+      "front": "Node A c-commands B when",
+      "back": "neither contains the other and A's first branching node contains B"
+    },
+    {
+      "front": "Semantic role of \"the key\" in \"She opened it with the key\"",
+      "back": "Instrument"
+    },
+    {
+      "front": "Semantic role of \"Sam\" in \"Sam broke the vase\" on purpose",
+      "back": "Agent"
+    },
+    {
+      "front": "What does \"any\" in \"I didn't see any dogs\" need around it?",
+      "back": "A negative or similar licensing context"
     }
   ]
 }

@@ -92,6 +92,46 @@
     {
       "front": "What does denotational semantics assign to a program?",
       "back": "A mathematical object as its meaning"
+    },
+    {
+      "front": "Church numeral for 2",
+      "back": "λf. λx. f (f x)"
+    },
+    {
+      "front": "Normal form of (λx. λy. x) a b",
+      "back": "a"
+    },
+    {
+      "front": "Normal form of (λx. λy. y) a b",
+      "back": "b"
+    },
+    {
+      "front": "Principal type of λx. x",
+      "back": "∀α. α → α"
+    },
+    {
+      "front": "Principal type of λf. λg. λx. f (g x)",
+      "back": "(β → γ) → (α → β) → α → γ"
+    },
+    {
+      "front": "Renaming bound variables is called",
+      "back": "α-conversion"
+    },
+    {
+      "front": "λx. M x = M, when x is not free in M, is called",
+      "back": "η-conversion"
+    },
+    {
+      "front": "Curry–Howard partner of a sum type",
+      "back": "Disjunction"
+    },
+    {
+      "front": "How many closed normal terms has the type ∀α. α → α → α in System F?",
+      "back": "Two, the Church booleans"
+    },
+    {
+      "front": "What does Girard's paradox show about Type : Type?",
+      "back": "It makes the system inconsistent"
     }
   ]
 }

@@ -92,6 +92,46 @@
     {
       "front": "Nash's embedding theorem",
       "back": "Every Riemannian manifold embeds isometrically in some Euclidean space"
+    },
+    {
+      "front": "Sectional curvature of the unit sphere Sⁿ, n at least 2",
+      "back": "1"
+    },
+    {
+      "front": "Ricci curvature of the unit sphere Sⁿ",
+      "back": "(n − 1)g"
+    },
+    {
+      "front": "Scalar curvature of the unit sphere S²",
+      "back": "2"
+    },
+    {
+      "front": "Metric of the hyperbolic upper half-plane",
+      "back": "(dx² + dy²)/y²"
+    },
+    {
+      "front": "Geodesics of the upper half-plane",
+      "back": "Vertical lines and half-circles centred on the x-axis"
+    },
+    {
+      "front": "Area of a hyperbolic triangle with angles α, β, γ, curvature −1",
+      "back": "π − α − β − γ"
+    },
+    {
+      "front": "Cut locus of a point on a round sphere",
+      "back": "The opposite point"
+    },
+    {
+      "front": "Dimension of the isometry group of Euclidean n-space",
+      "back": "n(n + 1)/2"
+    },
+    {
+      "front": "Equation of a Killing field X",
+      "back": "L_X g = 0"
+    },
+    {
+      "front": "Diameter of the real projective space got from the unit sphere",
+      "back": "π/2"
     }
   ]
 }

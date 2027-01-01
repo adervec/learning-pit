@@ -88,6 +88,46 @@
     {
       "front": "Nilradical of a commutative ring equals",
       "back": "the intersection of all its prime ideals"
+    },
+    {
+      "front": "ℤ/4 ⊗ ℤ/6 over ℤ",
+      "back": "ℤ/2"
+    },
+    {
+      "front": "Hom of ℤ/4 into ℤ/6, as an abelian group",
+      "back": "ℤ/2"
+    },
+    {
+      "front": "Which elements of ℤ/12 are nilpotent?",
+      "back": "0 and 6"
+    },
+    {
+      "front": "Jacobson radical of a local ring",
+      "back": "Its maximal ideal"
+    },
+    {
+      "front": "Number of ideals in ℤ/12",
+      "back": "6"
+    },
+    {
+      "front": "Is ℚ a free ℤ-module?",
+      "back": "No, though it is torsion-free"
+    },
+    {
+      "front": "Abelian groups of order 36, up to isomorphism",
+      "back": "Four"
+    },
+    {
+      "front": "Invariant factors of ℤ/2 × ℤ/4 × ℤ/3",
+      "back": "2 and 12"
+    },
+    {
+      "front": "Example of a commutative ring that is not Noetherian",
+      "back": "Polynomials in infinitely many variables over a field"
+    },
+    {
+      "front": "What is the annihilator of the ℤ-module ℤ/4 × ℤ/6?",
+      "back": "12ℤ"
     }
   ]
 }

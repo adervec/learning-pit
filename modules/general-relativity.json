@@ -97,6 +97,46 @@
     {
       "front": "What do the Penrose–Hawking theorems show?",
       "back": "Singularities arise under general conditions, not just with symmetry"
+    },
+    {
+      "front": "Schwarzschild metric coefficient of c²dt², with signature −+++",
+      "back": "−(1 − 2GM/(rc²))"
+    },
+    {
+      "front": "Deflection of light passing a mass M at distance b",
+      "back": "4GM/(bc²)"
+    },
+    {
+      "front": "Redshift factor of a static clock at r outside mass M",
+      "back": "√(1 − 2GM/(rc²))"
+    },
+    {
+      "front": "Vacuum field equations with no cosmological constant",
+      "back": "R_μν = 0"
+    },
+    {
+      "front": "Covariant derivative of the metric in general relativity",
+      "back": "Zero"
+    },
+    {
+      "front": "Equation for how nearby geodesics separate",
+      "back": "The geodesic deviation equation"
+    },
+    {
+      "front": "Solution for a charged black hole without spin",
+      "back": "Reissner–Nordström"
+    },
+    {
+      "front": "Largest spin of a Kerr black hole of mass M",
+      "back": "J = GM²/c"
+    },
+    {
+      "front": "Entropy of a black hole is proportional to",
+      "back": "the area of its horizon"
+    },
+    {
+      "front": "Binary pulsar whose shrinking orbit first showed gravitational radiation",
+      "back": "Hulse and Taylor's"
     }
   ]
 }

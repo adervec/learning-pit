@@ -96,6 +96,46 @@
     {
       "front": "Physical meaning of divergence?",
       "back": "Net outflow per unit volume at a point"
+    },
+    {
+      "front": "Gradient of x²y + z at the point (1, 2, 3)",
+      "back": "(4, 1, 1)"
+    },
+    {
+      "front": "Divergence of the field F = (x, y, z)",
+      "back": "3"
+    },
+    {
+      "front": "Curl of the field F = (−y, x, 0)",
+      "back": "(0, 0, 2)"
+    },
+    {
+      "front": "∫∫ over the unit disc of (x² + y²) dA",
+      "back": "π/2"
+    },
+    {
+      "front": "Jacobian determinant of the map (u, v) ↦ (u + v, u − v)",
+      "back": "−2"
+    },
+    {
+      "front": "Largest value of xy when x + y = 10",
+      "back": "25"
+    },
+    {
+      "front": "∫ of e^(−x² − y²) over the whole plane",
+      "back": "π"
+    },
+    {
+      "front": "Flux of F = (x, y, z) out of the unit sphere",
+      "back": "4π"
+    },
+    {
+      "front": "Rate of change of f = x² + y² at (1, 1) in the direction (3/5, 4/5)",
+      "back": "14/5"
+    },
+    {
+      "front": "Classify the critical point of x² − y² at the origin",
+      "back": "A saddle point"
     }
   ]
 }

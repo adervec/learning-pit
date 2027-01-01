@@ -88,6 +88,46 @@
     {
       "front": "Instability that sets in when a layer is heated from below",
       "back": "Rayleigh–Bénard convection"
+    },
+    {
+      "front": "Drag force in terms of the drag coefficient",
+      "back": "½ρU²AC_D"
+    },
+    {
+      "front": "Pressure at depth h in still water, above that at the surface",
+      "back": "ρgh"
+    },
+    {
+      "front": "A pipe narrows to half its area. What happens to the speed of an incompressible flow?",
+      "back": "It doubles"
+    },
+    {
+      "front": "Speed of water leaving a small hole a depth h below the surface",
+      "back": "√(2gh)"
+    },
+    {
+      "front": "Reynolds number at which pipe flow usually begins to turn turbulent",
+      "back": "About 2,300"
+    },
+    {
+      "front": "Thickness of a laminar boundary layer grows with distance x as",
+      "back": "√x"
+    },
+    {
+      "front": "Speed of shallow-water waves in depth h",
+      "back": "√(gh)"
+    },
+    {
+      "front": "Dimensionless number comparing flow speed with the speed of gravity waves",
+      "back": "Froude number"
+    },
+    {
+      "front": "Alternating vortices shed behind a cylinder",
+      "back": "Kármán vortex street"
+    },
+    {
+      "front": "Smallest eddy size in turbulence, set by viscosity ν and dissipation ε",
+      "back": "(ν³/ε)^(1/4)"
     }
   ]
 }

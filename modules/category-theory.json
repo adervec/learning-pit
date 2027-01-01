@@ -89,6 +89,46 @@
     {
       "front": "Freyd's adjoint functor theorem needs what from a limit-preserving functor on a complete, locally small category?",
       "back": "The solution set condition"
+    },
+    {
+      "front": "Initial object in the category of sets",
+      "back": "The empty set"
+    },
+    {
+      "front": "Initial object in the category of rings with 1",
+      "back": "ℤ"
+    },
+    {
+      "front": "Coproduct in the category of sets",
+      "back": "The disjoint union"
+    },
+    {
+      "front": "Equaliser of f, g: X → Y in sets",
+      "back": "The elements where f and g agree"
+    },
+    {
+      "front": "Right adjoint of the functor − × B on sets",
+      "back": "The functor of maps out of B, X ↦ X^B"
+    },
+    {
+      "front": "Left adjoint of the inclusion of abelian groups in groups",
+      "back": "Abelianisation"
+    },
+    {
+      "front": "In a poset seen as a category, which element of the poset is the product of a and b?",
+      "back": "Their greatest lower bound"
+    },
+    {
+      "front": "A group seen as a category has how many objects?",
+      "back": "One"
+    },
+    {
+      "front": "What does the unit of an adjunction F ⊣ G map X to?",
+      "back": "GFX"
+    },
+    {
+      "front": "What does Mac Lane's coherence theorem say about monoidal categories?",
+      "back": "Every diagram built from the structure maps commutes"
     }
   ]
 }

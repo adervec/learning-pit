@@ -101,6 +101,46 @@
     {
       "front": "Euler characteristic of a closed orientable surface of genus g?",
       "back": "2 − 2g"
+    },
+    {
+      "front": "Closure of the open interval (0, 1) in ℝ",
+      "back": "[0, 1]"
+    },
+    {
+      "front": "Boundary of the rationals in ℝ",
+      "back": "The real line"
+    },
+    {
+      "front": "Euler characteristic of the sphere S²",
+      "back": "2"
+    },
+    {
+      "front": "Euler characteristic of the Klein bottle",
+      "back": "0"
+    },
+    {
+      "front": "Fundamental group of the real projective plane",
+      "back": "ℤ/2"
+    },
+    {
+      "front": "Universal cover of the circle",
+      "back": "The real line"
+    },
+    {
+      "front": "What does ℝ with one point removed have that ℝ² with one point removed does not?",
+      "back": "Two connected components"
+    },
+    {
+      "front": "What does Urysohn's lemma give for disjoint closed sets in a normal space?",
+      "back": "A continuous function that is 0 on one and 1 on the other"
+    },
+    {
+      "front": "One-point compactification of the plane",
+      "back": "The sphere S²"
+    },
+    {
+      "front": "Which closed surface do you get by gluing a Möbius band to a disc along their edges?",
+      "back": "The projective plane"
     }
   ]
 }

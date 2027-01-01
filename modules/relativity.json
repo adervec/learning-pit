@@ -97,6 +97,46 @@
     {
       "front": "Why must GPS correct for relativity?",
       "back": "Satellite clocks gain about 38 microseconds a day on ground clocks"
+    },
+    {
+      "front": "γ at v = 0.9c, roughly",
+      "back": "2.29"
+    },
+    {
+      "front": "Two ships each do 0.5c towards each other. Speed of one seen from the other",
+      "back": "0.8c"
+    },
+    {
+      "front": "A ship flies 4 light years at 0.8c. How long does the trip take on its own clock?",
+      "back": "3 years"
+    },
+    {
+      "front": "Rest energy of 1 kg, roughly",
+      "back": "9 × 10¹⁶ J"
+    },
+    {
+      "front": "Momentum of a particle with mass m and speed v",
+      "back": "γmv"
+    },
+    {
+      "front": "Kinetic energy of a particle with mass m",
+      "back": "(γ − 1)mc²"
+    },
+    {
+      "front": "Events with a spacelike separation: can one cause the other?",
+      "back": "No, and their time order depends on the frame"
+    },
+    {
+      "front": "What does a light cone mark out?",
+      "back": "The events that light from a point can reach, or come from"
+    },
+    {
+      "front": "Frequency seen from a source receding straight away at 0.6c, as a share of the emitted one",
+      "back": "One half"
+    },
+    {
+      "front": "Experiment of 1887 that found no motion through the ether",
+      "back": "Michelson and Morley's"
     }
   ]
 }

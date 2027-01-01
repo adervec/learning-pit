@@ -93,6 +93,47 @@
     {
       "front": "Global dimension of a principal ideal domain that is not a field",
       "back": "one"
+    },
+    {
+      "front": "Ext¹ over ℤ of ℤ/4 and ℤ/6",
+      "back": "Cyclic of order 2"
+    },
+    {
+      "front": "Tor₁ over ℤ of ℚ and any abelian group",
+      "back": "0",
+      "note": "Since ℚ is flat."
+    },
+    {
+      "front": "Euler characteristic of a bounded exact complex of finite-dimensional vector spaces",
+      "back": "0"
+    },
+    {
+      "front": "Injective hull of ℤ as an abelian group",
+      "back": "ℚ"
+    },
+    {
+      "front": "Is ℤ/2 projective as a ℤ/6-module?",
+      "back": "Yes, it is a direct summand"
+    },
+    {
+      "front": "Is ℤ/2 projective as a ℤ/4-module?",
+      "back": "No, and its resolution never ends"
+    },
+    {
+      "front": "H¹(G, M) when G acts trivially on M",
+      "back": "Homomorphisms from G to M"
+    },
+    {
+      "front": "H⁰(G, M)",
+      "back": "The elements of M fixed by G"
+    },
+    {
+      "front": "Horseshoe lemma builds",
+      "back": "a resolution of the middle term from those of the two ends"
+    },
+    {
+      "front": "What does the Künneth formula compute over a field?",
+      "back": "Homology of a tensor product of complexes"
     }
   ]
 }

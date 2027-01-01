@@ -88,6 +88,46 @@
     {
       "front": "Low-temperature heat capacity of a solid from phonons goes as",
       "back": "T³"
+    },
+    {
+      "front": "Partition function of a two-level system with energies 0 and ε",
+      "back": "1 + e^(−βε)"
+    },
+    {
+      "front": "Entropy of N independent spins with no field",
+      "back": "Nk ln 2"
+    },
+    {
+      "front": "Mean energy of a harmonic oscillator above its ground state, temperature T",
+      "back": "ℏω/(e^(βℏω) − 1)"
+    },
+    {
+      "front": "Heat capacity of a classical solid per mole, by Dulong and Petit",
+      "back": "3R"
+    },
+    {
+      "front": "Number of ways to put 2 identical bosons in 3 states",
+      "back": "6"
+    },
+    {
+      "front": "Number of ways to put 2 identical fermions in 3 states",
+      "back": "3"
+    },
+    {
+      "front": "Most probable speed in a Maxwell gas",
+      "back": "√(2kT/m)"
+    },
+    {
+      "front": "Root-mean-square speed in a Maxwell gas",
+      "back": "√(3kT/m)"
+    },
+    {
+      "front": "Critical exponent β of the magnetisation in mean-field theory",
+      "back": "1/2"
+    },
+    {
+      "front": "Dependence of the Bose–Einstein condensation temperature on density n, in 3D",
+      "back": "n^(2/3)"
     }
   ]
 }

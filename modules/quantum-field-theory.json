@@ -92,6 +92,46 @@
     {
       "front": "Ward identity is a consequence of",
       "back": "gauge invariance"
+    },
+    {
+      "front": "Mass dimension of a scalar field in four dimensions",
+      "back": "1"
+    },
+    {
+      "front": "Mass dimension of a Dirac field in four dimensions",
+      "back": "3/2"
+    },
+    {
+      "front": "Mass dimension of the Lagrangian density in four dimensions",
+      "back": "4"
+    },
+    {
+      "front": "Is φ⁶ theory renormalisable in four dimensions?",
+      "back": "No, its coupling has negative mass dimension"
+    },
+    {
+      "front": "Fine-structure constant at low energy, roughly",
+      "back": "1/137"
+    },
+    {
+      "front": "Vertex factor of QED for charge e, up to sign",
+      "back": "ieγ^μ"
+    },
+    {
+      "front": "Number of gluons",
+      "back": "Eight"
+    },
+    {
+      "front": "Trace of γ^μγ^ν in four dimensions",
+      "back": "4g^μν"
+    },
+    {
+      "front": "Factor a closed fermion loop brings",
+      "back": "−1"
+    },
+    {
+      "front": "Most quark flavours QCD can have with three colours and stay asymptotically free",
+      "back": "16"
     }
   ]
 }

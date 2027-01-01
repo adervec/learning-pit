@@ -105,6 +105,46 @@
     {
       "front": "What is data leakage?",
       "back": "Information from outside the training data slipping in, which makes results look too good"
+    },
+    {
+      "front": "8 true positives, 2 false positives, 4 false negatives: precision",
+      "back": "0.8"
+    },
+    {
+      "front": "8 true positives, 2 false positives, 4 false negatives: recall",
+      "back": "2/3"
+    },
+    {
+      "front": "F1 score in terms of precision P and recall R",
+      "back": "2PR/(P + R)"
+    },
+    {
+      "front": "99% of cases are negative. Accuracy of always answering \"negative\"",
+      "back": "99%, while finding nothing"
+    },
+    {
+      "front": "Derivative of the sigmoid σ(x)",
+      "back": "σ(x)(1 − σ(x))"
+    },
+    {
+      "front": "Sigmoid at 0",
+      "back": "0.5"
+    },
+    {
+      "front": "What does k-fold cross-validation do with the data?",
+      "back": "Uses each of k parts once for testing and otherwise for training"
+    },
+    {
+      "front": "What does naive Bayes assume about the features?",
+      "back": "They are independent given the class"
+    },
+    {
+      "front": "Small k in k-nearest neighbours: high bias or high variance?",
+      "back": "High variance"
+    },
+    {
+      "front": "What does early stopping watch?",
+      "back": "The loss on held-out data"
     }
   ]
 }

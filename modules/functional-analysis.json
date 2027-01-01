@@ -88,6 +88,47 @@
     {
       "front": "Weak convergence xₙ ⇀ x means",
       "back": "f(xₙ) → f(x) for every bounded functional f"
+    },
+    {
+      "front": "Dual space of ℓ¹",
+      "back": "ℓ^∞"
+    },
+    {
+      "front": "Dual space of c₀, the sequences tending to 0",
+      "back": "ℓ¹"
+    },
+    {
+      "front": "Is L¹[0, 1] reflexive?",
+      "back": "No, since its bidual is strictly larger"
+    },
+    {
+      "front": "Norm of the left shift on ℓ²",
+      "back": "1"
+    },
+    {
+      "front": "Eigenvalues of the right shift on ℓ²",
+      "back": "None at all"
+    },
+    {
+      "front": "Which set is the spectrum of the right shift on ℓ²?",
+      "back": "The closed unit disc"
+    },
+    {
+      "front": "Norm of the functional f ↦ ∫ from 0 to 1 of f(x) dx on C[0, 1]",
+      "back": "1",
+      "note": "Reached by the constant function 1."
+    },
+    {
+      "front": "Is C[0, 1] with the L² norm complete?",
+      "back": "No, its completion is L²[0, 1]"
+    },
+    {
+      "front": "Adjoint of the integral operator with kernel K(x, y) on L²",
+      "back": "The one with kernel conj K(y, x)"
+    },
+    {
+      "front": "What does the Fredholm alternative say about I − K, with K compact?",
+      "back": "It is injective exactly when it is surjective"
     }
   ]
 }

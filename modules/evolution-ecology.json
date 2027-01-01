@@ -92,6 +92,46 @@
     {
       "front": "Process that favours a trait because mates prefer it",
       "back": "sexual selection"
+    },
+    {
+      "front": "At which population size does logistic growth run fastest?",
+      "back": "Half the carrying capacity"
+    },
+    {
+      "front": "Full siblings share what average fraction of genes by descent?",
+      "back": "1/2"
+    },
+    {
+      "front": "First cousins' coefficient of relatedness",
+      "back": "1/8"
+    },
+    {
+      "front": "Selection that favours the middle of a range, such as birth weight",
+      "back": "Stabilising selection"
+    },
+    {
+      "front": "Selection that favours both ends of a range",
+      "back": "Disruptive selection"
+    },
+    {
+      "front": "One lineage splitting quickly into many, as Darwin's finches did",
+      "back": "Adaptive radiation"
+    },
+    {
+      "front": "A harmless species that looks like a dangerous one",
+      "back": "Batesian mimicry"
+    },
+    {
+      "front": "Relationship in which both species gain",
+      "back": "Mutualism"
+    },
+    {
+      "front": "First species to colonise bare rock",
+      "back": "Pioneer species"
+    },
+    {
+      "front": "Chance that a new neutral mutation is fixed in a diploid population of size N",
+      "back": "1/(2N)"
     }
   ]
 }

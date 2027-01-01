@@ -97,6 +97,46 @@
     {
       "front": "Folk theorem",
       "back": "Patient players can sustain any feasible, strictly individually rational payoff in a repeated game"
+    },
+    {
+      "front": "Cobb–Douglas utility x^a y^(1 − a): share of income spent on x",
+      "back": "a"
+    },
+    {
+      "front": "Hicksian demand for x when p_x doubles can never",
+      "back": "rise"
+    },
+    {
+      "front": "Degree of homogeneity of Marshallian demand in prices and income",
+      "back": "0"
+    },
+    {
+      "front": "Degree of homogeneity of the expenditure function in prices",
+      "back": "1"
+    },
+    {
+      "front": "u(x) = ln x: coefficient of relative risk aversion",
+      "back": "1"
+    },
+    {
+      "front": "Risk premium of a risk-averse person facing a fair gamble",
+      "back": "Positive"
+    },
+    {
+      "front": "First-price auction, two bidders with values uniform on [0, 1]: equilibrium bid for value v",
+      "back": "v/2"
+    },
+    {
+      "front": "Hotelling's lemma gives which function from profit?",
+      "back": "Supply, by differentiating by the output price"
+    },
+    {
+      "front": "Set of allocations no coalition can improve on",
+      "back": "The core"
+    },
+    {
+      "front": "In Spence's model, able workers buy costly education as a",
+      "back": "signal of their ability"
     }
   ]
 }

@@ -87,11 +87,55 @@
     },
     {
       "front": "How many points fix a Möbius transformation completely?",
-      "back": "Three: their images determine it"
+      "back": "3",
+      "note": "Their images determine it."
     },
     {
       "front": "Real part of a holomorphic function: what equation does it satisfy?",
       "back": "Laplace's equation; it is harmonic"
+    },
+    {
+      "front": "Residue of eᶻ/z² at 0",
+      "back": "1"
+    },
+    {
+      "front": "Residue of 1/(z² + 1) at i",
+      "back": "1/(2i)"
+    },
+    {
+      "front": "∮ of e^(1/z) dz once anticlockwise round 0",
+      "back": "2πi",
+      "note": "The residue at 0 is 1."
+    },
+    {
+      "front": "Order of the zero of z − sin z at 0",
+      "back": "3"
+    },
+    {
+      "front": "Radius of convergence at 0 of the series of 1/(1 + z²)",
+      "back": "1",
+      "note": "The distance to ±i."
+    },
+    {
+      "front": "Principal value of Log(−1)",
+      "back": "iπ"
+    },
+    {
+      "front": "Principal value of iⁱ",
+      "back": "e^(−π/2)"
+    },
+    {
+      "front": "∫ over the real line of 1/(1 + x²), by residues",
+      "back": "π"
+    },
+    {
+      "front": "How many zeros has z⁵ + 3z + 1 inside |z| < 1?",
+      "back": "1",
+      "note": "By comparing with 3z."
+    },
+    {
+      "front": "Picard's little theorem: which values does a non-constant entire function take?",
+      "back": "Every complex value, with at most one exception"
     }
   ]
 }

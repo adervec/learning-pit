@@ -107,6 +107,46 @@
       "front": "Is an arbitrary intersection of open sets open?",
       "back": "Not necessarily; only finite intersections are guaranteed",
       "note": "The intervals (−1/n, 1/n) intersect in the single point {0}."
+    },
+    {
+      "front": "sup of the set {1 − 1/n : n = 1, 2, 3, …}",
+      "back": "1"
+    },
+    {
+      "front": "lim sup of the sequence (−1)ⁿ(1 + 1/n) as n grows",
+      "back": "1"
+    },
+    {
+      "front": "Which theorem gives a c with f(c) = 0 when a continuous f changes sign on [a, b]?",
+      "back": "The intermediate value theorem"
+    },
+    {
+      "front": "What does the Arzelà–Ascoli theorem need of a family of functions on [a, b]?",
+      "back": "To be uniformly bounded and equicontinuous"
+    },
+    {
+      "front": "Σ fₙ′ converges uniformly on [a, b] and Σ fₙ converges at one point. How may you find the derivative of the sum?",
+      "back": "By differentiating term by term"
+    },
+    {
+      "front": "What strange kind of function did Weierstrass present in 1872?",
+      "back": "One that is continuous everywhere and differentiable nowhere"
+    },
+    {
+      "front": "Smallest Lipschitz constant of sin x on ℝ",
+      "back": "1"
+    },
+    {
+      "front": "Is √x uniformly continuous on [0, 1]?",
+      "back": "Yes, though it is not Lipschitz there"
+    },
+    {
+      "front": "Interior of the rationals as a subset of ℝ",
+      "back": "Empty"
+    },
+    {
+      "front": "Set of discontinuities of a monotone function on ℝ",
+      "back": "At most countable"
     }
   ]
 }

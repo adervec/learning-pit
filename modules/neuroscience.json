@@ -102,6 +102,46 @@
     {
       "front": "Which structure keeps the body's daily clock?",
       "back": "The suprachiasmatic nucleus"
+    },
+    {
+      "front": "Where do most inputs arrive on a neuron?",
+      "back": "On its dendrites"
+    },
+    {
+      "front": "Gap across which neurons pass chemical signals",
+      "back": "The synaptic cleft"
+    },
+    {
+      "front": "Main transmitter at the junction of nerve and skeletal muscle",
+      "back": "Acetylcholine"
+    },
+    {
+      "front": "Part of the brain central to fear learning",
+      "back": "The amygdala"
+    },
+    {
+      "front": "Lobe that holds the primary motor cortex",
+      "back": "The frontal lobe"
+    },
+    {
+      "front": "Lobe that holds the primary auditory cortex",
+      "back": "The temporal lobe"
+    },
+    {
+      "front": "Cells of the eye that work in dim light",
+      "back": "Rods"
+    },
+    {
+      "front": "Gaps in the myelin where the action potential is renewed",
+      "back": "Nodes of Ranvier"
+    },
+    {
+      "front": "What could the patient H.M. no longer do after his surgery in 1953?",
+      "back": "Form new lasting memories of events"
+    },
+    {
+      "front": "Protein that clumps into plaques outside neurons in Alzheimer's disease",
+      "back": "Amyloid-β"
     }
   ]
 }

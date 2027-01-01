@@ -92,6 +92,47 @@
     {
       "front": "Haar measure exists on every",
       "back": "locally compact group"
+    },
+    {
+      "front": "Fourier transform of e^(−πx²), with kernel e^(−2πixξ)",
+      "back": "e^(−πξ²)",
+      "note": "The Gaussian is its own transform."
+    },
+    {
+      "front": "Fourier transform of f(x − a), with kernel e^(−2πixξ)",
+      "back": "e^(−2πiaξ) f̂(ξ)"
+    },
+    {
+      "front": "Fourier transform of the indicator of [−½, ½], with kernel e^(−2πixξ)",
+      "back": "sin(πξ)/(πξ)"
+    },
+    {
+      "front": "Pontryagin dual of ℝ",
+      "back": "ℝ itself"
+    },
+    {
+      "front": "Pontryagin dual of ℤ/n",
+      "back": "ℤ/n, up to isomorphism"
+    },
+    {
+      "front": "Young's inequality: f in L¹ and g in Lᵖ put f ∗ g in",
+      "back": "Lᵖ"
+    },
+    {
+      "front": "Interpolation theorem that uses the three lines lemma",
+      "back": "Riesz–Thorin"
+    },
+    {
+      "front": "Interpolation theorem that needs only weak-type bounds",
+      "back": "Marcinkiewicz"
+    },
+    {
+      "front": "What does Fejér's theorem average to recover a continuous periodic function?",
+      "back": "The partial sums of its Fourier series"
+    },
+    {
+      "front": "Overshoot of Fourier sums near a jump that never dies away",
+      "back": "The Gibbs phenomenon"
     }
   ]
 }

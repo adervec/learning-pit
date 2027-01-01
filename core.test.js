@@ -94,6 +94,8 @@ const short = distractors({ front: 'x', back: 'Saturn' }, mixed, 3, () => 0);
 assert.deepEqual(short.sort(), ['Jupiter', 'Mercury', 'Venus'], 'short answers get short distractors');
 const long = distractors(mixed[3], mixed, 1, () => 0);
 assert.ok(long[0].length > 20, 'long answers get long distractors');
+assert.deepEqual(distractors({ front: 'x', back: 'No' }, ['No, it is open', 'no. Never', 'Yes', 'No slip'].map(back => ({ front: back, back })), 3).sort(), ['No slip', 'Yes'],
+  'a plain No is never offered beside a No with a reason');
 assert.equal(distractors({ front: 'x', back: 'z' }, [{ front: 'y', back: 'z' }], 3).length, 0,
   'a pool with nothing but the answer yields no distractors');
 

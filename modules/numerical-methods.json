@@ -93,6 +93,46 @@
     {
       "front": "Smooth piecewise interpolation by polynomials of degree three",
       "back": "cubic splines"
+    },
+    {
+      "front": "One Newton step for x² − 2 = 0 starting at x = 1 gives",
+      "back": "1.5"
+    },
+    {
+      "front": "Trapezium rule with one strip for ∫ from 0 to 1 of x² dx gives",
+      "back": "0.5"
+    },
+    {
+      "front": "Simpson's rule is exact for polynomials up to which degree?",
+      "back": "Three"
+    },
+    {
+      "front": "n-point Gauss–Legendre quadrature is exact up to which degree?",
+      "back": "2n − 1"
+    },
+    {
+      "front": "Order of convergence of the secant method at a simple root",
+      "back": "About 1.618, the golden ratio"
+    },
+    {
+      "front": "How many bisection steps shrink an interval of length 1 below 0.001?",
+      "back": "10"
+    },
+    {
+      "front": "Explicit Euler on y′ = −λy, λ > 0, decays only if the step h satisfies",
+      "back": "h < 2/λ"
+    },
+    {
+      "front": "Error of the central difference (f(x + h) − f(x − h))/(2h)",
+      "back": "O(h²)"
+    },
+    {
+      "front": "Error of the forward difference (f(x + h) − f(x))/h",
+      "back": "O(h)"
+    },
+    {
+      "front": "Iterative method usually chosen for large sparse symmetric positive definite systems",
+      "back": "Conjugate gradients"
     }
   ]
 }

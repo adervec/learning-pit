@@ -101,6 +101,46 @@
     {
       "front": "Which language family do Finnish and Hungarian belong to?",
       "back": "Uralic"
+    },
+    {
+      "front": "Describe the sound [m].",
+      "back": "Voiced bilabial nasal"
+    },
+    {
+      "front": "Describe the sound [k].",
+      "back": "Voiceless velar stop"
+    },
+    {
+      "front": "How many morphemes are in \"dogs\"?",
+      "back": "Two: dog and -s"
+    },
+    {
+      "front": "Word made by joining two words, such as \"blackbird\"",
+      "back": "Compound"
+    },
+    {
+      "front": "Word made by blending, such as \"brunch\" from breakfast and lunch",
+      "back": "Blend (portmanteau)"
+    },
+    {
+      "front": "Languages that all come from one ancestor language form a",
+      "back": "language family"
+    },
+    {
+      "front": "Words in two languages that come from one ancestor word, such as \"night\" and German \"Nacht\"",
+      "back": "Cognates"
+    },
+    {
+      "front": "Language family of English, Hindi and Russian",
+      "back": "Indo-European"
+    },
+    {
+      "front": "Language that uses pitch to tell words apart, such as Mandarin",
+      "back": "Tone language"
+    },
+    {
+      "front": "Study of how language varies with class, region and group",
+      "back": "Sociolinguistics"
     }
   ]
 }

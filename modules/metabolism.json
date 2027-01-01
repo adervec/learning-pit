@@ -93,6 +93,46 @@
     {
       "front": "Hormone that signals high blood glucose and promotes storage",
       "back": "Insulin"
+    },
+    {
+      "front": "Net ATP that substrate-level phosphorylation gives per turn of the citric acid cycle",
+      "back": "1 (as GTP or ATP)"
+    },
+    {
+      "front": "NADH made per turn of the citric acid cycle",
+      "back": "3"
+    },
+    {
+      "front": "Protein that lets protons leak back and make heat in brown fat",
+      "back": "Thermogenin (UCP1)"
+    },
+    {
+      "front": "Enzyme that turns pyruvate into acetyl-CoA",
+      "back": "Pyruvate dehydrogenase"
+    },
+    {
+      "front": "Poison linked with bitter almonds that blocks complex IV of the respiratory chain",
+      "back": "Cyanide"
+    },
+    {
+      "front": "Carrier that takes long fatty acids into the mitochondrion",
+      "back": "Carnitine"
+    },
+    {
+      "front": "Cycle that sends lactate from muscle to liver and glucose back",
+      "back": "The Cori cycle"
+    },
+    {
+      "front": "Rate when [S] equals K_m",
+      "back": "Half of V_max"
+    },
+    {
+      "front": "Effect of a pure noncompetitive inhibitor on V_max",
+      "back": "Lowers it, and leaves K_m alone"
+    },
+    {
+      "front": "Hormone that tells the liver to release glucose between meals",
+      "back": "Glucagon"
     }
   ]
 }

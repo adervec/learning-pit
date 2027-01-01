@@ -88,6 +88,46 @@
     {
       "front": "Carathéodory's extension theorem builds what?",
       "back": "A measure on a σ-algebra from a premeasure on an algebra of sets"
+    },
+    {
+      "front": "Lebesgue measure of the Cantor set",
+      "back": "Zero"
+    },
+    {
+      "front": "Lebesgue integral over [0, 1] of the indicator function of the irrationals",
+      "back": "1"
+    },
+    {
+      "front": "fₙ = n on (0, 1/n) and 0 elsewhere. Limit of ∫ fₙ and ∫ of the limit",
+      "back": "1 and 0"
+    },
+    {
+      "front": "Jensen's inequality for convex φ on a probability space",
+      "back": "φ(∫ f dμ) ≤ ∫ φ(f) dμ"
+    },
+    {
+      "front": "Chebyshev–Markov bound on μ{|f| ≥ a}, a > 0",
+      "back": "At most (1/a)∫|f| dμ"
+    },
+    {
+      "front": "On a finite measure space, which is larger as a set, L¹ or L²?",
+      "back": "L¹, which contains L²"
+    },
+    {
+      "front": "Lebesgue decomposition splits a measure into which parts relative to μ?",
+      "back": "One absolutely continuous and one singular"
+    },
+    {
+      "front": "Name of the continuous increasing function on [0, 1] whose derivative is 0 almost everywhere though it climbs from 0 to 1",
+      "back": "The Cantor function"
+    },
+    {
+      "front": "Dirac measure at 0: what is ∫ f dδ₀?",
+      "back": "f(0)"
+    },
+    {
+      "front": "What does the Hahn decomposition do for a signed measure?",
+      "back": "Splits the space into a positive set and a negative set"
     }
   ]
 }

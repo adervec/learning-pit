@@ -97,6 +97,46 @@
     {
       "front": "Lie's third theorem",
       "back": "Every finite-dimensional real Lie algebra comes from a Lie group"
+    },
+    {
+      "front": "Dimension of SL₃(ℝ)",
+      "back": "8"
+    },
+    {
+      "front": "Dimension of Sp(2n, ℝ)",
+      "back": "n(2n + 1)"
+    },
+    {
+      "front": "Bracket [e, f] in the standard basis of sl₂",
+      "back": "h"
+    },
+    {
+      "front": "Bracket [h, e] in the standard basis of sl₂",
+      "back": "2e"
+    },
+    {
+      "front": "Centre of SU(n)",
+      "back": "The n scalar matrices by nth roots of unity"
+    },
+    {
+      "front": "Rank of SU(n)",
+      "back": "n − 1"
+    },
+    {
+      "front": "Weyl group of SUₙ",
+      "back": "The symmetric group Sₙ"
+    },
+    {
+      "front": "V₁ ⊗ V₁ for sl₂, where V₁ is the two-dimensional representation",
+      "back": "V₂ ⊕ V₀"
+    },
+    {
+      "front": "Number of roots of the system A₂",
+      "back": "6"
+    },
+    {
+      "front": "Low-dimensional coincidence: so(4) over ℂ is isomorphic to",
+      "back": "sl₂ ⊕ sl₂"
     }
   ]
 }

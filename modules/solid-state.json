@@ -88,6 +88,46 @@
     {
       "front": "What lies at a p–n junction with no bias?",
       "back": "A depletion region with a built-in field"
+    },
+    {
+      "front": "Atoms in the conventional cell of a face-centred cubic crystal",
+      "back": "4"
+    },
+    {
+      "front": "Atoms in the conventional cell of a body-centred cubic crystal",
+      "back": "2"
+    },
+    {
+      "front": "Nearest neighbours in a close-packed crystal",
+      "back": "12"
+    },
+    {
+      "front": "Packing fraction of a face-centred cubic crystal of spheres",
+      "back": "About 74%"
+    },
+    {
+      "front": "Crystal structure of silicon",
+      "back": "The diamond structure"
+    },
+    {
+      "front": "Band gap of silicon at room temperature, roughly",
+      "back": "1.1 eV"
+    },
+    {
+      "front": "Magnetic flux quantum in a superconductor",
+      "back": "h/(2e)"
+    },
+    {
+      "front": "Number of acoustic phonon branches in a 3D crystal",
+      "back": "Three"
+    },
+    {
+      "front": "How does the resistance of a pure semiconductor change as it warms?",
+      "back": "It falls, as more carriers are freed"
+    },
+    {
+      "front": "Law for the ratio of thermal to electrical conductivity in metals",
+      "back": "Wiedemann–Franz"
     }
   ]
 }

@@ -96,6 +96,46 @@
     {
       "front": "What does the universal approximation theorem promise?",
       "back": "A wide enough network with a suitable nonlinear activation can approximate any continuous function on a compact set"
+    },
+    {
+      "front": "ReLU(−3)",
+      "back": "0"
+    },
+    {
+      "front": "Parameters of a dense layer from 100 inputs to 10 outputs, with biases",
+      "back": "1,010"
+    },
+    {
+      "front": "Output width of a 3-wide convolution on 32 pixels, stride 1, no padding",
+      "back": "30"
+    },
+    {
+      "front": "Derivative of tanh x",
+      "back": "1 − tanh²x"
+    },
+    {
+      "front": "Cross-entropy loss when the right class gets probability 1",
+      "back": "0"
+    },
+    {
+      "front": "What does a learning rate that is too high do?",
+      "back": "Makes the loss bounce or blow up"
+    },
+    {
+      "front": "What does a smaller temperature do to softmax sampling?",
+      "back": "Makes the output less varied"
+    },
+    {
+      "front": "Gates in an LSTM cell",
+      "back": "Input, forget and output"
+    },
+    {
+      "front": "What does multi-head attention run side by side?",
+      "back": "Several attentions, each on its own projections"
+    },
+    {
+      "front": "What is transfer of knowledge from a large network to a small one called?",
+      "back": "Distillation"
     }
   ]
 }

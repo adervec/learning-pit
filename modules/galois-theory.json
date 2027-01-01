@@ -88,6 +88,46 @@
     {
       "front": "Galois group of an irreducible cubic over ℚ when its discriminant is a square",
       "back": "A₃, cyclic of order 3"
+    },
+    {
+      "front": "Minimal polynomial of √2 + √3 over ℚ",
+      "back": "x⁴ − 10x² + 1"
+    },
+    {
+      "front": "Degree of the splitting field of x³ − 2 over ℚ",
+      "back": "6"
+    },
+    {
+      "front": "Galois group of x⁴ + x³ + x² + x + 1 over ℚ",
+      "back": "Cyclic of order 4"
+    },
+    {
+      "front": "Galois group of ℚ(√2, √3) over ℚ",
+      "back": "ℤ/2 × ℤ/2"
+    },
+    {
+      "front": "How many fields lie strictly between ℚ and ℚ(√2, √3)?",
+      "back": "Three"
+    },
+    {
+      "front": "Is ℚ(∛2) normal over ℚ?",
+      "back": "No, it misses the two complex roots"
+    },
+    {
+      "front": "Subfields of a field with 64 elements have how many elements?",
+      "back": "2, 4, 8 and 64"
+    },
+    {
+      "front": "Minimal polynomial of a primitive 8th root of unity over ℚ",
+      "back": "x⁴ + 1"
+    },
+    {
+      "front": "Smallest number of sides for which the regular polygon cannot be drawn with ruler and compass",
+      "back": "7"
+    },
+    {
+      "front": "Example of an inseparable extension",
+      "back": "𝔽_p(t) over 𝔽_p(tᵖ)"
     }
   ]
 }

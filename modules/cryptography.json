@@ -97,6 +97,46 @@
     {
       "front": "What does IND-CPA security mean, loosely?",
       "back": "Encryptions of two chosen messages cannot be told apart"
+    },
+    {
+      "front": "Key sizes of AES in bits",
+      "back": "128, 192 and 256"
+    },
+    {
+      "front": "Output length of SHA-256",
+      "back": "256 bits"
+    },
+    {
+      "front": "Toy RSA with n = 33 and e = 3: encrypt m = 2",
+      "back": "8"
+    },
+    {
+      "front": "Toy Diffie–Hellman with p = 23, g = 5, secret 3: public value",
+      "back": "10"
+    },
+    {
+      "front": "What breaks an old hash such as MD5 in practice?",
+      "back": "Collisions can be found in seconds"
+    },
+    {
+      "front": "Attack that plain Diffie–Hellman without authentication allows",
+      "back": "Man in the middle"
+    },
+    {
+      "front": "Length extension works against which use of SHA-256 as a MAC?",
+      "back": "Hashing key then message"
+    },
+    {
+      "front": "What did reusing a one-time pad give away?",
+      "back": "The XOR of the two messages"
+    },
+    {
+      "front": "Lattice problem behind much post-quantum encryption",
+      "back": "Learning with errors"
+    },
+    {
+      "front": "How do you split a secret so that any k of n people can rebuild it?",
+      "back": "Shamir's scheme, with a polynomial of degree k − 1"
     }
   ]
 }
