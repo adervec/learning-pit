@@ -1,0 +1,94 @@
+{
+  "id": "curves-and-surfaces",
+  "title": "Curves and Surfaces",
+  "description": "Classical differential geometry: how things bend.",
+  "icon": "〰",
+  "level": "advanced",
+  "tags": [
+    "maths",
+    "geometry"
+  ],
+  "cards": [
+    {
+      "front": "What is the curvature of a circle of radius r?",
+      "back": "1/r"
+    },
+    {
+      "front": "Curvature of a curve with unit-speed parametrisation γ(s)",
+      "back": "|γ″(s)|"
+    },
+    {
+      "front": "What does torsion measure?",
+      "back": "How fast a curve leaves its osculating plane"
+    },
+    {
+      "front": "What do curvature and torsion, as functions of arc length, decide (curvature never 0)?",
+      "back": "The space curve, up to a rigid motion"
+    },
+    {
+      "front": "What does the first fundamental form measure?",
+      "back": "Lengths and angles within the surface"
+    },
+    {
+      "front": "What does the second fundamental form measure?",
+      "back": "How the surface bends in the surrounding space"
+    },
+    {
+      "front": "What is Gaussian curvature in terms of principal curvatures?",
+      "back": "Their product"
+    },
+    {
+      "front": "What is mean curvature in terms of principal curvatures?",
+      "back": "Their average"
+    },
+    {
+      "front": "Gaussian curvature of a sphere of radius r",
+      "back": "1/r²"
+    },
+    {
+      "front": "Gaussian curvature of a cylinder",
+      "back": "0, so it unrolls flat"
+    },
+    {
+      "front": "Sign of the Gaussian curvature at an ordinary (nondegenerate) saddle point",
+      "back": "Negative",
+      "note": "At a degenerate one, such as the monkey saddle, it can be 0."
+    },
+    {
+      "front": "Gauss's Theorema Egregium",
+      "back": "Gaussian curvature depends only on distances measured within the surface"
+    },
+    {
+      "front": "Why can no flat map of the Earth keep all distances right?",
+      "back": "A sphere has positive curvature and a plane has none"
+    },
+    {
+      "front": "What is a geodesic?",
+      "back": "A curve with no sideways acceleration within the surface, locally the shortest path"
+    },
+    {
+      "front": "Geodesics of a sphere",
+      "back": "Great circles"
+    },
+    {
+      "front": "Gauss–Bonnet for a closed surface S",
+      "back": "∫ K dA = 2πχ(S)"
+    },
+    {
+      "front": "Total Gaussian curvature of any torus",
+      "back": "Zero, because its Euler characteristic is 0"
+    },
+    {
+      "front": "Angles of a geodesic triangle on the unit sphere add up to",
+      "back": "π plus the triangle's area"
+    },
+    {
+      "front": "What is a minimal surface?",
+      "back": "One with zero mean curvature everywhere, like a soap film"
+    },
+    {
+      "front": "Hopf–Rinow theorem, for a connected surface or manifold",
+      "back": "It is complete as a metric space exactly when geodesics can be extended for ever"
+    }
+  ]
+}

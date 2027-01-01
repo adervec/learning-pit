@@ -1715,6 +1715,27 @@ try {
   await click('[data-act="back"]', 200);
   check(!!$('details.shelf[open]'), 'and is still open on the way back');
 
+  // ---- 74c1. pure mathematics, as one path ----
+  {
+    await boot();
+    await click('[data-act="maths"]'); await wait(200);
+    const nodes = () => [...doc().querySelectorAll('.mnode')].map(n => n.dataset.id);
+    const nexts = () => [...doc().querySelectorAll('.mnodes.next .mnode')].map(n => n.dataset.id);
+    const start = async l => { const s = $('#mfrom'); s.value = l; s.dispatchEvent(new (frame.contentWindow.Event)('change')); await wait(200); };
+    ok('the maths path runs from counting to postgraduate', nodes().includes('counting') && nodes().includes('algebraic-geometry'));
+    await start('early');
+    ok('a beginner is sent to counting first', nexts()[0] === 'counting' && !nexts().includes('first-sums'));
+    await start('postgrad');
+    ok('starting at postgraduate offers postgraduate topics', nexts().length === 3 && nexts().includes('commutative-algebra') && !nexts().includes('counting'));
+    ok('and each says what it builds on', $('.mnodes.next').textContent.includes('Rings and Modules'));
+    await click('[data-act="strand"][data-k="logic"]'); await wait(200);
+    ok('a strand narrows the path', nodes().includes('set-theory') && !nodes().slice(3).includes('topology'));
+    await click('.mnode[data-id="set-theory"]'); await wait(200);
+    ok('a module shows its neighbours on the path', $('.mlinks')?.textContent.includes('Model Theory'));
+    await click('[data-act="back"]'); await wait(200);
+    ok('and back returns to the path', !!$('#mfrom'));
+  }
+
   // ---- 74c2. the whole app by voice, with a scripted recogniser in place of Chrome's ----
   if (frame.contentWindow.webkitSpeechRecognition) {
     await boot();

@@ -1,0 +1,89 @@
+{
+  "id": "trigonometry",
+  "title": "Trigonometry",
+  "description": "Radians, the unit circle and the identities worth knowing.",
+  "icon": "∿",
+  "level": "secondary",
+  "tags": [
+    "maths",
+    "geometry"
+  ],
+  "cards": [
+    {
+      "front": "180° in radians",
+      "back": "π"
+    },
+    {
+      "front": "60° in radians",
+      "back": "π/3"
+    },
+    {
+      "front": "Length of an arc with radius r and angle θ in radians",
+      "back": "rθ"
+    },
+    {
+      "front": "Area of a sector with radius r and angle θ in radians",
+      "back": "½r²θ"
+    },
+    {
+      "front": "On the unit circle, the point at angle θ is",
+      "back": "(cos θ, sin θ)"
+    },
+    {
+      "front": "Period of sin x",
+      "back": "2π"
+    },
+    {
+      "front": "Period of tan x",
+      "back": "π"
+    },
+    {
+      "front": "sin(−x)",
+      "back": "−sin x"
+    },
+    {
+      "front": "cos(−x)",
+      "back": "cos x"
+    },
+    {
+      "front": "sin(A + B)",
+      "back": "sin A cos B + cos A sin B"
+    },
+    {
+      "front": "cos(A + B)",
+      "back": "cos A cos B − sin A sin B"
+    },
+    {
+      "front": "sin 2x",
+      "back": "2 sin x cos x"
+    },
+    {
+      "front": "cos 2x in terms of cos x only",
+      "back": "2cos²x − 1"
+    },
+    {
+      "front": "1 + tan²x",
+      "back": "sec²x"
+    },
+    {
+      "front": "sin(π/2 − x)",
+      "back": "cos x"
+    },
+    {
+      "front": "cos(π/4)",
+      "back": "√2/2"
+    },
+    {
+      "front": "All solutions of sin x = 0",
+      "back": "x = nπ for every integer n"
+    },
+    {
+      "front": "Range of arcsin x",
+      "back": "[−π/2, π/2]"
+    },
+    {
+      "front": "Area of a triangle with sides a, b and the angle C between them",
+      "back": "½ab sin C"
+    }
+  ]
+}

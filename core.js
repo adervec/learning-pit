@@ -743,10 +743,90 @@ export function newCards(have, fetched) {
 }
 
 // Who a module is for, youngest first. Optional: a module without one is shown at every level.
-export const LEVELS = ['early', 'primary', 'middle', 'secondary', 'undergrad', 'advanced'];
-const GROWN_UP = ['undergrad', 'advanced'];
+export const LEVELS = ['early', 'primary', 'middle', 'secondary', 'undergrad', 'advanced', 'postgrad'];
+const GROWN_UP = ['undergrad', 'advanced', 'postgrad'];
 export const kidSafe = m => !GROWN_UP.includes(m.level);
 export const atLevel = (m, level) => !level || !m.level || m.level === level;
+
+// Pure mathematics as one path: [module, strand, what it builds on]. The level is the module's own.
+// Order matters within a level: it is the order things are offered in.
+export const STRANDS = ['number', 'algebra', 'space', 'analysis', 'logic'];
+export const MATHS = `
+counting number
+more-or-less number counting
+first-sums number counting
+patterns algebra
+shapes space
+adding-to-twenty number first-sums more-or-less
+place-value number adding-to-twenty
+times-tables number adding-to-twenty
+division number times-tables
+kinds-of-numbers number times-tables division
+first-fractions number division
+solids-3d space shapes
+lines-and-angles space shapes
+fractions-percentages number first-fractions place-value
+negatives-powers-roots number kinds-of-numbers
+algebra-basics algebra patterns negatives-powers-roots
+angles-and-circles space lines-and-angles
+quadratics-polynomials algebra algebra-basics
+sets-and-proof logic algebra-basics
+school-geometry space angles-and-circles algebra-basics
+polyhedra space solids-3d school-geometry
+functions-graphs analysis quadratics-polynomials
+trigonometry space school-geometry functions-graphs
+exponentials-logs analysis functions-graphs
+sequences-series analysis functions-graphs
+counting-chance logic sets-and-proof
+vectors-matrices algebra school-geometry
+complex-numbers algebra quadratics-polynomials trigonometry
+first-calculus analysis functions-graphs trigonometry exponentials-logs
+discrete-maths logic sets-and-proof counting-chance
+calculus analysis first-calculus sequences-series
+linear-algebra algebra vectors-matrices sets-and-proof
+number-theory number kinds-of-numbers sets-and-proof
+groups-first-course algebra sets-and-proof linear-algebra
+multivariable-calculus analysis calculus linear-algebra
+surfaces-3d space multivariable-calculus
+differential-equations analysis calculus linear-algebra
+combinatorics-graphs logic discrete-maths groups-first-course
+real-analysis analysis calculus sets-and-proof
+abstract-algebra algebra groups-first-course number-theory
+topology space real-analysis
+complex-analysis analysis real-analysis complex-numbers
+formal-logic logic discrete-maths
+set-theory logic formal-logic
+curves-and-surfaces space multivariable-calculus surfaces-3d
+measure-theory analysis real-analysis
+functional-analysis analysis measure-theory linear-algebra
+rings-modules algebra abstract-algebra
+galois-theory algebra abstract-algebra
+representation-theory algebra abstract-algebra linear-algebra
+category-theory algebra rings-modules topology
+commutative-algebra algebra rings-modules
+homological-algebra algebra rings-modules category-theory
+algebraic-topology space topology abstract-algebra homological-algebra
+smooth-manifolds space topology curves-and-surfaces
+riemannian-geometry space smooth-manifolds
+lie-theory algebra smooth-manifolds representation-theory
+algebraic-geometry space commutative-algebra topology
+algebraic-number-theory number galois-theory commutative-algebra
+analytic-number-theory number complex-analysis number-theory
+elliptic-curves-modular-forms number algebraic-number-theory complex-analysis
+harmonic-analysis analysis functional-analysis
+pde-sobolev analysis functional-analysis differential-equations
+operator-algebras analysis functional-analysis
+dynamics-ergodic analysis measure-theory
+model-theory-forcing logic formal-logic set-theory
+`.trim().split('\n').map(l => { const [id, strand, ...after] = l.split(' '); return { id, strand, after }; });
+
+// What to do next, starting at a level: not yet met, and everything it builds on from that level up
+// is. What lies below the starting level is taken as known; that is what starting there means.
+export function mathsNext(path, levelOf, met, from, n = 3) {
+  const at = id => LEVELS.indexOf(levelOf(id)), start = Math.max(0, LEVELS.indexOf(from));
+  return path.filter(x => at(x.id) >= start && !met(x.id)
+    && x.after.every(a => at(a) < start || met(a))).sort((a, b) => at(a.id) - at(b.id)).slice(0, n);
+}
 
 /** Great-circle distance in kilometres between two [latitude, longitude] pairs. */
 export function distanceKm([lat1, lon1], [lat2, lon2]) {

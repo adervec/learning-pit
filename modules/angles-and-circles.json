@@ -1,0 +1,94 @@
+{
+  "id": "angles-and-circles",
+  "title": "Angles, Triangles, Circles",
+  "description": "The facts every later proof leans on.",
+  "icon": "◯",
+  "level": "middle",
+  "tags": [
+    "maths",
+    "geometry"
+  ],
+  "cards": [
+    {
+      "front": "Angles round a point add up to",
+      "back": "360°"
+    },
+    {
+      "front": "Vertically opposite angles are",
+      "back": "equal"
+    },
+    {
+      "front": "Alternate angles between parallel lines are",
+      "back": "equal"
+    },
+    {
+      "front": "Co-interior angles between parallel lines add up to",
+      "back": "180°"
+    },
+    {
+      "front": "The base angles of an isosceles triangle are",
+      "back": "equal"
+    },
+    {
+      "front": "Exterior angle of a triangle equals",
+      "back": "the sum of the two opposite interior angles"
+    },
+    {
+      "front": "Exterior angles of any convex polygon add up to",
+      "back": "360°"
+    },
+    {
+      "front": "Each angle of an equilateral triangle",
+      "back": "60°"
+    },
+    {
+      "front": "What makes two triangles congruent?",
+      "back": "They are the same shape and the same size"
+    },
+    {
+      "front": "What makes two triangles similar?",
+      "back": "They have the same angles, so their sides are in the same ratio"
+    },
+    {
+      "front": "Four tests for congruent triangles",
+      "back": "SSS, SAS, ASA and RHS"
+    },
+    {
+      "front": "Does matching all three angles make triangles congruent?",
+      "back": "No, only similar"
+    },
+    {
+      "front": "What is π?",
+      "back": "The circumference of any circle divided by its diameter"
+    },
+    {
+      "front": "A line that touches a circle at one point",
+      "back": "tangent"
+    },
+    {
+      "front": "Angle between a tangent and the radius at that point",
+      "back": "90°"
+    },
+    {
+      "front": "A straight line joining two points of a circle",
+      "back": "chord"
+    },
+    {
+      "front": "Angle at the centre compared with the angle at the edge on the same arc",
+      "back": "twice as big"
+    },
+    {
+      "front": "Opposite angles of a quadrilateral with all four corners on a circle add up to",
+      "back": "180°",
+      "note": "It is called a cyclic quadrilateral."
+    },
+    {
+      "front": "Coordinates of the midpoint of (0, 2) and (6, 4)",
+      "back": "(3, 3)"
+    },
+    {
+      "front": "Distance from (0, 0) to (3, 4)",
+      "back": "5 (by Pythagoras)"
+    }
+  ]
+}

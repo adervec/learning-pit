@@ -1,0 +1,98 @@
+{
+  "id": "homological-algebra",
+  "title": "Homological Algebra",
+  "description": "Measuring the failure of exactness.",
+  "icon": "∂²",
+  "level": "postgrad",
+  "tags": [
+    "maths",
+    "algebra",
+    "topology"
+  ],
+  "cards": [
+    {
+      "front": "What is a chain complex?",
+      "back": "A sequence of maps with d ∘ d = 0"
+    },
+    {
+      "front": "Homology of a chain complex at a spot",
+      "back": "Kernel of the outgoing map modulo the image of the incoming one"
+    },
+    {
+      "front": "What makes a sequence exact?",
+      "back": "The image of each map equals the kernel of the next"
+    },
+    {
+      "front": "What does the snake lemma produce?",
+      "back": "A connecting map joining kernels to cokernels in one exact sequence"
+    },
+    {
+      "front": "What does a short exact sequence of complexes give?",
+      "back": "A long exact sequence in homology"
+    },
+    {
+      "front": "What is a projective module?",
+      "back": "A direct summand of a free module"
+    },
+    {
+      "front": "Defining property of an injective module I",
+      "back": "Maps into I extend from any submodule to the whole module"
+    },
+    {
+      "front": "Injective abelian groups are the",
+      "back": "divisible ones"
+    },
+    {
+      "front": "What does Tor measure?",
+      "back": "How far tensoring is from being exact"
+    },
+    {
+      "front": "What does Ext¹(A, B) classify?",
+      "back": "Extensions 0 → B → E → A → 0, up to equivalence"
+    },
+    {
+      "front": "Tor₁ over ℤ of ℤ/m and ℤ/n",
+      "back": "The cyclic group of order gcd(m, n), from torsion"
+    },
+    {
+      "front": "Ext¹ over ℤ of ℤ/n and ℤ",
+      "back": "The cyclic group of order n"
+    },
+    {
+      "front": "Tor and Ext are examples of",
+      "back": "derived functors"
+    },
+    {
+      "front": "Why do derived functors not depend on the resolution chosen?",
+      "back": "Any two resolutions are chain homotopy equivalent"
+    },
+    {
+      "front": "Chain homotopic maps induce what on homology?",
+      "back": "The same map"
+    },
+    {
+      "front": "What does the five lemma conclude?",
+      "back": "If the four outer maps are isomorphisms, so is the middle one"
+    },
+    {
+      "front": "Group cohomology Hⁿ(G, M) as an Ext group",
+      "back": "Extⁿ over ℤG of ℤ and M"
+    },
+    {
+      "front": "What does H²(G, A) classify?",
+      "back": "Extensions of G by the G-module A"
+    },
+    {
+      "front": "What is a spectral sequence for?",
+      "back": "Computing homology by successive approximation, page by page"
+    },
+    {
+      "front": "What does the derived category invert?",
+      "back": "Quasi-isomorphisms"
+    },
+    {
+      "front": "Global dimension of a principal ideal domain that is not a field",
+      "back": "one"
+    }
+  ]
+}

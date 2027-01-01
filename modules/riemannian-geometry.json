@@ -1,0 +1,97 @@
+{
+  "id": "riemannian-geometry",
+  "title": "Riemannian Geometry",
+  "description": "Distance and curvature on manifolds of any dimension.",
+  "icon": "𝑔",
+  "level": "postgrad",
+  "tags": [
+    "maths",
+    "geometry"
+  ],
+  "cards": [
+    {
+      "front": "What is a Riemannian metric?",
+      "back": "A smoothly varying inner product on each tangent space"
+    },
+    {
+      "front": "Two properties that define the Levi-Civita connection",
+      "back": "It is torsion-free and compatible with the metric"
+    },
+    {
+      "front": "Geodesic equation",
+      "back": "∇_γ′ γ′ = 0"
+    },
+    {
+      "front": "What does parallel transport around a loop detect?",
+      "back": "Curvature, through holonomy"
+    },
+    {
+      "front": "Definition of the curvature tensor R(X, Y)Z",
+      "back": "∇_X∇_Y Z − ∇_Y∇_X Z − ∇_[X,Y] Z"
+    },
+    {
+      "front": "What is sectional curvature?",
+      "back": "The Gaussian curvature of the surface swept out by geodesics in a tangent plane"
+    },
+    {
+      "front": "Ricci curvature is obtained from the curvature tensor by",
+      "back": "taking a trace"
+    },
+    {
+      "front": "Scalar curvature is",
+      "back": "the trace of the Ricci curvature"
+    },
+    {
+      "front": "The simply connected complete spaces of constant curvature",
+      "back": "Sphere, Euclidean space and hyperbolic space"
+    },
+    {
+      "front": "Cartan–Hadamard theorem",
+      "back": "A complete simply connected manifold with curvature ≤ 0 is diffeomorphic to ℝⁿ"
+    },
+    {
+      "front": "Bonnet–Myers theorem, for complete M with Ric ≥ (n − 1)k > 0",
+      "back": "M is compact with diameter at most π/√k, and π₁ is finite"
+    },
+    {
+      "front": "What do Jacobi fields describe?",
+      "back": "How nearby geodesics spread apart or come together"
+    },
+    {
+      "front": "What is a conjugate point?",
+      "back": "One where a nonzero Jacobi field vanishes again"
+    },
+    {
+      "front": "Synge's theorem for compact oriented even-dimensional M with positive curvature",
+      "back": "It is simply connected"
+    },
+    {
+      "front": "What does the exponential map do at p?",
+      "back": "Sends a tangent vector to the point its geodesic reaches at time 1"
+    },
+    {
+      "front": "What is an Einstein manifold?",
+      "back": "One whose Ricci tensor is a constant multiple of the metric"
+    },
+    {
+      "front": "Ricci flow equation",
+      "back": "∂g/∂t = −2 Ric(g)"
+    },
+    {
+      "front": "What did Perelman use Ricci flow to prove?",
+      "back": "The Poincaré and geometrisation conjectures"
+    },
+    {
+      "front": "Hodge theorem on a compact oriented Riemannian manifold",
+      "back": "Each de Rham class has a unique harmonic representative"
+    },
+    {
+      "front": "Bishop–Gromov theorem compares what?",
+      "back": "Volumes of balls with those in constant curvature, under a lower Ricci bound"
+    },
+    {
+      "front": "Nash's embedding theorem",
+      "back": "Every Riemannian manifold embeds isometrically in some Euclidean space"
+    }
+  ]
+}

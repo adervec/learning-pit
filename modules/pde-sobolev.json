@@ -1,0 +1,97 @@
+{
+  "id": "pde-sobolev",
+  "title": "PDEs and Sobolev Spaces",
+  "description": "Weak solutions, and why they turn out to be real ones.",
+  "icon": "Δ",
+  "level": "postgrad",
+  "tags": [
+    "maths",
+    "analysis"
+  ],
+  "cards": [
+    {
+      "front": "What is a weak derivative?",
+      "back": "A function that satisfies integration by parts against every test function"
+    },
+    {
+      "front": "What is the Sobolev space W^{k,p}?",
+      "back": "Functions in Lᵖ whose weak derivatives up to order k are in Lᵖ"
+    },
+    {
+      "front": "What is H¹₀(Ω)?",
+      "back": "The closure of the test functions in H¹(Ω), which vanish on the boundary in the trace sense"
+    },
+    {
+      "front": "Poincaré inequality on a bounded domain, u in H¹₀",
+      "back": "‖u‖₂ ≤ C‖∇u‖₂"
+    },
+    {
+      "front": "Sobolev embedding for W^{1,p}(ℝⁿ), p < n: into which Lebesgue space?",
+      "back": "L^{p*} with 1/p* = 1/p − 1/n"
+    },
+    {
+      "front": "What does Morrey's inequality give when p > n?",
+      "back": "Hölder continuity"
+    },
+    {
+      "front": "Rellich–Kondrachov theorem says which embedding is compact, on a bounded Lipschitz domain?",
+      "back": "W^{1,p} into L^q for q below the critical exponent"
+    },
+    {
+      "front": "Lax–Milgram theorem",
+      "back": "A bounded coercive bilinear form represents every bounded functional by a unique element"
+    },
+    {
+      "front": "Weak form of −Δu = f with u = 0 on the boundary",
+      "back": "∫ ∇u · ∇v = ∫ fv for every v in H¹₀"
+    },
+    {
+      "front": "For an elliptic equation with smooth coefficients, how smooth is a weak solution inside the domain?",
+      "back": "As smooth as the right-hand side allows, gaining two derivatives for a second-order equation"
+    },
+    {
+      "front": "Weyl's lemma",
+      "back": "A weakly harmonic function is smooth"
+    },
+    {
+      "front": "Mean value property of harmonic functions",
+      "back": "The value at a point is the average over any ball centred there whose closure lies in the domain"
+    },
+    {
+      "front": "Strong maximum principle for harmonic functions on a connected domain",
+      "back": "An interior maximum forces the function to be constant"
+    },
+    {
+      "front": "Fundamental solution of the Laplacian in ℝ³ (for −Δ)",
+      "back": "1/(4π|x|)"
+    },
+    {
+      "front": "Heat kernel on ℝⁿ",
+      "back": "(4πt)^(−n/2) e^(−|x|²/4t)"
+    },
+    {
+      "front": "What does the heat equation do to rough initial data?",
+      "back": "Smooths it instantly"
+    },
+    {
+      "front": "What is special about the speed of propagation in the wave equation?",
+      "back": "It is finite"
+    },
+    {
+      "front": "Huygens' principle, sharp form, holds in which space dimensions?",
+      "back": "Odd dimensions from 3 up"
+    },
+    {
+      "front": "What is a nonlinear hyperbolic conservation law famous for, even from smooth data?",
+      "back": "Shocks: solutions can become discontinuous in finite time"
+    },
+    {
+      "front": "De Giorgi–Nash–Moser theorem",
+      "back": "Weak solutions of divergence-form elliptic equations with bounded measurable coefficients are Hölder continuous"
+    },
+    {
+      "front": "Is global smooth existence known for 3D incompressible Navier–Stokes?",
+      "back": "No, it is a Millennium Prize problem"
+    }
+  ]
+}

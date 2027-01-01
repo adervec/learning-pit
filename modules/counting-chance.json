@@ -1,0 +1,82 @@
+{
+  "id": "counting-chance",
+  "title": "Counting and Chance",
+  "description": "Arrangements, choices and simple probability.",
+  "icon": "🎲",
+  "level": "secondary",
+  "tags": [
+    "maths",
+    "logic"
+  ],
+  "cards": [
+    {
+      "front": "5!",
+      "back": "120"
+    },
+    {
+      "front": "0!",
+      "back": "1, since there is one way to arrange nothing"
+    },
+    {
+      "front": "Ways to arrange n different things in a row",
+      "back": "n!"
+    },
+    {
+      "front": "Ways to pick and arrange r things from n",
+      "back": "n! / (n − r)!"
+    },
+    {
+      "front": "Ways to choose 2 people from 5",
+      "back": "10"
+    },
+    {
+      "front": "How many different arrangements has the word LEVEL?",
+      "back": "30",
+      "note": "5! divided by 2! for the Ls and 2! for the Es."
+    },
+    {
+      "front": "Ways to seat n people round a table, turns counted as the same",
+      "back": "(n − 1)!"
+    },
+    {
+      "front": "Probability of an event not happening, if it happens with probability p",
+      "back": "1 − p"
+    },
+    {
+      "front": "Two fair coins: chance of two heads",
+      "back": "1/4"
+    },
+    {
+      "front": "Two fair dice: most likely total",
+      "back": "7"
+    },
+    {
+      "front": "Two fair dice: chance of a total of 7",
+      "back": "1/6"
+    },
+    {
+      "front": "P(A or B) for any two events",
+      "back": "P(A) + P(B) − P(A and B)"
+    },
+    {
+      "front": "P(A and B) for independent events",
+      "back": "P(A) × P(B)"
+    },
+    {
+      "front": "P(A given B), if P(B) > 0",
+      "back": "P(A and B) / P(B)"
+    },
+    {
+      "front": "A fair coin lands heads five times. Chance of heads next?",
+      "back": "1/2, as always"
+    },
+    {
+      "front": "Chance of exactly k successes in n independent trials, each with probability p",
+      "back": "C(n, k) pᵏ(1 − p)ⁿ⁻ᵏ"
+    },
+    {
+      "front": "Fewest people needed for a better than even chance of a shared birthday",
+      "back": "23"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "commutative-algebra",
+  "title": "Commutative Algebra",
+  "description": "The local machinery underneath algebraic geometry and number theory.",
+  "icon": "𝔭",
+  "level": "postgrad",
+  "tags": [
+    "maths",
+    "algebra"
+  ],
+  "cards": [
+    {
+      "front": "What is a local ring?",
+      "back": "A commutative ring with exactly one maximal ideal"
+    },
+    {
+      "front": "What does localising at a prime 𝔭 invert?",
+      "back": "Everything outside 𝔭"
+    },
+    {
+      "front": "Nakayama's lemma, for finitely generated M over a local ring (R, 𝔪)",
+      "back": "If 𝔪M = M then M = 0"
+    },
+    {
+      "front": "Consequence of Nakayama for generators of M",
+      "back": "Elements generate M exactly when they span M/𝔪M"
+    },
+    {
+      "front": "What is the Krull dimension of a ring?",
+      "back": "The supremum of the lengths of chains of prime ideals"
+    },
+    {
+      "front": "Krull dimension of k[x₁, …, xₙ], k a field",
+      "back": "n"
+    },
+    {
+      "front": "Krull's principal ideal theorem",
+      "back": "In a Noetherian ring, a minimal prime over one element has height at most 1"
+    },
+    {
+      "front": "Noether normalisation",
+      "back": "A finitely generated k-algebra is finite over a polynomial subring"
+    },
+    {
+      "front": "Hilbert's Nullstellensatz, strong form, over an algebraically closed field",
+      "back": "I(V(J)) = √J"
+    },
+    {
+      "front": "Maximal ideals of ℂ[x₁, …, xₙ]",
+      "back": "(x₁ − a₁, …, xₙ − aₙ) for points a"
+    },
+    {
+      "front": "What does the going-up theorem need?",
+      "back": "An integral extension of rings"
+    },
+    {
+      "front": "What is a flat module?",
+      "back": "One for which tensoring keeps injections injective"
+    },
+    {
+      "front": "Finitely generated flat modules over a Noetherian local ring are",
+      "back": "free"
+    },
+    {
+      "front": "Which property is tested at every prime: being zero, or being free?",
+      "back": "Being zero",
+      "note": "Locally free does not mean free."
+    },
+    {
+      "front": "What is an integrally closed domain?",
+      "back": "One containing every element of its fraction field that is integral over it"
+    },
+    {
+      "front": "What is a discrete valuation ring?",
+      "back": "A local principal ideal domain that is not a field"
+    },
+    {
+      "front": "When is a Noetherian local ring regular?",
+      "back": "When its maximal ideal needs exactly dim R generators"
+    },
+    {
+      "front": "What does primary decomposition generalise?",
+      "back": "Factorising integers into prime powers, to ideals in Noetherian rings"
+    },
+    {
+      "front": "What is the 𝔪-adic completion of R?",
+      "back": "The inverse limit of the quotients R/𝔪ⁿ"
+    },
+    {
+      "front": "Artin–Rees lemma is used to show what about completion?",
+      "back": "It is exact on finitely generated modules over a Noetherian ring"
+    },
+    {
+      "front": "What is a Cohen–Macaulay local ring?",
+      "back": "One whose depth equals its dimension"
+    }
+  ]
+}

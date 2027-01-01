@@ -1,0 +1,98 @@
+{
+  "id": "smooth-manifolds",
+  "title": "Smooth Manifolds",
+  "description": "Calculus on curved spaces, without coordinates.",
+  "icon": "𝓜",
+  "level": "postgrad",
+  "tags": [
+    "maths",
+    "geometry",
+    "topology"
+  ],
+  "cards": [
+    {
+      "front": "What is a smooth n-manifold?",
+      "back": "A Hausdorff, second countable space covered by charts to ℝⁿ with smooth transitions"
+    },
+    {
+      "front": "What is a tangent vector at p, as an operator?",
+      "back": "A linear map D from functions near p to ℝ with D(fg) = f(p)Dg + g(p)Df"
+    },
+    {
+      "front": "What is a vector field?",
+      "back": "A smooth choice of tangent vector at each point"
+    },
+    {
+      "front": "What does the Lie bracket [X, Y] measure?",
+      "back": "How far the flows of X and Y are from commuting"
+    },
+    {
+      "front": "What is a regular value of a smooth map f?",
+      "back": "A point over which df is surjective at every preimage"
+    },
+    {
+      "front": "Preimage of a regular value theorem",
+      "back": "It is a submanifold of dimension dim M − dim N, if nonempty"
+    },
+    {
+      "front": "Sard's theorem",
+      "back": "The critical values of a smooth map have measure zero"
+    },
+    {
+      "front": "Whitney's embedding theorem, n at least 1",
+      "back": "Every smooth n-manifold embeds in ℝ²ⁿ"
+    },
+    {
+      "front": "What is a k-form?",
+      "back": "A smooth alternating k-linear function of tangent vectors"
+    },
+    {
+      "front": "d(dω)",
+      "back": "0 for every form ω"
+    },
+    {
+      "front": "Stokes' theorem on a compact oriented manifold with boundary",
+      "back": "∫_M dω = ∫_∂M ω"
+    },
+    {
+      "front": "Closed and exact forms: which implies which?",
+      "back": "Every exact form is closed"
+    },
+    {
+      "front": "How is de Rham cohomology defined?",
+      "back": "Closed forms modulo exact forms"
+    },
+    {
+      "front": "de Rham's theorem",
+      "back": "de Rham cohomology agrees with real singular cohomology"
+    },
+    {
+      "front": "Poincaré lemma",
+      "back": "On a contractible manifold every closed form of positive degree is exact"
+    },
+    {
+      "front": "What is orientability, in terms of forms?",
+      "back": "Having a nowhere-zero top-degree form"
+    },
+    {
+      "front": "Frobenius theorem on distributions",
+      "back": "A distribution is integrable exactly when it is closed under Lie brackets"
+    },
+    {
+      "front": "Cartan's magic formula",
+      "back": "L_X = d ∘ i_X + i_X ∘ d"
+    },
+    {
+      "front": "What is a parallelisable manifold?",
+      "back": "One with a trivial tangent bundle"
+    },
+    {
+      "front": "Which spheres are parallelisable, in positive dimension?",
+      "back": "S¹, S³ and S⁷"
+    },
+    {
+      "front": "What did Milnor find on S⁷ in 1956?",
+      "back": "Exotic smooth structures"
+    }
+  ]
+}

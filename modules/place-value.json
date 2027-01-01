@@ -1,0 +1,88 @@
+{
+  "id": "place-value",
+  "title": "Place Value",
+  "description": "Ones, tens, hundreds and what each digit is worth.",
+  "icon": "🔟",
+  "level": "primary",
+  "tags": [
+    "maths",
+    "kids",
+    "numbers"
+  ],
+  "cards": [
+    {
+      "front": "In 47, what is the 4 worth?",
+      "back": "40"
+    },
+    {
+      "front": "In 352, what is the 5 worth?",
+      "back": "50"
+    },
+    {
+      "front": "In 352, what is the 3 worth?",
+      "back": "300"
+    },
+    {
+      "front": "How many tens make 100?",
+      "back": "10"
+    },
+    {
+      "front": "How many hundreds make 1,000?",
+      "back": "10"
+    },
+    {
+      "front": "60 + 8",
+      "back": "68"
+    },
+    {
+      "front": "200 + 30 + 9",
+      "back": "239"
+    },
+    {
+      "front": "10 more than 95",
+      "back": "105"
+    },
+    {
+      "front": "100 less than 740",
+      "back": "640"
+    },
+    {
+      "front": "Round 47 to the nearest ten",
+      "back": "50"
+    },
+    {
+      "front": "Round 342 to the nearest hundred",
+      "back": "300"
+    },
+    {
+      "front": "Round 65 to the nearest ten",
+      "back": "70",
+      "note": "Halfway rounds up."
+    },
+    {
+      "front": "Which is larger, 809 or 890?",
+      "back": "890"
+    },
+    {
+      "front": "34 × 10",
+      "back": "340"
+    },
+    {
+      "front": "5,600 ÷ 100",
+      "back": "56"
+    },
+    {
+      "front": "What does the 0 do in 405?",
+      "back": "It shows there are no tens",
+      "note": "Without it the number would read 45."
+    },
+    {
+      "front": "In 3.7, what is the 7 worth?",
+      "back": "seven tenths"
+    },
+    {
+      "front": "In 0.25, what is the 5 worth?",
+      "back": "five hundredths"
+    }
+  ]
+}

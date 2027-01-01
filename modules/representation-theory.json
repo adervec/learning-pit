@@ -1,0 +1,93 @@
+{
+  "id": "representation-theory",
+  "title": "Representation Theory",
+  "description": "Groups acting by matrices, read off from their characters.",
+  "icon": "χ",
+  "level": "advanced",
+  "tags": [
+    "maths",
+    "algebra"
+  ],
+  "cards": [
+    {
+      "front": "What is a representation of a group G?",
+      "back": "A homomorphism from G to the invertible linear maps of a vector space"
+    },
+    {
+      "front": "What is an irreducible representation?",
+      "back": "A nonzero one with no invariant subspace besides 0 and the whole space"
+    },
+    {
+      "front": "Maschke's theorem",
+      "back": "If the characteristic does not divide |G|, every representation of the finite group G is a sum of irreducibles"
+    },
+    {
+      "front": "What is the character of a representation?",
+      "back": "The function g ↦ trace of ρ(g)"
+    },
+    {
+      "front": "Why are characters constant on conjugacy classes?",
+      "back": "Similar matrices have the same trace"
+    },
+    {
+      "front": "Number of irreducible complex representations of a finite group",
+      "back": "The number of conjugacy classes"
+    },
+    {
+      "front": "Sum of the squares of the dimensions of the irreducible complex representations",
+      "back": "|G|"
+    },
+    {
+      "front": "Irreducible complex representations of a finite abelian group have dimension",
+      "back": "1"
+    },
+    {
+      "front": "How does χ(e) relate to the representation?",
+      "back": "It is its dimension"
+    },
+    {
+      "front": "Two complex representations of a finite group are isomorphic exactly when",
+      "back": "they have the same character"
+    },
+    {
+      "front": "For a complex character χ of a finite group, ⟨χ, χ⟩ = 1 means",
+      "back": "the representation is irreducible"
+    },
+    {
+      "front": "Dimensions of the irreducible complex representations of S₃",
+      "back": "1, 1 and 2"
+    },
+    {
+      "front": "What does the regular representation contain, over ℂ?",
+      "back": "Each irreducible, as many times as its dimension"
+    },
+    {
+      "front": "Frobenius reciprocity",
+      "back": "⟨Ind χ, ψ⟩ = ⟨χ, Res ψ⟩"
+    },
+    {
+      "front": "How are the dimension of an irreducible complex representation and the order of the finite group G related?",
+      "back": "The dimension divides the order"
+    },
+    {
+      "front": "Burnside's theorem on orders pᵃqᵇ",
+      "back": "Every group of such an order is solvable"
+    },
+    {
+      "front": "What labels the irreducible complex representations of Sₙ?",
+      "back": "Partitions of n"
+    },
+    {
+      "front": "What does the hook length formula compute?",
+      "back": "The dimension of the irreducible representation of Sₙ for a partition"
+    },
+    {
+      "front": "Character of a tensor product",
+      "back": "The product of the characters"
+    },
+    {
+      "front": "Character of a direct sum",
+      "back": "The sum of the characters"
+    }
+  ]
+}

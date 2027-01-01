@@ -1,0 +1,98 @@
+{
+  "id": "algebraic-number-theory",
+  "title": "Algebraic Number Theory",
+  "description": "Where unique factorisation fails, and ideals repair it.",
+  "icon": "𝒪",
+  "level": "postgrad",
+  "tags": [
+    "maths",
+    "numbers",
+    "algebra"
+  ],
+  "cards": [
+    {
+      "front": "What is a number field?",
+      "back": "A finite extension of ℚ"
+    },
+    {
+      "front": "What is the ring of integers of a number field K?",
+      "back": "The elements of K that are roots of monic polynomials over ℤ"
+    },
+    {
+      "front": "Ring of integers of ℚ(√d), d squarefree and ≡ 1 mod 4",
+      "back": "ℤ[(1 + √d)/2]"
+    },
+    {
+      "front": "What is a Dedekind domain?",
+      "back": "A Noetherian integrally closed domain in which every nonzero prime ideal is maximal"
+    },
+    {
+      "front": "What replaces unique factorisation of elements in 𝒪_K?",
+      "back": "Unique factorisation of nonzero ideals into prime ideals"
+    },
+    {
+      "front": "What does the class group measure?",
+      "back": "How far 𝒪_K is from being a principal ideal domain"
+    },
+    {
+      "front": "Is the class number of a number field always finite?",
+      "back": "Yes, by Minkowski's bound"
+    },
+    {
+      "front": "Dirichlet's unit theorem: rank of the unit group of 𝒪_K",
+      "back": "r₁ + r₂ − 1"
+    },
+    {
+      "front": "Meaning of r₁ and r₂ for a number field",
+      "back": "r₁ real embeddings and r₂ pairs of complex ones"
+    },
+    {
+      "front": "For a prime p of ℤ, what does Σ eᵢfᵢ equal in a number field of degree n?",
+      "back": "n"
+    },
+    {
+      "front": "Which primes ramify in K/ℚ?",
+      "back": "Those dividing the discriminant of K"
+    },
+    {
+      "front": "Which number fields have no ramified primes over ℚ?",
+      "back": "Only ℚ itself"
+    },
+    {
+      "front": "How does an odd prime p, not dividing d, split in ℚ(√d)?",
+      "back": "It splits if d is a square mod p and stays inert if not"
+    },
+    {
+      "front": "What is a Frobenius element at an unramified prime 𝔭 with residue field of size q?",
+      "back": "The automorphism that acts as x ↦ x^q on the residue field"
+    },
+    {
+      "front": "Chebotarev density theorem, for a Galois extension with group G",
+      "back": "The primes whose Frobenius class is C have density |C|/|G|"
+    },
+    {
+      "front": "Kronecker–Weber theorem",
+      "back": "Every finite abelian extension of ℚ lies in a cyclotomic field"
+    },
+    {
+      "front": "What are the p-adic numbers ℚ_p?",
+      "back": "The completion of ℚ for the p-adic absolute value"
+    },
+    {
+      "front": "Ostrowski's theorem",
+      "back": "The only nontrivial absolute values on ℚ are the usual one and the p-adic ones, up to equivalence"
+    },
+    {
+      "front": "Hensel's lemma, simplest form",
+      "back": "A simple root modulo p lifts to a root in ℤ_p"
+    },
+    {
+      "front": "Analytic class number formula links which objects?",
+      "back": "The residue of ζ_K at s = 1 with the class number, regulator and discriminant"
+    },
+    {
+      "front": "Hilbert class field of K",
+      "back": "The maximal abelian extension unramified everywhere, with Galois group the class group"
+    }
+  ]
+}

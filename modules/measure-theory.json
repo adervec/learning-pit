@@ -1,0 +1,93 @@
+{
+  "id": "measure-theory",
+  "title": "Measure and Integration",
+  "description": "Length, area and integral, done so that limits behave.",
+  "icon": "μ",
+  "level": "advanced",
+  "tags": [
+    "maths",
+    "analysis"
+  ],
+  "cards": [
+    {
+      "front": "What is a σ-algebra closed under?",
+      "back": "Complements and countable unions (and it contains the whole space)"
+    },
+    {
+      "front": "What must a measure satisfy?",
+      "back": "μ(∅) = 0 and countable additivity on disjoint sets"
+    },
+    {
+      "front": "What are the Borel sets of ℝ?",
+      "back": "The smallest σ-algebra containing the open sets"
+    },
+    {
+      "front": "Lebesgue measure of a countable set",
+      "back": "Zero"
+    },
+    {
+      "front": "Can every subset of ℝ be given a countably additive, translation-invariant length, with [0, 1] having length 1?",
+      "back": "No, by Vitali's example, which uses the axiom of choice"
+    },
+    {
+      "front": "When is a real function measurable?",
+      "back": "When the preimage of every Borel set is measurable"
+    },
+    {
+      "front": "What does \"almost everywhere\" mean?",
+      "back": "Except on a set of measure zero"
+    },
+    {
+      "front": "Monotone convergence theorem",
+      "back": "If 0 ≤ fₙ increases to f, then ∫fₙ → ∫f"
+    },
+    {
+      "front": "Fatou's lemma, for fₙ ≥ 0",
+      "back": "∫ lim inf fₙ ≤ lim inf ∫ fₙ"
+    },
+    {
+      "front": "How is the Lebesgue integral of a nonnegative function defined?",
+      "back": "As the supremum of the integrals of simple functions below it"
+    },
+    {
+      "front": "Fubini–Tonelli: what lets you swap the order of integration for a signed function on σ-finite spaces?",
+      "back": "Integrability of |f| on the product"
+    },
+    {
+      "front": "What does ν ≪ μ (absolute continuity) mean?",
+      "back": "μ(A) = 0 implies ν(A) = 0"
+    },
+    {
+      "front": "Radon–Nikodym theorem, for σ-finite measures",
+      "back": "If ν ≪ μ then ν(A) = ∫_A f dμ for some measurable f ≥ 0"
+    },
+    {
+      "front": "Hölder's inequality",
+      "back": "‖fg‖₁ ≤ ‖f‖ₚ‖g‖_q when 1/p + 1/q = 1"
+    },
+    {
+      "front": "Minkowski's inequality",
+      "back": "‖f + g‖ₚ ≤ ‖f‖ₚ + ‖g‖ₚ for p ≥ 1"
+    },
+    {
+      "front": "Egorov's theorem, on a finite measure space",
+      "back": "Pointwise a.e. convergence is uniform off a set of arbitrarily small measure"
+    },
+    {
+      "front": "Lusin's theorem, in one line",
+      "back": "A measurable function is continuous once a set of small measure is removed"
+    },
+    {
+      "front": "Lebesgue differentiation theorem",
+      "back": "The averages of a locally integrable f over shrinking balls tend to f(x) for almost every x"
+    },
+    {
+      "front": "Does convergence in L¹ imply convergence almost everywhere?",
+      "back": "No, but a subsequence converges a.e."
+    },
+    {
+      "front": "Carathéodory's extension theorem builds what?",
+      "back": "A measure on a σ-algebra from a premeasure on an algebra of sets"
+    }
+  ]
+}

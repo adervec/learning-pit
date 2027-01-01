@@ -1,0 +1,93 @@
+{
+  "id": "set-theory",
+  "title": "Set Theory",
+  "description": "Infinity counted properly, and what the axioms leave open.",
+  "icon": "ℵ",
+  "level": "advanced",
+  "tags": [
+    "maths",
+    "logic"
+  ],
+  "cards": [
+    {
+      "front": "What does ZFC stand for?",
+      "back": "Zermelo–Fraenkel set theory with the axiom of choice"
+    },
+    {
+      "front": "When do two sets have the same cardinality?",
+      "back": "When there is a bijection between them"
+    },
+    {
+      "front": "Cantor's theorem",
+      "back": "No set maps onto its power set"
+    },
+    {
+      "front": "Schröder–Bernstein theorem",
+      "back": "Injections both ways give a bijection"
+    },
+    {
+      "front": "What is ℵ₀?",
+      "back": "The cardinality of the natural numbers"
+    },
+    {
+      "front": "Cardinality of ℝ",
+      "back": "2 to the power ℵ₀"
+    },
+    {
+      "front": "What does the continuum hypothesis say?",
+      "back": "No set is strictly between ℕ and ℝ in size"
+    },
+    {
+      "front": "Can ZFC decide the continuum hypothesis?",
+      "back": "No, if ZFC is consistent: Gödel and Cohen showed both sides are consistent with it"
+    },
+    {
+      "front": "What does the axiom of choice say?",
+      "back": "Any family of nonempty sets has a function choosing one element from each"
+    },
+    {
+      "front": "Two famous statements equivalent to choice, over ZF",
+      "back": "Zorn's lemma and the well-ordering theorem"
+    },
+    {
+      "front": "What is a well-order?",
+      "back": "A total order in which every nonempty subset has a least element"
+    },
+    {
+      "front": "What is an ordinal, in von Neumann's definition?",
+      "back": "A transitive set well-ordered by membership"
+    },
+    {
+      "front": "1 + ω compared with ω + 1",
+      "back": "1 + ω = ω, but ω + 1 is larger"
+    },
+    {
+      "front": "What is a cardinal, given choice?",
+      "back": "An ordinal not in bijection with any smaller ordinal"
+    },
+    {
+      "front": "κ · κ for an infinite cardinal κ, given choice",
+      "back": "κ"
+    },
+    {
+      "front": "What is transfinite induction?",
+      "back": "If a property passes to α whenever it holds below α, it holds for every ordinal"
+    },
+    {
+      "front": "What does the axiom of foundation forbid?",
+      "back": "A set being a member of itself, and endless descending chains of membership"
+    },
+    {
+      "front": "Banach–Tarski theorem",
+      "back": "A solid ball can be cut into finitely many pieces that reassemble into two copies of it"
+    },
+    {
+      "front": "Cofinality of ω₁, given choice",
+      "back": "ω₁, so it is regular"
+    },
+    {
+      "front": "What does Hartogs' theorem give, without choice?",
+      "back": "For any set, an ordinal that does not inject into it"
+    }
+  ]
+}

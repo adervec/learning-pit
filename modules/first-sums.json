@@ -1,0 +1,74 @@
+{
+  "id": "first-sums",
+  "title": "First Sums",
+  "description": "Putting together and taking away, up to five, with things to count.",
+  "icon": "➕",
+  "level": "early",
+  "tags": [
+    "maths",
+    "kids",
+    "numbers"
+  ],
+  "cards": [
+    {
+      "front": "🍎 and 🍎 makes",
+      "back": "2"
+    },
+    {
+      "front": "🍎🍎 and 🍎 makes",
+      "back": "3"
+    },
+    {
+      "front": "🐟🐟 and 🐟🐟 makes",
+      "back": "4"
+    },
+    {
+      "front": "🌟🌟🌟 and 🌟 makes",
+      "back": "4"
+    },
+    {
+      "front": "🚗🚗🚗 and 🚗🚗 makes",
+      "back": "5"
+    },
+    {
+      "front": "🐞 and 🐞🐞🐞🐞 makes",
+      "back": "5"
+    },
+    {
+      "front": "🍌🍌 take away 🍌 leaves",
+      "back": "1"
+    },
+    {
+      "front": "🎈🎈🎈 take away 🎈 leaves",
+      "back": "2"
+    },
+    {
+      "front": "🐥🐥🐥🐥 take away 🐥 leaves",
+      "back": "3"
+    },
+    {
+      "front": "🍪🍪🍪🍪🍪 take away 🍪🍪 leaves",
+      "back": "3"
+    },
+    {
+      "front": "🧁🧁 take away 🧁🧁 leaves",
+      "back": "0"
+    },
+    {
+      "front": "🐸🐸🐸🐸 take away 🐸🐸 leaves",
+      "back": "2"
+    },
+    {
+      "front": "🦋🦋🦋 and no more makes",
+      "back": "3"
+    },
+    {
+      "front": "One more than 4",
+      "back": "5"
+    },
+    {
+      "front": "One less than 3",
+      "back": "2"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "combinatorics-graphs",
+  "title": "Combinatorics and Graph Theory",
+  "description": "Counting cleverly, and the theory of things joined to things.",
+  "icon": "⚭",
+  "level": "undergrad",
+  "tags": [
+    "maths",
+    "logic"
+  ],
+  "cards": [
+    {
+      "front": "Generating function of 1, 1, 1, 1, …",
+      "back": "1/(1 − x)"
+    },
+    {
+      "front": "Generating function of the Fibonacci numbers 0, 1, 1, 2, …",
+      "back": "x/(1 − x − x²)"
+    },
+    {
+      "front": "What do the Catalan numbers count, for example?",
+      "back": "Correct arrangements of n pairs of brackets"
+    },
+    {
+      "front": "nth Catalan number",
+      "back": "C(2n, n)/(n + 1)"
+    },
+    {
+      "front": "What does the Stirling number S(n, k) of the second kind count?",
+      "back": "Ways to split n labelled things into k nonempty groups"
+    },
+    {
+      "front": "Number of derangements of n things, roughly",
+      "back": "n!/e"
+    },
+    {
+      "front": "What does Burnside's lemma say about the number of orbits?",
+      "back": "It is the average number of points fixed by the group elements"
+    },
+    {
+      "front": "Cayley's formula: how many labelled trees on n vertices?",
+      "back": "nⁿ⁻²"
+    },
+    {
+      "front": "Ramsey number R(3, 3)",
+      "back": "6",
+      "note": "Among six people, three all know each other or three are all strangers."
+    },
+    {
+      "front": "What does Ramsey's theorem say, in spirit?",
+      "back": "Any large enough structure contains a large orderly part"
+    },
+    {
+      "front": "Turán's theorem answers which question?",
+      "back": "How many edges a graph can have without containing a complete graph on r + 1 vertices"
+    },
+    {
+      "front": "Most edges in a triangle-free graph on n vertices",
+      "back": "⌊n²/4⌋"
+    },
+    {
+      "front": "When does a connected graph have an open Euler trail?",
+      "back": "When exactly two vertices have odd degree"
+    },
+    {
+      "front": "Dirac's condition for a Hamiltonian cycle on n ≥ 3 vertices",
+      "back": "Every vertex has degree at least n/2"
+    },
+    {
+      "front": "What does the max-flow min-cut theorem say?",
+      "back": "The largest flow equals the smallest capacity of a cut"
+    },
+    {
+      "front": "Menger's theorem, for two non-adjacent vertices",
+      "back": "The fewest vertices separating them equals the most internally disjoint paths between them"
+    },
+    {
+      "front": "Brooks' theorem",
+      "back": "A connected graph needs at most Δ colours, unless it is complete or an odd cycle"
+    },
+    {
+      "front": "What does Dilworth's theorem say about a finite partial order?",
+      "back": "The largest antichain has as many elements as the fewest chains that cover it"
+    },
+    {
+      "front": "Sperner's theorem: the largest family of subsets of n things with none inside another",
+      "back": "C(n, ⌊n/2⌋)"
+    },
+    {
+      "front": "The probabilistic method, in one line",
+      "back": "If a random object works with positive probability, one that works exists"
+    }
+  ]
+}

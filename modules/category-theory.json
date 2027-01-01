@@ -1,0 +1,94 @@
+{
+  "id": "category-theory",
+  "title": "Category Theory",
+  "description": "Mathematics through the maps between things.",
+  "icon": "⇄",
+  "level": "postgrad",
+  "tags": [
+    "maths",
+    "algebra",
+    "logic"
+  ],
+  "cards": [
+    {
+      "front": "What does a category consist of?",
+      "back": "Objects, morphisms, identities and associative composition"
+    },
+    {
+      "front": "What is a functor?",
+      "back": "A map of categories that preserves identities and composition"
+    },
+    {
+      "front": "What is a natural transformation?",
+      "back": "A family of maps between two functors that commutes with every morphism"
+    },
+    {
+      "front": "Yoneda lemma",
+      "back": "Nat(Hom(A, −), F) ≅ F(A), naturally"
+    },
+    {
+      "front": "What does Yoneda say about objects?",
+      "back": "Each is determined, up to isomorphism, by the maps into it, or by the maps out of it"
+    },
+    {
+      "front": "What does F ⊣ G (F left adjoint to G) mean?",
+      "back": "Hom(FX, Y) ≅ Hom(X, GY), naturally in both"
+    },
+    {
+      "front": "Left adjoint of the forgetful functor from groups to sets",
+      "back": "The free group functor"
+    },
+    {
+      "front": "Right adjoints preserve",
+      "back": "limits"
+    },
+    {
+      "front": "Left adjoints preserve",
+      "back": "colimits"
+    },
+    {
+      "front": "What is a product, categorically?",
+      "back": "An object with projections through which any pair of maps factors uniquely"
+    },
+    {
+      "front": "Coproduct in the category of groups",
+      "back": "The free product"
+    },
+    {
+      "front": "Coproduct in the category of abelian groups",
+      "back": "The direct sum"
+    },
+    {
+      "front": "What is an equivalence of categories?",
+      "back": "A full, faithful and essentially surjective functor (given choice)"
+    },
+    {
+      "front": "Is a morphism that is mono and epi always an isomorphism?",
+      "back": "No: ℤ → ℚ in rings is both"
+    },
+    {
+      "front": "What is a monad?",
+      "back": "An endofunctor with unit and multiplication maps satisfying associativity and unit laws"
+    },
+    {
+      "front": "What is a terminal object?",
+      "back": "One that receives exactly one morphism from every object"
+    },
+    {
+      "front": "What is a pullback of f: X → Z and g: Y → Z in sets?",
+      "back": "The pairs (x, y) with f(x) = g(y)"
+    },
+    {
+      "front": "What is an abelian category, loosely?",
+      "back": "One where kernels, cokernels and exact sequences behave as for modules"
+    },
+    {
+      "front": "What makes a functor representable?",
+      "back": "Being naturally isomorphic to some Hom(A, −)"
+    },
+    {
+      "front": "Freyd's adjoint functor theorem needs what from a limit-preserving functor on a complete, locally small category?",
+      "back": "The solution set condition"
+    }
+  ]
+}

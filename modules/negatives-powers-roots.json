@@ -1,0 +1,107 @@
+{
+  "id": "negatives-powers-roots",
+  "title": "Negatives, Powers and Roots",
+  "description": "Below zero, above the line, and back again.",
+  "icon": "√",
+  "level": "middle",
+  "tags": [
+    "maths",
+    "numbers"
+  ],
+  "cards": [
+    {
+      "front": "3 − 8",
+      "back": "−5"
+    },
+    {
+      "front": "−4 + 9",
+      "back": "5"
+    },
+    {
+      "front": "−6 − 2",
+      "back": "−8"
+    },
+    {
+      "front": "5 − (−3)",
+      "back": "8",
+      "note": "Taking away a debt is a gain."
+    },
+    {
+      "front": "−3 × 4",
+      "back": "−12"
+    },
+    {
+      "front": "−3 × −4",
+      "back": "12"
+    },
+    {
+      "front": "−20 ÷ 5",
+      "back": "−4"
+    },
+    {
+      "front": "Which is larger, −7 or −2?",
+      "back": "−2"
+    },
+    {
+      "front": "2⁵",
+      "back": "32"
+    },
+    {
+      "front": "10³",
+      "back": "1,000"
+    },
+    {
+      "front": "√81",
+      "back": "9"
+    },
+    {
+      "front": "∛27",
+      "back": "3"
+    },
+    {
+      "front": "(−5)²",
+      "back": "25"
+    },
+    {
+      "front": "−5², with the usual order of operations",
+      "back": "−25",
+      "note": "The square comes before the minus sign."
+    },
+    {
+      "front": "2 + 3 × 4",
+      "back": "14"
+    },
+    {
+      "front": "(2 + 3) × 4",
+      "back": "20"
+    },
+    {
+      "front": "10⁻²",
+      "back": "0.01"
+    },
+    {
+      "front": "9^(1/2)",
+      "back": "3"
+    },
+    {
+      "front": "4.5 × 10³",
+      "back": "4,500"
+    },
+    {
+      "front": "0.00032 in standard form",
+      "back": "3.2 × 10⁻⁴"
+    },
+    {
+      "front": "Between which two whole numbers is √20?",
+      "back": "4 and 5"
+    },
+    {
+      "front": "What is an irrational number?",
+      "back": "A real number that cannot be written as a fraction of two integers"
+    },
+    {
+      "front": "Is √2 rational?",
+      "back": "No, no fraction squares to 2"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "vectors-matrices",
+  "title": "Vectors and Matrices",
+  "description": "Arrows, and the grids of numbers that move them.",
+  "icon": "⇀",
+  "level": "secondary",
+  "tags": [
+    "maths",
+    "algebra"
+  ],
+  "cards": [
+    {
+      "front": "Length of the vector (3, 4)",
+      "back": "5 units"
+    },
+    {
+      "front": "(1, 2) + (3, −1)",
+      "back": "(4, 1)"
+    },
+    {
+      "front": "Dot product of (1, 2) and (3, 4)",
+      "back": "11"
+    },
+    {
+      "front": "a · b in terms of lengths and the angle θ between them",
+      "back": "|a||b| cos θ"
+    },
+    {
+      "front": "What does a · b = 0 say about two nonzero vectors?",
+      "back": "They are perpendicular"
+    },
+    {
+      "front": "Direction of the cross product a × b",
+      "back": "Perpendicular to both a and b"
+    },
+    {
+      "front": "Length of a × b",
+      "back": "|a||b| sin θ, the area of their parallelogram"
+    },
+    {
+      "front": "Determinant of the 2×2 matrix with rows (a, b) and (c, d)",
+      "back": "ad − bc"
+    },
+    {
+      "front": "When does a square matrix have an inverse?",
+      "back": "When its determinant is not zero"
+    },
+    {
+      "front": "Inverse of the 2×2 matrix with rows (a, b) and (c, d), if ad − bc ≠ 0",
+      "back": "1/(ad − bc) times the matrix with rows (d, −b) and (−c, a)"
+    },
+    {
+      "front": "Can a 2×3 matrix be multiplied by a 3×4 matrix?",
+      "back": "Yes, and the result is 2×4"
+    },
+    {
+      "front": "What does the identity matrix do?",
+      "back": "Leaves every vector unchanged"
+    },
+    {
+      "front": "Matrix with rows (0, −1) and (1, 0): what does it do to the plane?",
+      "back": "Turns it 90° anticlockwise"
+    },
+    {
+      "front": "Matrix with rows (1, 0) and (0, −1): what does it do to the plane?",
+      "back": "Reflects it in the x-axis"
+    },
+    {
+      "front": "Vector equation of a line through a with direction d",
+      "back": "r = a + td"
+    },
+    {
+      "front": "What do the columns of a matrix tell you?",
+      "back": "Where the basis vectors go"
+    }
+  ]
+}

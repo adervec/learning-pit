@@ -1,6 +1,6 @@
 import { STICKERS, afterName, auditModule, bestTime, bumpStreak, cardKey, cloze, counts, coverage, dayStr, deadlinePlan, decoys, distractors, dueAcross, duplicatesAcross, esc, examScore, examSet, fmt, forecast, growPrompt, hash, hearCommand, hearNumber, ident, judgeTyped,
   letterTiles, mergeConfusions, mergeState, minutesFor, newCards, parseImport, pickSaid, pickSession, plain, rankFor, reminderIcs, schedule, sharpenPrompt, shuffle, slowAfter, spellable, spreadDue, tagTotals, starred, toMarkdown, stickerEarned, troubleSpots,
-  LEVELS, atLevel, distanceKm, kidSafe, lineFits, placeGrade, placePoints, stickersFor, validateModule, weekSummary, weeklyTotals, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
+  LEVELS, MATHS, STRANDS, atLevel, mathsNext, distanceKm, kidSafe, lineFits, placeGrade, placePoints, stickersFor, validateModule, weekSummary, weeklyTotals, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
 
 // Every word on screen is written in English straight into the code as t('…') or t.n(one, other, n);
 // font.js swaps in the reader's language from locales/ (machine translated, and it says so). Without
@@ -90,7 +90,7 @@ const visible = () => modules.filter(m => !opt().hidden.includes(m.id) && (!opt(
 
 const LEVEL_NAMES = () => ({ early: t('Early years (3–6)'), primary: t('Primary (6–11)'),
   middle: t('Middle school (11–14)'), secondary: t('High school (14–18)'),
-  undergrad: t('University, years 1–2'), advanced: t('University, years 3–4') });
+  undergrad: t('University, years 1–2'), advanced: t('University, years 3–4'), postgrad: t('Postgraduate') });
 // The chosen level, ignored when nothing on the shelf has it any more — never an empty shelf.
 const shelfLevel = () => visible().some(m => m.level === opt().level) ? opt().level : '';
 // What to pick something new from. What is due stays due whatever the level says.
@@ -639,6 +639,7 @@ function draw() {
   if (v.name === 'home') return home();
   if (v.name === 'module') return moduleView(v.id);
   if (v.name === 'voice') return voiceScreen();
+  if (v.name === 'maths') return mathsScreen();
   if (v.name === 'session') {
     if (!session) { view = { name: 'home' }; return home(); }   // a stale entry in the history
     return session.game.frame();
@@ -688,7 +689,7 @@ function tile(m) {
 
 // Which levels are folded open lasts as long as the visit to the home screen does.
 document.addEventListener('toggle', e => {
-  if (e.target.matches?.('details.shelf') && view.name === 'home') (view.open ||= {})[e.target.dataset.level] = e.target.open;
+  if (e.target.matches?.('details.shelf') && ['home', 'maths'].includes(view.name)) (view.open ||= {})[e.target.dataset.level] = e.target.open;
 }, true);
 
 function libraryHtml(q, tag) {
@@ -803,6 +804,8 @@ function home() {
       return modules.length ? `<button class="btn wide due-all" data-act="learnnew">
         ${t('Learn something new')} <small>${t('nothing is due yet')}</small></button>` : '';
     })()}
+    ${mathsPath().length > 1 ? `<button class="btn wide maths-door" data-act="maths">
+      ∑ ${t('Pure mathematics')} <small>${opt().kid ? t('one step at a time') : t('one path, from counting to postgraduate')}</small></button>` : ''}
     ${installPrompt && !opt().kid ? `<button class="linky addcard" data-act="install">⤓ ${t('install on this device')}</button>` : ''}
     ${(() => {
       const n = starred(visible(), P().srs).length;
@@ -951,6 +954,7 @@ function moduleView(id) {
         minutesFor(Math.min(opt().size, c.due + c.fresh || c.total), P().stats.sessions) })}</small></button>
     ${gameList(m, 'drill')}
     ${gameList(m, 'play')}
+    ${mathsLinks(m)}
     ${(() => {
       // The module's own sore teeth, by lapse count — the schedule knows, the learner should too.
       const rough = troubleSpots([m], P().srs, 3);
@@ -973,6 +977,65 @@ function moduleView(id) {
       <button class="ghost" data-act="merge" data-id="${esc(m.id)}">${t('Merge into…')}</button>
       <button class="ghost" data-act="reset" data-id="${esc(m.id)}">${t("Reset {name}'s progress", { name: esc(state.active) })}</button>
     </div>`;
+}
+
+// ---------------- pure mathematics, as one path ----------------
+// The modules live on the shelf like any others; this is the map of how they lead to each other.
+
+const STRAND = () => ({ number: ['#', t('Number')], algebra: ['𝑥', t('Algebra')], space: ['△', t('Shape and space')],
+  analysis: ['∫', t('Analysis')], logic: ['∴', t('Logic and counting')] });
+const mathsPath = () => { const by = new Map(visible().map(m => [m.id, m])); return MATHS.filter(x => by.has(x.id)).map(x => ({ ...x, m: by.get(x.id) })); };
+const mathsMet = m => { const c = counts(m.cards, P().srs, m.id); return c.total ? (c.total - c.fresh) / c.total : 0; };
+const MET = 0.8;       // four cards in five met is enough to build on
+// Where this learner said they start; else the highest level they have begun; else their shelf's level.
+const mathsFrom = path => opt().mathsFrom
+  || LEVELS.filter(l => path.some(x => x.m.level === l && mathsMet(x.m) > 0)).pop() || shelfLevel() || path[0]?.m.level || 'early';
+
+function mathsNode(x, path, more) {
+  const pct = Math.round(mathsMet(x.m) * 100), on = more && x.after.map(a => path.find(y => y.id === a)?.m.title).filter(Boolean);
+  return `<button class="mnode ${pct >= MET * 100 ? 'met' : ''}" data-act="open" data-id="${esc(x.id)}">
+    <span class="mglyph" aria-hidden="true">${STRAND()[x.strand][0]}</span>
+    <span><span class="tile-title">${esc(x.m.title)}</span>${on?.length ? `<small>${t('builds on {modules}', { modules: esc(on.join(', ')) })}</small>` : ''}</span>
+    <i class="bar" role="img" aria-label="${esc(t('{n}% met', { n: pct }))}"><i style="width:${pct}%"></i></i></button>`;
+}
+
+function mathsScreen() {
+  const path = mathsPath(), from = mathsFrom(path), by = Object.fromEntries(path.map(x => [x.id, x]));
+  const next = mathsNext(path, id => by[id] ? by[id].m.level || 'early' : 'early', id => !by[id] || mathsMet(by[id].m) >= MET, from);
+  const due = dueEverything().filter(c => by[c.mid]).length, strand = view.strand || '';
+  const levels = LEVELS.filter(l => path.some(x => (x.m.level || 'early') === l));
+  const here = next[0] ? next[0].m.level || 'early' : from;
+  app.innerHTML = `
+    <button class="back" data-act="back">‹ ${t('back')}</button>
+    <h1>${t('Pure mathematics')}</h1>
+    <p class="lede">${t('One path in {n} modules. Each says what it builds on; nothing is locked.', { n: path.length })}</p>
+    <label class="row">${t('Start from')}
+      <select id="mfrom" data-tiles>${levels.map(l => `<option value="${l}" ${l === from ? 'selected' : ''}>${LEVEL_NAMES()[l]}</option>`).join('')}</select></label>
+    ${due ? `<button class="btn wide due-all" data-act="mathsdue">${t('Review {n} due', { n: due })}</button>` : ''}
+    ${next.length ? `<h2>${t('Next for you')}</h2><div class="mnodes next">${next.map(x => mathsNode(x, path, true)).join('')}</div>`
+      : `<p class="lede">${t('You have met everything from here on.')}</p>`}
+    <h2>${t('The whole path')}</h2>
+    <div class="row wrap tagrow">${STRANDS.filter(k => path.some(x => x.strand === k)).map(k =>
+      `<button class="chip ${k === strand ? 'on' : ''}" data-act="strand" data-k="${k}" aria-pressed="${k === strand}"><span aria-hidden="true">${STRAND()[k][0]}</span> ${STRAND()[k][1]}</button>`).join('')}</div>
+    ${levels.map(l => {
+      const all = path.filter(x => (x.m.level || 'early') === l), some = all.filter(x => !strand || x.strand === strand);
+      return !some.length ? '' : `<details class="shelf" data-level="${l}" ${view.open?.[l] ?? (l === here) ? 'open' : ''}>
+        <summary><b>${LEVEL_NAMES()[l]}</b> <small>${t('{done} of {n} met', { done: some.filter(x => mathsMet(x.m) >= MET).length, n: some.length })}</small></summary>
+        <div class="mnodes">${some.map(x => mathsNode(x, path)).join('')}</div></details>`;
+    }).join('')}`;
+  document.getElementById('mfrom').addEventListener('change', e => { view.open = {}; setOpt({ mathsFrom: e.target.value }); render(); });
+}
+
+// On a module's own page: the steps either side of it.
+function mathsLinks(m) {
+  const path = mathsPath(), x = path.find(y => y.id === m.id);
+  if (!x) return '';
+  const link = y => `<button class="chip" data-act="open" data-id="${esc(y.id)}">${esc(y.m.title)}</button>`;
+  const before = path.filter(y => x.after.includes(y.id)), after = path.filter(y => y.after.includes(m.id)).slice(0, 4);
+  return `<div class="row wrap tagrow mlinks">
+    ${before.length ? `<small>${t('Builds on')}</small>${before.map(link).join('')}` : ''}
+    ${after.length ? `<small>${t('Leads to')}</small>${after.map(link).join('')}` : ''}
+    <button class="chip" data-act="maths">∑ ${t('The whole path')}</button></div>`;
 }
 
 // Which exercises this module and this learner can actually use right now.
@@ -4836,6 +4899,12 @@ ${toMarkdown(visible())}`;
     const el = document.getElementById('ans');
     if (el) el.value = s.guess;
     ACT[(s.sub || s.key) === 'cloze' ? 'checkblank' : 'check']();
+  },
+  maths: () => go({ name: 'maths' }),
+  strand: el => { view.strand = view.strand === el.dataset.k ? '' : el.dataset.k; render(); },
+  mathsdue: () => {
+    const ids = mathsPath().map(x => x.id), due = dueEverything().filter(c => ids.includes(c.mid)).slice(0, opt().size);
+    if (due.length) launch({ id: 'maths', title: t('Pure mathematics'), cards: due }, 'recall', due, null, false, ACT.mathsdue);
   },
   voice: () => voiceOn() ? voiceStop() : voiceStart(),
   voicehelp: () => view.name === 'voice' ? undefined : go({ name: 'voice' }),

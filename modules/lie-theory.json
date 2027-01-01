@@ -1,0 +1,102 @@
+{
+  "id": "lie-theory",
+  "title": "Lie Groups and Lie Algebras",
+  "description": "Continuous symmetry, and the finite diagrams that classify it.",
+  "icon": "𝔤",
+  "level": "postgrad",
+  "tags": [
+    "maths",
+    "algebra",
+    "geometry"
+  ],
+  "cards": [
+    {
+      "front": "What is a Lie group?",
+      "back": "A smooth manifold with smooth multiplication and inversion"
+    },
+    {
+      "front": "What is the Lie algebra of a Lie group?",
+      "back": "The tangent space at the identity, with the bracket of left-invariant vector fields"
+    },
+    {
+      "front": "Jacobi identity",
+      "back": "[x, [y, z]] + [y, [z, x]] + [z, [x, y]] = 0"
+    },
+    {
+      "front": "Lie algebra of SLₙ(ℝ)",
+      "back": "n×n real matrices of trace 0"
+    },
+    {
+      "front": "Lie algebra of SO(n)",
+      "back": "Skew-symmetric n×n real matrices"
+    },
+    {
+      "front": "Dimension of SO(n)",
+      "back": "n(n − 1)/2"
+    },
+    {
+      "front": "Dimension of SU(n)",
+      "back": "n² − 1"
+    },
+    {
+      "front": "det(e^A)",
+      "back": "e^(tr A)"
+    },
+    {
+      "front": "Simply connected double cover of SO(3)",
+      "back": "SU(2)"
+    },
+    {
+      "front": "What does the Baker–Campbell–Hausdorff formula express?",
+      "back": "log(eˣeʸ) through iterated brackets of x and y"
+    },
+    {
+      "front": "What is the Killing form?",
+      "back": "B(x, y) = tr(ad x ∘ ad y)"
+    },
+    {
+      "front": "Cartan's criterion for semisimplicity in characteristic 0",
+      "back": "The Killing form is nondegenerate"
+    },
+    {
+      "front": "Irreducible finite-dimensional representations of sl₂(ℂ)",
+      "back": "Exactly one of each dimension"
+    },
+    {
+      "front": "Weyl's theorem on finite-dimensional representations of a complex semisimple Lie algebra",
+      "back": "They are completely reducible"
+    },
+    {
+      "front": "What is a root, for a Cartan subalgebra 𝔥?",
+      "back": "A nonzero weight of 𝔥 in the adjoint representation"
+    },
+    {
+      "front": "The infinite families of simple complex Lie algebras",
+      "back": "A, B, C and D"
+    },
+    {
+      "front": "The exceptional simple Lie algebras",
+      "back": "G₂, F₄, E₆, E₇ and E₈"
+    },
+    {
+      "front": "Dimension of E₈",
+      "back": "248"
+    },
+    {
+      "front": "What do dominant integral weights classify?",
+      "back": "The irreducible finite-dimensional representations"
+    },
+    {
+      "front": "Engel's theorem",
+      "back": "If every ad x is nilpotent, the finite-dimensional Lie algebra is nilpotent"
+    },
+    {
+      "front": "Lie's theorem, over ℂ",
+      "back": "A solvable Lie algebra of matrices can be put in upper triangular form"
+    },
+    {
+      "front": "Lie's third theorem",
+      "back": "Every finite-dimensional real Lie algebra comes from a Lie group"
+    }
+  ]
+}

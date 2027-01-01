@@ -1,0 +1,98 @@
+{
+  "id": "algebraic-geometry",
+  "title": "Algebraic Geometry",
+  "description": "Shapes cut out by polynomials, from varieties to schemes.",
+  "icon": "𝒱",
+  "level": "postgrad",
+  "tags": [
+    "maths",
+    "geometry",
+    "algebra"
+  ],
+  "cards": [
+    {
+      "front": "What is an affine variety, classically?",
+      "back": "The common zeros of a set of polynomials (often asked to be irreducible)"
+    },
+    {
+      "front": "Which topology on affine space has the zero sets of polynomials as its closed sets?",
+      "back": "The Zariski topology"
+    },
+    {
+      "front": "Is the Zariski topology on an infinite variety of positive dimension Hausdorff?",
+      "back": "No, nonempty open sets of an irreducible variety always meet"
+    },
+    {
+      "front": "Affine varieties over algebraically closed k correspond to which algebras?",
+      "back": "Finitely generated k-algebras that are integral domains"
+    },
+    {
+      "front": "Points of projective space ℙⁿ",
+      "back": "Lines through the origin in (n + 1)-dimensional space"
+    },
+    {
+      "front": "Bézout's theorem for plane curves of degrees m and n with no common component",
+      "back": "They meet in mn points, counted with multiplicity, in ℙ² over an algebraically closed field"
+    },
+    {
+      "front": "Genus of a smooth plane curve of degree d",
+      "back": "(d − 1)(d − 2)/2"
+    },
+    {
+      "front": "Riemann–Roch for a curve of genus g",
+      "back": "ℓ(D) − ℓ(K − D) = deg D + 1 − g"
+    },
+    {
+      "front": "Degree of the canonical divisor of a curve of genus g",
+      "back": "2g − 2"
+    },
+    {
+      "front": "What does Spec R consist of, as a set?",
+      "back": "The prime ideals of R"
+    },
+    {
+      "front": "What is a scheme?",
+      "back": "A locally ringed space that looks locally like Spec of a ring"
+    },
+    {
+      "front": "What does a nilpotent in the structure sheaf record?",
+      "back": "Infinitesimal thickening, which varieties cannot see"
+    },
+    {
+      "front": "What does \"separated\" replace for schemes?",
+      "back": "The Hausdorff condition"
+    },
+    {
+      "front": "What does \"proper\" replace for schemes?",
+      "back": "Compactness"
+    },
+    {
+      "front": "Global regular functions on a connected projective variety over algebraically closed k",
+      "back": "Only the constants"
+    },
+    {
+      "front": "What is a rational map?",
+      "back": "A map defined on a dense open subset"
+    },
+    {
+      "front": "What is a birational equivalence?",
+      "back": "A rational map with a rational inverse; the function fields agree"
+    },
+    {
+      "front": "Blowing up a smooth surface at a point replaces the point with",
+      "back": "a projective line, of self-intersection −1"
+    },
+    {
+      "front": "How many lines lie on a smooth cubic surface over an algebraically closed field?",
+      "back": "27"
+    },
+    {
+      "front": "Serre duality on a smooth projective X of dimension n, for a vector bundle E",
+      "back": "Hⁱ(X, E) is dual to Hⁿ⁻ⁱ(X, E* ⊗ ω)"
+    },
+    {
+      "front": "Hironaka's theorem",
+      "back": "Singularities can be resolved in characteristic 0"
+    }
+  ]
+}

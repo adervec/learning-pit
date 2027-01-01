@@ -15,7 +15,7 @@ Turn what we have covered into a **Learning Pit module**. Reply with only a JSON
   "icon": "🧠",
   "description": "One line on what this covers.",
   "tags": ["two or three", "lowercase"],
-  "level": "optional: early, primary, middle, secondary, undergrad or advanced",
+  "level": "optional: early, primary, middle, secondary, undergrad, advanced or postgrad",
   "cards": [
     {
       "front": "A question or a cue",

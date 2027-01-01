@@ -1,0 +1,94 @@
+{
+  "id": "analytic-number-theory",
+  "title": "Analytic Number Theory",
+  "description": "Counting primes with complex analysis.",
+  "icon": "ζ",
+  "level": "postgrad",
+  "tags": [
+    "maths",
+    "numbers",
+    "analysis"
+  ],
+  "cards": [
+    {
+      "front": "Euler product for ζ(s), Re s > 1",
+      "back": "∏ over primes p of 1/(1 − p⁻ˢ)"
+    },
+    {
+      "front": "Where does ζ(s) have a pole?",
+      "back": "Only at s = 1, simple, with residue 1"
+    },
+    {
+      "front": "Trivial zeros of ζ",
+      "back": "The negative even integers"
+    },
+    {
+      "front": "What does the Riemann hypothesis say?",
+      "back": "Every nontrivial zero of ζ has real part 1/2"
+    },
+    {
+      "front": "Which fact about ζ gives the prime number theorem?",
+      "back": "It has no zeros on the line Re s = 1"
+    },
+    {
+      "front": "Prime number theorem in terms of Chebyshev's ψ(x)",
+      "back": "ψ(x) ~ x"
+    },
+    {
+      "front": "What does the von Mangoldt function Λ(n) equal?",
+      "back": "log p if n = pᵏ with p prime and k ≥ 1, otherwise 0"
+    },
+    {
+      "front": "−ζ′(s)/ζ(s) as a Dirichlet series",
+      "back": "Σ Λ(n) n⁻ˢ"
+    },
+    {
+      "front": "Error term in the prime number theorem under the Riemann hypothesis, for ψ(x) − x",
+      "back": "O(√x log² x)"
+    },
+    {
+      "front": "Dirichlet's theorem on primes in arithmetic progressions",
+      "back": "If gcd(a, q) = 1, infinitely many primes are a modulo q"
+    },
+    {
+      "front": "Key step in proving Dirichlet's theorem",
+      "back": "L(1, χ) ≠ 0 for every non-principal character χ"
+    },
+    {
+      "front": "What is the danger of a Siegel zero?",
+      "back": "A real zero of L(s, χ) very close to 1, which would spoil the error terms"
+    },
+    {
+      "front": "Möbius inversion: if g(n) = Σ_{d|n} f(d), then f(n) is",
+      "back": "Σ_{d|n} μ(d) g(n/d)"
+    },
+    {
+      "front": "Average order of the divisor function d(n)",
+      "back": "log n"
+    },
+    {
+      "front": "Mertens' estimate for the sum of 1/p over primes p ≤ x",
+      "back": "log log x + a constant + o(1)"
+    },
+    {
+      "front": "Functional equation of ζ relates which two values?",
+      "back": "ζ(s) and ζ(1 − s)"
+    },
+    {
+      "front": "Bombieri–Vinogradov theorem is often described as",
+      "back": "the Riemann hypothesis for Dirichlet L-functions on average over moduli"
+    },
+    {
+      "front": "What do sieve methods struggle with?",
+      "back": "The parity problem: telling numbers with an even count of prime factors from those with an odd count"
+    },
+    {
+      "front": "What did Yitang Zhang prove in 2013?",
+      "back": "There are infinitely many pairs of primes with a bounded gap"
+    },
+    {
+      "front": "Green–Tao theorem",
+      "back": "The primes contain arithmetic progressions of every finite length"
+    }
+  ]
+}

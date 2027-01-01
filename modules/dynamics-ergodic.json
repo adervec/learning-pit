@@ -1,0 +1,93 @@
+{
+  "id": "dynamics-ergodic",
+  "title": "Dynamical Systems and Ergodic Theory",
+  "description": "What happens when you do the same thing for ever.",
+  "icon": "⟳",
+  "level": "postgrad",
+  "tags": [
+    "maths",
+    "analysis"
+  ],
+  "cards": [
+    {
+      "front": "What does measure-preserving mean for T?",
+      "back": "μ(T⁻¹A) = μ(A) for every measurable A"
+    },
+    {
+      "front": "What is an ergodic transformation?",
+      "back": "One whose invariant sets all have measure 0 or full measure"
+    },
+    {
+      "front": "Birkhoff's ergodic theorem, ergodic probability case",
+      "back": "Time averages equal the space average for almost every starting point"
+    },
+    {
+      "front": "Poincaré recurrence theorem",
+      "back": "In a finite measure-preserving system, almost every point of a set returns to it infinitely often"
+    },
+    {
+      "front": "When is rotation of the circle by α ergodic?",
+      "back": "When α is irrational"
+    },
+    {
+      "front": "What does Weyl's equidistribution theorem say about nα mod 1, α irrational?",
+      "back": "It spreads evenly over the interval"
+    },
+    {
+      "front": "What is mixing?",
+      "back": "μ(A ∩ T⁻ⁿB) → μ(A)μ(B)"
+    },
+    {
+      "front": "Which is stronger, mixing or ergodicity?",
+      "back": "Mixing"
+    },
+    {
+      "front": "What does entropy of a transformation measure?",
+      "back": "The rate at which it produces information"
+    },
+    {
+      "front": "Ornstein's theorem",
+      "back": "Bernoulli shifts with the same entropy are isomorphic"
+    },
+    {
+      "front": "Entropy of the doubling map x ↦ 2x mod 1, Lebesgue measure",
+      "back": "log 2"
+    },
+    {
+      "front": "What does a positive Lyapunov exponent indicate?",
+      "back": "Exponential separation of nearby orbits"
+    },
+    {
+      "front": "What is a hyperbolic fixed point of a diffeomorphism?",
+      "back": "One whose derivative has no eigenvalue of modulus 1"
+    },
+    {
+      "front": "Hartman–Grobman theorem",
+      "back": "Near a hyperbolic fixed point the map is topologically conjugate to its linear part"
+    },
+    {
+      "front": "Poincaré–Bendixson theorem applies to flows on",
+      "back": "the plane (or the sphere)"
+    },
+    {
+      "front": "What does a Smale horseshoe contain?",
+      "back": "An invariant Cantor set on which the map is a full shift"
+    },
+    {
+      "front": "\"Period three implies\" what, for continuous maps of an interval?",
+      "back": "Points of every period (Sharkovskii, Li and Yorke)"
+    },
+    {
+      "front": "KAM theorem, in spirit",
+      "back": "Most invariant tori of an integrable Hamiltonian system survive small perturbations"
+    },
+    {
+      "front": "What did Furstenberg prove with ergodic theory?",
+      "back": "Szemerédi's theorem on arithmetic progressions"
+    },
+    {
+      "front": "What is the Mandelbrot set?",
+      "back": "The c for which 0 has a bounded orbit under z ↦ z² + c"
+    }
+  ]
+}

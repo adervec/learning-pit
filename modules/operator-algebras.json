@@ -1,0 +1,98 @@
+{
+  "id": "operator-algebras",
+  "title": "Operator Algebras and Spectral Theory",
+  "description": "Infinite matrices, and the algebras they live in.",
+  "icon": "σ(T)",
+  "level": "postgrad",
+  "tags": [
+    "maths",
+    "analysis",
+    "algebra"
+  ],
+  "cards": [
+    {
+      "front": "What is the C∗-identity?",
+      "back": "‖a∗a‖ = ‖a‖²"
+    },
+    {
+      "front": "Gelfand–Naimark theorem for commutative unital C∗-algebras",
+      "back": "Each is C(X) for a compact Hausdorff space X"
+    },
+    {
+      "front": "Gelfand–Naimark theorem for general C∗-algebras",
+      "back": "Each is an algebra of bounded operators on a Hilbert space, closed in norm"
+    },
+    {
+      "front": "Spectral radius formula",
+      "back": "The limit of ‖aⁿ‖^(1/n)"
+    },
+    {
+      "front": "Gelfand–Mazur theorem",
+      "back": "A complex Banach algebra that is a division algebra is ℂ"
+    },
+    {
+      "front": "Spectrum of a self-adjoint element lies in",
+      "back": "the real line"
+    },
+    {
+      "front": "Spectrum of a unitary lies on",
+      "back": "the unit circle"
+    },
+    {
+      "front": "Spectral theorem for a normal operator, multiplication form",
+      "back": "It is unitarily equivalent to multiplication by a function on an L² space"
+    },
+    {
+      "front": "What does the continuous functional calculus let you do?",
+      "back": "Apply continuous functions on the spectrum to a normal element"
+    },
+    {
+      "front": "What does the GNS construction turn a state into?",
+      "back": "A representation with a cyclic vector"
+    },
+    {
+      "front": "What is a von Neumann algebra?",
+      "back": "A unital ∗-algebra of bounded operators closed in the weak operator topology"
+    },
+    {
+      "front": "Double commutant theorem",
+      "back": "The weak operator closure of a unital ∗-algebra of operators is its double commutant"
+    },
+    {
+      "front": "What is a factor?",
+      "back": "A von Neumann algebra whose centre is only the scalars"
+    },
+    {
+      "front": "The types of factors",
+      "back": "I, II₁, II∞ and III"
+    },
+    {
+      "front": "What is a Fredholm operator?",
+      "back": "One with finite-dimensional kernel and cokernel"
+    },
+    {
+      "front": "Index of a Fredholm operator",
+      "back": "dim ker T − dim coker T"
+    },
+    {
+      "front": "Atkinson's theorem: an operator is invertible modulo the compact operators exactly when it is",
+      "back": "Fredholm"
+    },
+    {
+      "front": "Index of the unilateral shift e₁ ↦ e₂ ↦ e₃ …",
+      "back": "−1, since it misses one dimension"
+    },
+    {
+      "front": "Atiyah–Singer theorem equates which two indices of an elliptic operator?",
+      "back": "The analytic one and the topological one"
+    },
+    {
+      "front": "K₀ of ℂ, as a C∗-algebra",
+      "back": "ℤ, counting dimensions of projections"
+    },
+    {
+      "front": "Stone's theorem on one-parameter unitary groups",
+      "back": "Each strongly continuous one is e^(itA) for a unique self-adjoint A"
+    }
+  ]
+}

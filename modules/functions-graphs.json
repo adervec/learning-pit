@@ -1,0 +1,89 @@
+{
+  "id": "functions-graphs",
+  "title": "Functions and Graphs",
+  "description": "What a function is, and how its graph moves.",
+  "icon": "📈",
+  "level": "secondary",
+  "tags": [
+    "maths",
+    "analysis"
+  ],
+  "cards": [
+    {
+      "front": "What makes a rule a function, in mathematics?",
+      "back": "It gives exactly one output for each allowed input"
+    },
+    {
+      "front": "What is the domain of a function?",
+      "back": "The set of allowed inputs"
+    },
+    {
+      "front": "What is the range of a function?",
+      "back": "The set of outputs it actually takes"
+    },
+    {
+      "front": "If f(x) = 2x + 1, what is f(3)?",
+      "back": "7"
+    },
+    {
+      "front": "If f(x) = 2x + 1, what is the inverse function?",
+      "back": "(x − 1)/2"
+    },
+    {
+      "front": "How is the graph of an inverse function related to the original?",
+      "back": "It is its reflection in the line y = x"
+    },
+    {
+      "front": "Which functions have an inverse?",
+      "back": "One-to-one functions, on their range"
+    },
+    {
+      "front": "f(x) = x² and g(x) = x + 1: what is f(g(x))?",
+      "back": "(x + 1)²"
+    },
+    {
+      "front": "Graph of f(x) + 3 compared with f(x)",
+      "back": "Moved up by 3"
+    },
+    {
+      "front": "Graph of f(x − 3) compared with f(x)",
+      "back": "Moved right by 3"
+    },
+    {
+      "front": "Graph of −f(x) compared with f(x)",
+      "back": "Reflected in the x-axis"
+    },
+    {
+      "front": "Graph of f(−x) compared with f(x)",
+      "back": "Reflected in the y-axis"
+    },
+    {
+      "front": "Graph of f(2x) compared with f(x)",
+      "back": "Squeezed to half its width"
+    },
+    {
+      "front": "What is an even function?",
+      "back": "One with f(−x) = f(x) for every x"
+    },
+    {
+      "front": "What is an odd function?",
+      "back": "One with f(−x) = −f(x) for every x"
+    },
+    {
+      "front": "Slopes of two perpendicular lines multiply to (neither vertical)",
+      "back": "−1"
+    },
+    {
+      "front": "Equation of the circle with centre (a, b) and radius r",
+      "back": "(x − a)² + (y − b)² = r²"
+    },
+    {
+      "front": "Vertical asymptote of y = 1/(x − 2)",
+      "back": "x = 2"
+    },
+    {
+      "front": "Domain of √(x − 4) over the reals",
+      "back": "x ≥ 4"
+    }
+  ]
+}

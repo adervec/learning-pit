@@ -1,0 +1,54 @@
+{
+  "id": "patterns",
+  "title": "What Comes Next?",
+  "description": "Patterns to finish: the first step towards algebra.",
+  "icon": "🔁",
+  "level": "early",
+  "tags": [
+    "maths",
+    "kids",
+    "patterns"
+  ],
+  "cards": [
+    {
+      "front": "🔴🔵🔴🔵🔴 and next?",
+      "back": "🔵"
+    },
+    {
+      "front": "🌞🌙🌞🌙 and next?",
+      "back": "🌞"
+    },
+    {
+      "front": "🍎🍎🍌🍎🍎 and next?",
+      "back": "🍌"
+    },
+    {
+      "front": "🐶🐱🐭🐶🐱 and next?",
+      "back": "🐭"
+    },
+    {
+      "front": "🔺🔺🟦🟦🔺🔺🟦 and next?",
+      "back": "🟦"
+    },
+    {
+      "front": "1, 2, 3, 4 and next?",
+      "back": "5"
+    },
+    {
+      "front": "5, 4, 3, 2 and next?",
+      "back": "1"
+    },
+    {
+      "front": "2, 4, 6 and next?",
+      "back": "8"
+    },
+    {
+      "front": "10, 20, 30 and next?",
+      "back": "40"
+    },
+    {
+      "front": "⭐, ⭐⭐, ⭐⭐⭐ and next?",
+      "back": "⭐⭐⭐⭐"
+    }
+  ]
+}

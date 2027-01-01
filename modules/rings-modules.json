@@ -1,0 +1,93 @@
+{
+  "id": "rings-modules",
+  "title": "Rings and Modules",
+  "description": "Linear algebra over a ring, and the theorems that survive.",
+  "icon": "⊕",
+  "level": "advanced",
+  "tags": [
+    "maths",
+    "algebra"
+  ],
+  "cards": [
+    {
+      "front": "What is a module over a ring?",
+      "back": "The same as a vector space, with scalars from a ring instead of a field"
+    },
+    {
+      "front": "What are ℤ-modules?",
+      "back": "Abelian groups"
+    },
+    {
+      "front": "What is a free module?",
+      "back": "One with a basis"
+    },
+    {
+      "front": "Is every submodule of a free module free?",
+      "back": "Over a principal ideal domain yes, in general no"
+    },
+    {
+      "front": "What is a Noetherian ring?",
+      "back": "One in which every ascending chain of ideals stops"
+    },
+    {
+      "front": "Hilbert's basis theorem",
+      "back": "If R is Noetherian, so is R[x]"
+    },
+    {
+      "front": "Structure theorem for finitely generated modules over a PID",
+      "back": "Each is a free module plus cyclic torsion modules"
+    },
+    {
+      "front": "What does the structure theorem give for k[x]-modules, k a field?",
+      "back": "The rational canonical form, and the Jordan form when k is algebraically closed"
+    },
+    {
+      "front": "Prime ideal P: the condition on products?",
+      "back": "ab ∈ P forces a ∈ P or b ∈ P"
+    },
+    {
+      "front": "Does every nonzero commutative ring with 1 have a maximal ideal?",
+      "back": "Yes, by Zorn's lemma"
+    },
+    {
+      "front": "Chinese remainder theorem for ideals with I + J = R",
+      "back": "R/(I ∩ J) ≅ R/I × R/J"
+    },
+    {
+      "front": "Universal property of M ⊗ N",
+      "back": "Bilinear maps out of M × N are the same as linear maps out of M ⊗ N"
+    },
+    {
+      "front": "ℤ/m ⊗ ℤ/n over ℤ",
+      "back": "ℤ/gcd(m, n)"
+    },
+    {
+      "front": "ℚ ⊗ ℤ/n over ℤ, n at least 1",
+      "back": "0"
+    },
+    {
+      "front": "Wedderburn–Artin theorem",
+      "back": "A semisimple ring is a finite product of matrix rings over division rings"
+    },
+    {
+      "front": "What is a simple module?",
+      "back": "A nonzero module whose only submodules are 0 and itself"
+    },
+    {
+      "front": "Schur's lemma",
+      "back": "A homomorphism between simple modules is zero or an isomorphism"
+    },
+    {
+      "front": "Gauss's lemma about primitive polynomials over ℤ",
+      "back": "A product of primitive polynomials is primitive"
+    },
+    {
+      "front": "What is a Euclidean domain?",
+      "back": "An integral domain with division leaving a smaller remainder"
+    },
+    {
+      "front": "Nilradical of a commutative ring equals",
+      "back": "the intersection of all its prime ideals"
+    }
+  ]
+}

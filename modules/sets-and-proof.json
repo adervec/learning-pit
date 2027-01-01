@@ -1,0 +1,95 @@
+{
+  "id": "sets-and-proof",
+  "title": "Sets, Logic and Proof",
+  "description": "The language mathematics is written in, and how to be certain.",
+  "icon": "∴",
+  "level": "secondary",
+  "tags": [
+    "maths",
+    "logic"
+  ],
+  "cards": [
+    {
+      "front": "What does x ∈ A mean?",
+      "back": "x is an element of the set A"
+    },
+    {
+      "front": "What does A ⊆ B mean?",
+      "back": "Every element of A is also in B"
+    },
+    {
+      "front": "What is A ∩ B?",
+      "back": "Everything in both A and B"
+    },
+    {
+      "front": "What is A ∪ B?",
+      "back": "Everything in A or B or both"
+    },
+    {
+      "front": "What is the empty set ∅?",
+      "back": "The set with nothing in it"
+    },
+    {
+      "front": "What does ∀ mean?",
+      "back": "for all"
+    },
+    {
+      "front": "What does ∃ mean?",
+      "back": "there exists"
+    },
+    {
+      "front": "What does P ⇔ Q mean?",
+      "back": "P is true exactly when Q is"
+    },
+    {
+      "front": "Converse of \"if it rains, the ground is wet\"?",
+      "back": "If the ground is wet, it rained",
+      "note": "A true statement can have a false converse, as here."
+    },
+    {
+      "front": "How do you show a \"for all\" statement is false?",
+      "back": "Give one counterexample"
+    },
+    {
+      "front": "How does a proof by contradiction work?",
+      "back": "Assume the opposite and reach something impossible"
+    },
+    {
+      "front": "How is √2 shown to be irrational?",
+      "back": "Suppose it is a fraction in lowest terms; then top and bottom both turn out even, a contradiction"
+    },
+    {
+      "front": "Why is the sum of two even numbers even?",
+      "back": "2a + 2b = 2(a + b)"
+    },
+    {
+      "front": "What are the two steps of proof by induction?",
+      "back": "Prove the first case, then prove each case gives the next"
+    },
+    {
+      "front": "Does checking a million cases prove a statement about all whole numbers?",
+      "back": "No",
+      "note": "n² + n + 41 is prime for n = 0 to 39 and fails at 40."
+    },
+    {
+      "front": "What does \"without loss of generality\" mean?",
+      "back": "The other cases work the same way, so one is enough"
+    },
+    {
+      "front": "What is a lemma?",
+      "back": "A smaller result proved on the way to a bigger one"
+    },
+    {
+      "front": "What is a corollary?",
+      "back": "A result that follows quickly from one just proved"
+    },
+    {
+      "front": "ℕ, ℤ, ℚ, ℝ, ℂ are which sets?",
+      "back": "Natural numbers, integers, rationals, reals, complex numbers"
+    },
+    {
+      "front": "What is an axiom?",
+      "back": "A statement taken as a starting point, without proof"
+    }
+  ]
+}

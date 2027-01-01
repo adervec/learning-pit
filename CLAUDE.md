@@ -123,6 +123,8 @@ state  = { active, settings: {clientId, lastSync, lastBackup, nudged}, custom: [
   text; give answers one of the classes in `ANSWERS` so they are numbered first. New commands go in
   `COMMANDS()` as "way / another way", translated as lists, and `core.test.js` fails if two clash in any
   language. Whole utterances only: loosening that lets song lyrics press buttons.
+- **A pure maths module**: also a line in `MATHS` in `core.js` (`id strand what-it-builds-on…`), after
+  everything it builds on. `core.test.js` fails on a missing module, a loop or a step that goes down a level.
 - **A keyboard shortcut**: the `keydown` handler at the bottom of `app.js` branches on
   `session.key`; add a branch there and a phrase to `ACT.shortcuts`. Everything reachable by
   key must also be reachable by tapping something.

@@ -1,0 +1,92 @@
+{
+  "id": "kinds-of-numbers",
+  "title": "Kinds of Numbers",
+  "description": "Odd, even, square and prime: the personalities of whole numbers.",
+  "icon": "🔢",
+  "level": "primary",
+  "tags": [
+    "maths",
+    "numbers",
+    "kids"
+  ],
+  "cards": [
+    {
+      "front": "What is an even number?",
+      "back": "One that splits into two equal whole parts"
+    },
+    {
+      "front": "What is an odd number?",
+      "back": "One that leaves 1 over when you share it by two"
+    },
+    {
+      "front": "Even + even is always",
+      "back": "even"
+    },
+    {
+      "front": "Odd + odd is always",
+      "back": "even",
+      "note": "The two ones left over make a pair."
+    },
+    {
+      "front": "Odd + even is always",
+      "back": "odd"
+    },
+    {
+      "front": "Odd × odd is always",
+      "back": "odd"
+    },
+    {
+      "front": "What is a prime number?",
+      "back": "A number greater than 1 that only 1 and itself divide exactly"
+    },
+    {
+      "front": "The only even prime number",
+      "back": "2"
+    },
+    {
+      "front": "Is 1 a prime number?",
+      "back": "No, it has only one factor",
+      "note": "A prime has exactly two."
+    },
+    {
+      "front": "The primes below 10",
+      "back": "2, 3, 5, 7"
+    },
+    {
+      "front": "Is 9 prime?",
+      "back": "No, 3 × 3 = 9"
+    },
+    {
+      "front": "Is 51 prime?",
+      "back": "No, 3 × 17 = 51"
+    },
+    {
+      "front": "All the factors of 12",
+      "back": "1, 2, 3, 4, 6, 12"
+    },
+    {
+      "front": "The first five square numbers",
+      "back": "1, 4, 9, 16, 25"
+    },
+    {
+      "front": "How can you tell a number divides by 5?",
+      "back": "It ends in 0 or 5"
+    },
+    {
+      "front": "How can you tell a number divides by 3?",
+      "back": "Its digits add up to a multiple of 3"
+    },
+    {
+      "front": "Highest common factor of 12 and 18",
+      "back": "6"
+    },
+    {
+      "front": "Lowest common multiple of 4 and 6",
+      "back": "12"
+    },
+    {
+      "front": "12 as a product of primes",
+      "back": "2 × 2 × 3"
+    }
+  ]
+}

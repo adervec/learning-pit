@@ -1,0 +1,97 @@
+{
+  "id": "model-theory-forcing",
+  "title": "Model Theory and Forcing",
+  "description": "What axioms can and cannot pin down.",
+  "icon": "⊩",
+  "level": "postgrad",
+  "tags": [
+    "maths",
+    "logic"
+  ],
+  "cards": [
+    {
+      "front": "What is an elementary embedding?",
+      "back": "One that preserves the truth of every first-order formula"
+    },
+    {
+      "front": "What makes a theory complete?",
+      "back": "It decides every sentence in its language"
+    },
+    {
+      "front": "What does κ-categorical mean?",
+      "back": "All models of size κ are isomorphic"
+    },
+    {
+      "front": "Morley's categoricity theorem",
+      "back": "A countable theory categorical in one uncountable cardinal is categorical in all of them"
+    },
+    {
+      "front": "What does quantifier elimination mean?",
+      "back": "Every formula is equivalent to one without quantifiers"
+    },
+    {
+      "front": "Tarski: which theory of the reals has quantifier elimination?",
+      "back": "The ordered field of real numbers"
+    },
+    {
+      "front": "Is the first-order theory of algebraically closed fields of a given characteristic decidable?",
+      "back": "Yes"
+    },
+    {
+      "front": "What is a type, in model theory?",
+      "back": "A consistent set of formulas describing how an element could behave"
+    },
+    {
+      "front": "What is a saturated model?",
+      "back": "One that realises every type over fewer parameters than its size"
+    },
+    {
+      "front": "Łoś's theorem",
+      "back": "A sentence holds in an ultraproduct exactly when it holds in almost every factor"
+    },
+    {
+      "front": "How is a nonstandard model of ℝ with infinitesimals built?",
+      "back": "As an ultrapower over a nonprincipal ultrafilter on ℕ"
+    },
+    {
+      "front": "Ax–Grothendieck theorem",
+      "back": "An injective polynomial map from ℂⁿ to itself is surjective"
+    },
+    {
+      "front": "What is Gödel's constructible universe L used to show?",
+      "back": "That choice and the continuum hypothesis are consistent with ZF, if ZF is"
+    },
+    {
+      "front": "What does forcing do?",
+      "back": "Extends a model of set theory by adding a generic object"
+    },
+    {
+      "front": "How did Cohen make the continuum hypothesis fail?",
+      "back": "By adding many new reals with forcing"
+    },
+    {
+      "front": "Which condition on a forcing is enough to keep all cardinals?",
+      "back": "The countable chain condition"
+    },
+    {
+      "front": "What is an inaccessible cardinal?",
+      "back": "An uncountable regular strong limit cardinal"
+    },
+    {
+      "front": "Why can ZFC not prove an inaccessible cardinal exists, if ZFC is consistent?",
+      "back": "It would give a model of ZFC, and so prove ZFC's own consistency"
+    },
+    {
+      "front": "What is a measurable cardinal?",
+      "back": "An uncountable κ with a κ-complete nonprincipal ultrafilter"
+    },
+    {
+      "front": "What does the axiom of determinacy contradict?",
+      "back": "The axiom of choice"
+    },
+    {
+      "front": "What is an o-minimal structure?",
+      "back": "One whose definable subsets of the line are finite unions of points and intervals"
+    }
+  ]
+}

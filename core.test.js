@@ -1086,7 +1086,7 @@ assert.equal(listItems({ front: 'Repeat', back: 'a; b; a' }), null, 'repeated it
   const mk = level => validateModule({ title: 'L', level, cards: [{ front: 'q', back: 'a' }] });
   assert.equal(mk('undergrad').level, 'undergrad', 'a known level is kept');
   assert.ok(!('level' in mk('<b>')), 'an unknown one is dropped');
-  assert.ok(LEVELS.filter(l => !kidSafe({ level: l })).join() === 'undergrad,advanced', 'only university is kept from children');
+  assert.ok(LEVELS.filter(l => !kidSafe({ level: l })).join() === 'undergrad,advanced,postgrad', 'only university is kept from children');
   assert.ok(kidSafe({}) && atLevel({}, 'early'), 'a module without a level shows everywhere');
   assert.ok(atLevel({ level: 'early' }, '') && !atLevel({ level: 'early' }, 'middle'), 'a chosen level narrows');
 }
@@ -1135,6 +1135,25 @@ assert.equal(listItems({ front: 'Repeat', back: 'a; b; a' }), null, 'repeated it
     if (c.model) assert.ok(MODELS.includes(c.model), `${f}: ${c.model} is a model`);
     if (/^pics/.test(c.image || '')) assert.ok(existsSync(at(c.image)), `${f}: ${c.image} is there`);
   }
+}
+
+// ---- the pure maths path ----
+{
+  const { MATHS, STRANDS, mathsNext } = await import('./core.js');
+  const { readFileSync } = await import('node:fs');
+  const level = Object.fromEntries(MATHS.map(x => [x.id, JSON.parse(readFileSync(new URL(`./modules/${x.id}.json`, import.meta.url), 'utf8')).level || 'early']));
+  const ids = MATHS.map(x => x.id), rank = id => LEVELS.indexOf(level[id]);
+  assert.equal(new Set(ids).size, ids.length, 'each module is on the path once');
+  MATHS.forEach((x, i) => {
+    assert.ok(STRANDS.includes(x.strand), x.id + ' is in a strand');
+    for (const a of x.after) assert.ok(ids.indexOf(a) >= 0 && ids.indexOf(a) < i && rank(a) <= rank(x.id), `${x.id} comes after ${a}`);
+  });
+  for (const l of LEVELS) assert.ok(ids.some(id => level[id] === l), 'the path passes through ' + l);
+  const next = (from, met = []) => mathsNext(MATHS, id => level[id], id => met.includes(id), from).map(x => x.id);
+  assert.equal(next('early')[0], 'counting');
+  assert.ok(!next('early').includes('first-sums') && next('early', ['counting']).includes('first-sums'), 'a step opens the next');
+  assert.ok(next('postgrad').every(id => level[id] === 'postgrad'), 'starting high takes the rest as known');
+  assert.deepEqual(next('postgrad', ids), [], 'and the path ends');
 }
 
 // ---- voice ----

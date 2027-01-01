@@ -1,0 +1,97 @@
+{
+  "id": "harmonic-analysis",
+  "title": "Harmonic Analysis",
+  "description": "Taking functions apart into waves, and knowing when it works.",
+  "icon": "ℱ",
+  "level": "postgrad",
+  "tags": [
+    "maths",
+    "analysis"
+  ],
+  "cards": [
+    {
+      "front": "Fourier transform of a convolution f ∗ g",
+      "back": "The product of the transforms"
+    },
+    {
+      "front": "Plancherel's theorem",
+      "back": "The Fourier transform is an isometry of L² (suitably normalised)"
+    },
+    {
+      "front": "Riemann–Lebesgue lemma",
+      "back": "The Fourier transform of an L¹ function tends to 0 at infinity"
+    },
+    {
+      "front": "What does the Fourier transform turn differentiation into?",
+      "back": "Multiplication by the frequency, up to a constant"
+    },
+    {
+      "front": "Hausdorff–Young inequality maps Lᵖ to what, for 1 ≤ p ≤ 2?",
+      "back": "L^{p′}, the conjugate exponent"
+    },
+    {
+      "front": "Schwartz space consists of",
+      "back": "smooth functions that decay, with all derivatives, faster than any power"
+    },
+    {
+      "front": "What is a tempered distribution?",
+      "back": "A continuous linear functional on Schwartz space"
+    },
+    {
+      "front": "Fourier transform of the Dirac delta at 0",
+      "back": "A constant"
+    },
+    {
+      "front": "Poisson summation formula for Schwartz f, with f̂(ξ) = ∫ f e^(−2πixξ) dx",
+      "back": "Σ f(n) = Σ f̂(n)"
+    },
+    {
+      "front": "Uncertainty principle, qualitatively",
+      "back": "f and its Fourier transform cannot both be sharply concentrated"
+    },
+    {
+      "front": "What does the Hardy–Littlewood maximal function take?",
+      "back": "The supremum of averages of |f| over balls around a point"
+    },
+    {
+      "front": "Maximal function is bounded on Lᵖ for which p?",
+      "back": "1 < p ≤ ∞, and weak type (1, 1) at p = 1"
+    },
+    {
+      "front": "Fourier multiplier of the Hilbert transform",
+      "back": "−i sgn(ξ)"
+    },
+    {
+      "front": "Hilbert transform is bounded on Lᵖ for which p?",
+      "back": "1 < p < ∞ only"
+    },
+    {
+      "front": "What does Calderón–Zygmund theory bound?",
+      "back": "Singular integral operators on Lᵖ"
+    },
+    {
+      "front": "Carleson's theorem (1966)",
+      "back": "The Fourier series of an L² function converges almost everywhere"
+    },
+    {
+      "front": "What did Kolmogorov build in the 1920s about Fourier series?",
+      "back": "An L¹ function whose Fourier series diverges everywhere"
+    },
+    {
+      "front": "Littlewood–Paley theory splits a function into",
+      "back": "pieces with frequencies in dyadic shells"
+    },
+    {
+      "front": "What is the dual of the Hardy space H¹(ℝⁿ)?",
+      "back": "BMO, functions of bounded mean oscillation"
+    },
+    {
+      "front": "Pontryagin dual of ℤ",
+      "back": "The circle group"
+    },
+    {
+      "front": "Haar measure exists on every",
+      "back": "locally compact group"
+    }
+  ]
+}

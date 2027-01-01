@@ -131,8 +131,11 @@ timeline. The pictures in `pics/` are all public domain or CC0; `pics/credits.js
 author and source.
 
 A module can carry a **`level`** — `early` (3–6), `primary` (6–11), `middle` (11–14), `secondary`
-(14–18), `undergrad` (university years 1–2) or `advanced` (years 3–4). It drives the level picker on
-the home screen, and kid mode never shows the last two.
+(14–18), `undergrad` (university years 1–2), `advanced` (years 3–4) or `postgrad`. It drives the level
+picker on the home screen, and kid mode never shows the last three.
+
+**Pure mathematics** is also one path, from counting to algebraic geometry: a screen that shows each
+maths module by level and strand, what it builds on, how much of it you have met, and what to do next.
 
 A module can carry a **`lang`** tag (`"fr"`, `"de-AT"`): cards are then read aloud as that
 language, with a matching voice picked automatically — the difference between hearing *le chat*

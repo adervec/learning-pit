@@ -655,3 +655,22 @@ body.voice .sheet { padding-bottom: 76px; }
 }
 .map .squares rect { fill: none; stroke: var(--dim); stroke-width: 1; stroke-opacity: .5; vector-effect: non-scaling-stroke; }
 .map .squares text { fill: var(--ink); font-weight: 700; pointer-events: none; }
+
+/* Pure mathematics as one path */
+details.shelf { display: block; }   /* .shelf is also the sticker row, which is a flexbox */
+.mnodes { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); width: 100%; margin-bottom: 8px; }
+.mnodes.next { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.mnode {
+  display: grid; grid-template-columns: 28px 1fr; gap: 2px 8px; align-content: space-between; text-align: start; min-height: 76px;
+  padding: 10px 12px; font: inherit; color: var(--ink); cursor: pointer;
+  background: var(--surface); border: 1px solid var(--edge); border-radius: 14px;
+}
+.mnode .tile-title { font-size: .95rem; line-height: 1.25; padding: 0; display: block; overflow-wrap: anywhere; }
+.mnode small { display: block; color: var(--dim); font-size: .78rem; line-height: 1.3; margin-top: 2px; }
+.mnode > .bar { grid-column: 1 / -1; height: 5px; background: var(--edge); display: block; margin-top: 6px; }
+.mnode.met { border-color: var(--goodline); }
+.mnode.met > .bar i { background: var(--good); }
+.mglyph { font-size: 1.1rem; line-height: 1.25; text-align: center; color: var(--cyan); }
+.maths-door small { color: var(--dim); font-weight: 400; margin-inline-start: 8px; }
+.maths-door { margin-bottom: 14px; }
+.mlinks small { color: var(--dim); align-self: center; }

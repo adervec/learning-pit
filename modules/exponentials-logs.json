@@ -1,0 +1,85 @@
+{
+  "id": "exponentials-logs",
+  "title": "Exponentials and Logarithms",
+  "description": "Growth, and the question that undoes it.",
+  "icon": "eˣ",
+  "level": "secondary",
+  "tags": [
+    "maths",
+    "analysis"
+  ],
+  "cards": [
+    {
+      "front": "What does log₂ 8 ask?",
+      "back": "Which power of 2 gives 8 (the answer is 3)"
+    },
+    {
+      "front": "log a + log b, for a, b > 0",
+      "back": "log(ab)"
+    },
+    {
+      "front": "log a − log b, for a, b > 0",
+      "back": "log(a/b)"
+    },
+    {
+      "front": "log(aⁿ), for a > 0",
+      "back": "n log a"
+    },
+    {
+      "front": "logₐ 1",
+      "back": "0"
+    },
+    {
+      "front": "logₐ a",
+      "back": "1"
+    },
+    {
+      "front": "log₁₀ 1000",
+      "back": "3"
+    },
+    {
+      "front": "ln(eˣ)",
+      "back": "x"
+    },
+    {
+      "front": "e^(ln x), for x > 0",
+      "back": "x"
+    },
+    {
+      "front": "Change of base: logₐ b",
+      "back": "ln b / ln a"
+    },
+    {
+      "front": "Solve 2ˣ = 10",
+      "back": "x = ln 10 / ln 2, about 3.32"
+    },
+    {
+      "front": "What is e, roughly?",
+      "back": "2.718"
+    },
+    {
+      "front": "e as a limit",
+      "back": "The limit of (1 + 1/n)ⁿ as n grows"
+    },
+    {
+      "front": "Can you take the logarithm of a negative number in the reals?",
+      "back": "No"
+    },
+    {
+      "front": "Which grows faster in the end, x¹⁰⁰ or eˣ?",
+      "back": "eˣ"
+    },
+    {
+      "front": "Something doubles every 3 years. After t years it has grown by what factor?",
+      "back": "2^(t/3)"
+    },
+    {
+      "front": "Half-life of decay e^(−kt)",
+      "back": "ln 2 / k"
+    },
+    {
+      "front": "Inverse function of eˣ",
+      "back": "ln x"
+    }
+  ]
+}

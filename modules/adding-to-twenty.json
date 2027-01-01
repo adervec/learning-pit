@@ -1,0 +1,112 @@
+{
+  "id": "adding-to-twenty",
+  "title": "Adding and Taking Away",
+  "description": "Sums up to twenty, and the pairs that make ten.",
+  "icon": "🧮",
+  "level": "primary",
+  "tags": [
+    "maths",
+    "kids",
+    "numbers"
+  ],
+  "cards": [
+    {
+      "front": "What goes with 7 to make 10?",
+      "back": "3"
+    },
+    {
+      "front": "What goes with 6 to make 10?",
+      "back": "4"
+    },
+    {
+      "front": "What goes with 9 to make 10?",
+      "back": "1"
+    },
+    {
+      "front": "What goes with 2 to make 10?",
+      "back": "8"
+    },
+    {
+      "front": "5 + 5",
+      "back": "10"
+    },
+    {
+      "front": "6 + 7",
+      "back": "13"
+    },
+    {
+      "front": "8 + 8",
+      "back": "16"
+    },
+    {
+      "front": "9 + 6",
+      "back": "15"
+    },
+    {
+      "front": "7 + 4",
+      "back": "11"
+    },
+    {
+      "front": "8 + 5",
+      "back": "13"
+    },
+    {
+      "front": "9 + 9",
+      "back": "18"
+    },
+    {
+      "front": "12 + 7",
+      "back": "19"
+    },
+    {
+      "front": "6 + 6",
+      "back": "12"
+    },
+    {
+      "front": "7 + 7",
+      "back": "14"
+    },
+    {
+      "front": "10 − 3",
+      "back": "7"
+    },
+    {
+      "front": "12 − 5",
+      "back": "7"
+    },
+    {
+      "front": "15 − 8",
+      "back": "7"
+    },
+    {
+      "front": "14 − 6",
+      "back": "8"
+    },
+    {
+      "front": "17 − 9",
+      "back": "8"
+    },
+    {
+      "front": "20 − 11",
+      "back": "9"
+    },
+    {
+      "front": "13 − 4",
+      "back": "9"
+    },
+    {
+      "front": "16 − 10",
+      "back": "6"
+    },
+    {
+      "front": "Does 3 + 8 give the same as 8 + 3?",
+      "back": "Yes",
+      "note": "You can add in any order."
+    },
+    {
+      "front": "Does 8 − 3 give the same as 3 − 8?",
+      "back": "No",
+      "note": "Order matters when you take away."
+    }
+  ]
+}

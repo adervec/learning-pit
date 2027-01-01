@@ -1,0 +1,87 @@
+{
+  "id": "complex-numbers",
+  "title": "Complex Numbers",
+  "description": "Numbers with a second direction.",
+  "icon": "𝑖",
+  "level": "secondary",
+  "tags": [
+    "maths",
+    "algebra",
+    "numbers"
+  ],
+  "cards": [
+    {
+      "front": "What is i²?",
+      "back": "−1"
+    },
+    {
+      "front": "(2 + 3i) + (1 − i)",
+      "back": "3 + 2i"
+    },
+    {
+      "front": "(1 + i)²",
+      "back": "2i"
+    },
+    {
+      "front": "Conjugate of a + bi",
+      "back": "a − bi"
+    },
+    {
+      "front": "z times its conjugate",
+      "back": "|z|²"
+    },
+    {
+      "front": "Modulus of 3 + 4i",
+      "back": "5"
+    },
+    {
+      "front": "How do you divide by a complex number?",
+      "back": "Multiply top and bottom by its conjugate"
+    },
+    {
+      "front": "Argument of i",
+      "back": "π/2"
+    },
+    {
+      "front": "What does multiplying by i do in the complex plane?",
+      "back": "Turns by 90° anticlockwise"
+    },
+    {
+      "front": "Multiplying complex numbers does what to moduli and arguments?",
+      "back": "Multiplies the moduli and adds the arguments"
+    },
+    {
+      "front": "Euler's formula for e^(iθ)",
+      "back": "cos θ + i sin θ"
+    },
+    {
+      "front": "e^(iπ) + 1",
+      "back": "0"
+    },
+    {
+      "front": "De Moivre's theorem",
+      "back": "(cos θ + i sin θ)ⁿ = cos nθ + i sin nθ, for whole n"
+    },
+    {
+      "front": "Solutions of zⁿ = 1",
+      "back": "n points equally spaced round the unit circle, one of them at 1"
+    },
+    {
+      "front": "The cube roots of 1 add up to",
+      "back": "0",
+      "note": "So do the nth roots for any n above 1."
+    },
+    {
+      "front": "Complex roots of a polynomial with real coefficients come in",
+      "back": "conjugate pairs"
+    },
+    {
+      "front": "What does the fundamental theorem of algebra say?",
+      "back": "Every non-constant polynomial has a complex root"
+    },
+    {
+      "front": "1/i",
+      "back": "−i"
+    }
+  ]
+}

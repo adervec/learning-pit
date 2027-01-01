@@ -1,0 +1,82 @@
+{
+  "id": "sequences-series",
+  "title": "Sequences and Series",
+  "description": "Adding in steps, adding in multiples, and adding for ever.",
+  "icon": "Σ",
+  "level": "secondary",
+  "tags": [
+    "maths",
+    "analysis"
+  ],
+  "cards": [
+    {
+      "front": "nth term of an arithmetic sequence with first term a and difference d",
+      "back": "a + (n − 1)d"
+    },
+    {
+      "front": "Sum of the first n terms of an arithmetic sequence, first a and last l",
+      "back": "n(a + l)/2"
+    },
+    {
+      "front": "1 + 2 + 3 + … + n",
+      "back": "n(n + 1)/2"
+    },
+    {
+      "front": "1 + 2 + 3 + … + 100",
+      "back": "5050"
+    },
+    {
+      "front": "nth term of a geometric sequence with first term a and ratio r",
+      "back": "arⁿ⁻¹"
+    },
+    {
+      "front": "Sum of the first n terms of a geometric sequence (r not 1)",
+      "back": "a(1 − rⁿ)/(1 − r)"
+    },
+    {
+      "front": "Sum to infinity of a geometric series, |r| < 1",
+      "back": "a/(1 − r)"
+    },
+    {
+      "front": "1/2 + 1/4 + 1/8 + …",
+      "back": "1"
+    },
+    {
+      "front": "1² + 2² + … + n²",
+      "back": "n(n + 1)(2n + 1)/6"
+    },
+    {
+      "front": "1³ + 2³ + … + n³",
+      "back": "(n(n + 1)/2)²"
+    },
+    {
+      "front": "Sum of the first n odd numbers",
+      "back": "n²"
+    },
+    {
+      "front": "Rule for the Fibonacci numbers",
+      "back": "Each is the sum of the two before it"
+    },
+    {
+      "front": "What does the ratio of neighbouring Fibonacci numbers approach?",
+      "back": "The golden ratio, (1 + √5)/2"
+    },
+    {
+      "front": "Does 1 + 1/2 + 1/3 + 1/4 + … have a finite sum?",
+      "back": "No, it grows without limit"
+    },
+    {
+      "front": "Coefficient of xᵏ in (1 + x)ⁿ",
+      "back": "n! / (k!(n − k)!)"
+    },
+    {
+      "front": "Sum of row n of Pascal's triangle, counting the top as row 0",
+      "back": "2ⁿ"
+    },
+    {
+      "front": "Is 0.999… equal to 1?",
+      "back": "Yes",
+      "note": "It is 9/10 + 9/100 + …, a geometric series with sum 1."
+    }
+  ]
+}

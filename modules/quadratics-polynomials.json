@@ -1,0 +1,86 @@
+{
+  "id": "quadratics-polynomials",
+  "title": "Quadratics and Polynomials",
+  "description": "Solving them, sketching them, and what their roots give away.",
+  "icon": "∪",
+  "level": "secondary",
+  "tags": [
+    "maths",
+    "algebra"
+  ],
+  "cards": [
+    {
+      "front": "Quadratic formula for ax² + bx + c = 0",
+      "back": "x = (−b ± √(b² − 4ac)) / (2a)"
+    },
+    {
+      "front": "What is the discriminant of ax² + bx + c?",
+      "back": "b² − 4ac"
+    },
+    {
+      "front": "Discriminant positive: how many real roots?",
+      "back": "Two different ones"
+    },
+    {
+      "front": "Discriminant zero: how many real roots?",
+      "back": "One, repeated"
+    },
+    {
+      "front": "Discriminant negative: how many real roots?",
+      "back": "None"
+    },
+    {
+      "front": "Solve x² − 5x + 6 = 0",
+      "back": "x = 2 or x = 3"
+    },
+    {
+      "front": "Complete the square: x² + 6x + 1",
+      "back": "(x + 3)² − 8"
+    },
+    {
+      "front": "Lowest point of y = (x − 2)² + 5",
+      "back": "(2, 5)"
+    },
+    {
+      "front": "Sum of the roots of ax² + bx + c = 0",
+      "back": "−b/a"
+    },
+    {
+      "front": "Product of the roots of ax² + bx + c = 0",
+      "back": "c/a"
+    },
+    {
+      "front": "Factor theorem",
+      "back": "(x − a) is a factor of p(x) exactly when p(a) = 0"
+    },
+    {
+      "front": "Remainder when p(x) is divided by x − a",
+      "back": "p(a)"
+    },
+    {
+      "front": "Factorise x³ − 8",
+      "back": "(x − 2)(x² + 2x + 4)"
+    },
+    {
+      "front": "Factorise a³ + b³",
+      "back": "(a + b)(a² − ab + b²)"
+    },
+    {
+      "front": "At most how many real roots has a polynomial of degree n (n at least 1)?",
+      "back": "n"
+    },
+    {
+      "front": "Does every cubic with real coefficients have a real root?",
+      "back": "Yes",
+      "note": "Its two ends go to opposite infinities, so it must cross zero."
+    },
+    {
+      "front": "Solve x² > 9",
+      "back": "x < −3 or x > 3"
+    },
+    {
+      "front": "Expand (a + b)³",
+      "back": "a³ + 3a²b + 3ab² + b³"
+    }
+  ]
+}

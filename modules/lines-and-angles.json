@@ -1,0 +1,86 @@
+{
+  "id": "lines-and-angles",
+  "title": "Lines, Angles, Symmetry",
+  "description": "Right angles, parallel lines, perimeter and mirror lines.",
+  "icon": "📐",
+  "level": "primary",
+  "tags": [
+    "maths",
+    "geometry",
+    "kids"
+  ],
+  "cards": [
+    {
+      "front": "What is a right angle?",
+      "back": "A square corner, a quarter of a full turn"
+    },
+    {
+      "front": "Degrees in a right angle",
+      "back": "90"
+    },
+    {
+      "front": "Degrees in a full turn",
+      "back": "360"
+    },
+    {
+      "front": "Degrees in a straight line",
+      "back": "180"
+    },
+    {
+      "front": "An angle smaller than a right angle",
+      "back": "acute"
+    },
+    {
+      "front": "An angle between a right angle and a straight line",
+      "back": "obtuse"
+    },
+    {
+      "front": "Lines on a flat page that never meet, however far they go",
+      "back": "parallel"
+    },
+    {
+      "front": "Lines that meet at a right angle",
+      "back": "perpendicular"
+    },
+    {
+      "front": "What is the perimeter of a shape?",
+      "back": "The distance all the way round it"
+    },
+    {
+      "front": "Perimeter of a square with sides of 5",
+      "back": "20"
+    },
+    {
+      "front": "Area of a rectangle 6 long and 4 wide",
+      "back": "24"
+    },
+    {
+      "front": "Perimeter of a rectangle 6 long and 4 wide",
+      "back": "20"
+    },
+    {
+      "front": "How many mirror lines does a square have?",
+      "back": "4"
+    },
+    {
+      "front": "How many mirror lines does a rectangle that is not a square have?",
+      "back": "2"
+    },
+    {
+      "front": "How many mirror lines does a circle have?",
+      "back": "Endlessly many"
+    },
+    {
+      "front": "A triangle with three equal sides",
+      "back": "equilateral"
+    },
+    {
+      "front": "A triangle with exactly two equal sides",
+      "back": "isosceles"
+    },
+    {
+      "front": "A triangle with no equal sides",
+      "back": "scalene"
+    }
+  ]
+}

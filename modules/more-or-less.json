@@ -1,0 +1,62 @@
+{
+  "id": "more-or-less",
+  "title": "More or Less?",
+  "description": "Comparing: which is more, which is bigger, what comes next.",
+  "icon": "⚖",
+  "level": "early",
+  "tags": [
+    "maths",
+    "kids",
+    "numbers"
+  ],
+  "cards": [
+    {
+      "front": "Which is more: 🍓🍓 or 🍓🍓🍓?",
+      "back": "🍓🍓🍓"
+    },
+    {
+      "front": "Which is fewer: 🐝🐝🐝🐝 or 🐝?",
+      "back": "🐝"
+    },
+    {
+      "front": "Which number is more: 2 or 5?",
+      "back": "5"
+    },
+    {
+      "front": "Which number is less: 4 or 1?",
+      "back": "1"
+    },
+    {
+      "front": "What comes after 3?",
+      "back": "4"
+    },
+    {
+      "front": "What comes before 7?",
+      "back": "6"
+    },
+    {
+      "front": "What comes between 8 and 10?",
+      "back": "9"
+    },
+    {
+      "front": "What comes after 9?",
+      "back": "10"
+    },
+    {
+      "front": "Which is bigger, an elephant or a mouse?",
+      "back": "an elephant"
+    },
+    {
+      "front": "Which is taller, a tree or a flower?",
+      "back": "a tree"
+    },
+    {
+      "front": "Which is heavier, a feather or a stone?",
+      "back": "a stone"
+    },
+    {
+      "front": "Which is longer, a pencil or a train?",
+      "back": "a train"
+    }
+  ]
+}

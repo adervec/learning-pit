@@ -1,0 +1,93 @@
+{
+  "id": "functional-analysis",
+  "title": "Functional Analysis",
+  "description": "Linear algebra in infinitely many dimensions.",
+  "icon": "‖·‖",
+  "level": "advanced",
+  "tags": [
+    "maths",
+    "analysis"
+  ],
+  "cards": [
+    {
+      "front": "What is a Banach space?",
+      "back": "A complete normed vector space"
+    },
+    {
+      "front": "What is a Hilbert space?",
+      "back": "A complete inner product space"
+    },
+    {
+      "front": "When is a linear map between normed spaces continuous?",
+      "back": "Exactly when it is bounded"
+    },
+    {
+      "front": "Which norms are equivalent on a finite-dimensional space?",
+      "back": "All of them"
+    },
+    {
+      "front": "When is the closed unit ball of a normed space compact?",
+      "back": "Exactly when the space is finite-dimensional"
+    },
+    {
+      "front": "Hahn–Banach theorem",
+      "back": "A bounded functional on a subspace extends to the whole space with the same norm"
+    },
+    {
+      "front": "Uniform boundedness principle",
+      "back": "A pointwise bounded family of bounded operators on a Banach space is uniformly bounded in norm"
+    },
+    {
+      "front": "Open mapping theorem for Banach spaces",
+      "back": "A bounded surjective linear map is open"
+    },
+    {
+      "front": "Closed graph theorem",
+      "back": "A linear map between Banach spaces with closed graph is bounded"
+    },
+    {
+      "front": "Which theorem about complete metric spaces is behind the uniform boundedness, open mapping and closed graph theorems?",
+      "back": "The Baire category theorem"
+    },
+    {
+      "front": "Riesz representation theorem for Hilbert spaces",
+      "back": "Every bounded functional is x ↦ ⟨x, y⟩ for a unique y"
+    },
+    {
+      "front": "Dual of Lᵖ for 1 < p < ∞",
+      "back": "L^q with 1/p + 1/q = 1"
+    },
+    {
+      "front": "What is a reflexive space?",
+      "back": "One where the natural map to its double dual is onto"
+    },
+    {
+      "front": "Banach–Alaoglu theorem",
+      "back": "The closed unit ball of a dual space is weak-star compact"
+    },
+    {
+      "front": "Which identity characterises norms that come from an inner product?",
+      "back": "The parallelogram law"
+    },
+    {
+      "front": "Parseval's identity for an orthonormal basis",
+      "back": "‖x‖² = Σ |⟨x, eₙ⟩|²"
+    },
+    {
+      "front": "What is a compact operator?",
+      "back": "One that sends bounded sets to sets with compact closure"
+    },
+    {
+      "front": "Spectral theorem for compact self-adjoint operators",
+      "back": "There is an orthonormal basis of eigenvectors, with eigenvalues tending to 0 if there are infinitely many nonzero ones"
+    },
+    {
+      "front": "Spectrum of a bounded operator on a nonzero complex Banach space is always",
+      "back": "nonempty and compact"
+    },
+    {
+      "front": "Weak convergence xₙ ⇀ x means",
+      "back": "f(xₙ) → f(x) for every bounded functional f"
+    }
+  ]
+}
