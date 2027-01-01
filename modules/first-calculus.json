@@ -93,6 +93,54 @@
     {
       "front": "Derivative of position with respect to time",
       "back": "velocity"
+    },
+    {
+      "front": "Derivative of 4x³ − 5x + 2",
+      "back": "12x² − 5"
+    },
+    {
+      "front": "Derivative of √x",
+      "back": "1/(2√x)"
+    },
+    {
+      "front": "Derivative of x eˣ",
+      "back": "(1 + x)eˣ"
+    },
+    {
+      "front": "Derivative of sin 3x",
+      "back": "3 cos 3x"
+    },
+    {
+      "front": "Derivative of e^(x²)",
+      "back": "2x e^(x²)"
+    },
+    {
+      "front": "Slope of y = x² at x = 3",
+      "back": "6"
+    },
+    {
+      "front": "Tangent line to y = x² at (1, 1)",
+      "back": "y = 2x − 1"
+    },
+    {
+      "front": "Which values of x make the derivative of x³ − 3x zero?",
+      "back": "x = 1 and x = −1"
+    },
+    {
+      "front": "∫ (6x² + 2) dx",
+      "back": "2x³ + 2x + C"
+    },
+    {
+      "front": "∫ sin x dx",
+      "back": "−cos x + C"
+    },
+    {
+      "front": "∫ from 1 to 3 of 2x dx",
+      "back": "8"
+    },
+    {
+      "front": "Derivative of velocity with respect to time",
+      "back": "Acceleration"
     }
   ]
 }

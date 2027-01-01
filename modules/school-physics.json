@@ -117,6 +117,54 @@
     {
       "front": "Light bends going from air into glass. What is that called?",
       "back": "Refraction"
+    },
+    {
+      "front": "A car goes from 0 to 20 m/s in 5 s. What is its acceleration?",
+      "back": "4 m/s²"
+    },
+    {
+      "front": "What net force gives a 3 kg mass an acceleration of 2 m/s²?",
+      "back": "6 N"
+    },
+    {
+      "front": "How many joules of kinetic energy has 2 kg moving at 3 m/s?",
+      "back": "9 J"
+    },
+    {
+      "front": "Weight of a 10 kg mass on Earth, taking g = 9.8 N/kg",
+      "back": "98 N"
+    },
+    {
+      "front": "Two 6 Ω resistors in parallel",
+      "back": "3 Ω"
+    },
+    {
+      "front": "A 1,000 kg car moves at 15 m/s. What is the value of its momentum?",
+      "back": "15,000 kg m/s"
+    },
+    {
+      "front": "A machine takes in 200 J and gives 50 J of useful work. What is its efficiency?",
+      "back": "25%"
+    },
+    {
+      "front": "Extension of a spring under a force, by Hooke's law",
+      "back": "Proportional to the force, up to a limit"
+    },
+    {
+      "front": "What does the area under a speed–time graph show?",
+      "back": "The distance travelled"
+    },
+    {
+      "front": "A skydiver falls at a steady speed. How do drag and weight compare?",
+      "back": "They are equal"
+    },
+    {
+      "front": "A sample has a half-life of 4 days. What share is left after 12 days?",
+      "back": "One eighth"
+    },
+    {
+      "front": "What is an alpha particle made of?",
+      "back": "Two protons and two neutrons"
     }
   ]
 }

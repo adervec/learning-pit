@@ -92,6 +92,54 @@
     {
       "front": "Bandwidth–delay product measures",
       "back": "how much data can be in flight"
+    },
+    {
+      "front": "Subnet mask of a /24 network",
+      "back": "255.255.255.0"
+    },
+    {
+      "front": "How many addresses are in a /26 IPv4 block?",
+      "back": "64"
+    },
+    {
+      "front": "Is 192.168.1.10 a public or a private address?",
+      "back": "Private"
+    },
+    {
+      "front": "What is 127.0.0.1?",
+      "back": "The machine itself (localhost)"
+    },
+    {
+      "front": "Which DNS record maps a name to an IPv4 address?",
+      "back": "A"
+    },
+    {
+      "front": "Which DNS record says where a domain's mail goes?",
+      "back": "MX"
+    },
+    {
+      "front": "Why do video calls usually prefer UDP?",
+      "back": "A late packet is worse than a lost one"
+    },
+    {
+      "front": "What does TCP do when an acknowledgement does not arrive in time?",
+      "back": "It sends the data again"
+    },
+    {
+      "front": "Largest payload of a standard Ethernet frame",
+      "back": "1,500 bytes"
+    },
+    {
+      "front": "How many bits are in a MAC address?",
+      "back": "48"
+    },
+    {
+      "front": "How does TCP slow start grow the congestion window?",
+      "back": "It roughly doubles it every round trip"
+    },
+    {
+      "front": "What does a VLAN do?",
+      "back": "Splits one physical network into separate logical ones"
     }
   ]
 }

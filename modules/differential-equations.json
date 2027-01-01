@@ -98,6 +98,54 @@
     {
       "front": "What is d'Alembert's solution of the wave equation on a line?",
       "back": "u = F(x − ct) + G(x + ct)"
+    },
+    {
+      "front": "Solve y′ = 2xy with y(0) = 1",
+      "back": "y = e^(x²)"
+    },
+    {
+      "front": "Solve y′ = y² with y(0) = 1",
+      "back": "y = 1/(1 − x), which blows up at x = 1"
+    },
+    {
+      "front": "General solution of y″ + 4y = 0, with the numbers put in",
+      "back": "C₁ cos 2x + C₂ sin 2x"
+    },
+    {
+      "front": "General solution of y″ − 3y′ + 2y = 0, with the numbers put in",
+      "back": "C₁eˣ + C₂e²ˣ"
+    },
+    {
+      "front": "Integrating factor of y′ + (2/x)y = x for x > 0, worked out as a power of x",
+      "back": "x²"
+    },
+    {
+      "front": "A particular solution of y″ + y = 3",
+      "back": "y = 3"
+    },
+    {
+      "front": "Equilibria of y′ = y(1 − y), and which one is stable",
+      "back": "0 and 1; only 1 is stable"
+    },
+    {
+      "front": "What is the logistic equation for a population P?",
+      "back": "P′ = rP(1 − P/K)"
+    },
+    {
+      "front": "Laplace transform of sin at",
+      "back": "a/(s² + a²)"
+    },
+    {
+      "front": "Laplace transform of the constant 1",
+      "back": "1/s"
+    },
+    {
+      "front": "Which substitution makes the Bernoulli equation y′ + py = qyⁿ linear?",
+      "back": "v = y^(1 − n)"
+    },
+    {
+      "front": "One step of Euler's method for y′ = f(t, y) with step h",
+      "back": "yₙ₊₁ = yₙ + h f(tₙ, yₙ)"
     }
   ]
 }

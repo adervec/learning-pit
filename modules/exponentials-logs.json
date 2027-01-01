@@ -80,6 +80,54 @@
     {
       "front": "Inverse function of eˣ",
       "back": "ln x"
+    },
+    {
+      "front": "log₃ 81",
+      "back": "4"
+    },
+    {
+      "front": "log₂ (1/8)",
+      "back": "−3"
+    },
+    {
+      "front": "log₉ 3",
+      "back": "1/2"
+    },
+    {
+      "front": "8^(2/3)",
+      "back": "4"
+    },
+    {
+      "front": "Solve log₂ x = 5",
+      "back": "x = 32"
+    },
+    {
+      "front": "Solve 3^(x − 2) = 27",
+      "back": "x = 5"
+    },
+    {
+      "front": "Solve e^(2x) = 7",
+      "back": "x = ½ ln 7"
+    },
+    {
+      "front": "log₆ 4 + log₆ 9",
+      "back": "2"
+    },
+    {
+      "front": "Write 2 ln x + ln y as one logarithm, for x, y > 0",
+      "back": "ln(x²y)"
+    },
+    {
+      "front": "100 invested at 5% interest, added once a year, is worth what after t years?",
+      "back": "100 × 1.05ᵗ"
+    },
+    {
+      "front": "Domain of ln(x − 3)",
+      "back": "x > 3"
+    },
+    {
+      "front": "log y plotted against x is a straight line. What kind of relation is it?",
+      "back": "Exponential: y = a·bˣ"
     }
   ]
 }

@@ -84,6 +84,54 @@
     {
       "front": "Domain of √(x − 4) over the reals",
       "back": "x ≥ 4"
+    },
+    {
+      "front": "f(x) = x² − 3x. What is f(−2)?",
+      "back": "10"
+    },
+    {
+      "front": "f(x) = 3x − 1 and g(x) = x². What is g(f(2))?",
+      "back": "25"
+    },
+    {
+      "front": "Inverse of f(x) = x³ + 1",
+      "back": "∛(x − 1)"
+    },
+    {
+      "front": "Which real x are not in the domain of 1/(x² − 9)?",
+      "back": "3 and −3"
+    },
+    {
+      "front": "Range of y = x² + 2 over the reals",
+      "back": "y ≥ 2"
+    },
+    {
+      "front": "Graph of 2f(x) compared with f(x)",
+      "back": "Stretched to twice its height"
+    },
+    {
+      "front": "Horizontal asymptote of y = (3x + 1)/(x − 2)",
+      "back": "y = 3"
+    },
+    {
+      "front": "Is x³ − x even, odd or neither?",
+      "back": "Odd"
+    },
+    {
+      "front": "Slope of a line perpendicular to y = 4x + 1",
+      "back": "−1/4"
+    },
+    {
+      "front": "Equation of the line through (0, 5) parallel to y = −2x",
+      "back": "y = −2x + 5"
+    },
+    {
+      "front": "Centre and radius of (x + 1)² + (y − 3)² = 16",
+      "back": "Centre (−1, 3), radius 4"
+    },
+    {
+      "front": "A vertical line crosses a graph twice. What does that tell you?",
+      "back": "The graph does not show y as a function of x"
     }
   ]
 }

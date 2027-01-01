@@ -92,6 +92,54 @@
     {
       "front": "Which gas turns limewater cloudy?",
       "back": "Carbon dioxide"
+    },
+    {
+      "front": "Chemical symbol of gold",
+      "back": "Au"
+    },
+    {
+      "front": "Chemical symbol of potassium",
+      "back": "K"
+    },
+    {
+      "front": "Charge of an electron",
+      "back": "Negative"
+    },
+    {
+      "front": "Charge of a neutron",
+      "back": "None"
+    },
+    {
+      "front": "How many atoms are in one molecule of CO₂?",
+      "back": "Three"
+    },
+    {
+      "front": "Which method catches sand in paper while the water runs through?",
+      "back": "Filtering"
+    },
+    {
+      "front": "Salty water is left in a warm open dish. What happens to the water?",
+      "back": "It evaporates and leaves the salt behind"
+    },
+    {
+      "front": "What is the liquid that does the dissolving called?",
+      "back": "The solvent"
+    },
+    {
+      "front": "What is the solid that gets dissolved called?",
+      "back": "The solute"
+    },
+    {
+      "front": "Is melting ice a chemical or a physical change?",
+      "back": "A physical change"
+    },
+    {
+      "front": "Is burning wood a chemical or a physical change?",
+      "back": "A chemical change"
+    },
+    {
+      "front": "Roughly how much of dry air is oxygen?",
+      "back": "About 21%"
     }
   ]
 }

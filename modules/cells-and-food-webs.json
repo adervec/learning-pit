@@ -88,6 +88,54 @@
     {
       "front": "Place where a living thing makes its home",
       "back": "habitat"
+    },
+    {
+      "front": "What is the jelly where most of a cell's reactions happen?",
+      "back": "Cytoplasm"
+    },
+    {
+      "front": "What fills a plant cell's large vacuole?",
+      "back": "Cell sap"
+    },
+    {
+      "front": "Group of similar cells working together",
+      "back": "Tissue"
+    },
+    {
+      "front": "Word that pairs with prey: the hunter, not the hunted",
+      "back": "Predator"
+    },
+    {
+      "front": "Animal that is hunted and eaten",
+      "back": "Prey"
+    },
+    {
+      "front": "Grass → rabbit → fox. What happens to the rabbits at first if the foxes vanish?",
+      "back": "Their number goes up"
+    },
+    {
+      "front": "Animal that eats both plants and animals",
+      "back": "Omnivore"
+    },
+    {
+      "front": "Green substance in leaves that takes in light",
+      "back": "Chlorophyll"
+    },
+    {
+      "front": "Tiny holes in a leaf that let gases in and out",
+      "back": "Stomata"
+    },
+    {
+      "front": "All the living things in a place and their surroundings together",
+      "back": "Ecosystem"
+    },
+    {
+      "front": "Animals without a backbone",
+      "back": "Invertebrates"
+    },
+    {
+      "front": "Feature that helps a living thing survive where it lives",
+      "back": "Adaptation"
     }
   ]
 }

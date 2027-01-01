@@ -96,6 +96,54 @@
     {
       "front": "How do you prevent SQL injection?",
       "back": "Parameterised queries"
+    },
+    {
+      "front": "What does `SELECT COUNT(*) FROM t` return?",
+      "back": "The number of rows in t"
+    },
+    {
+      "front": "Which clause sorts the result of a query?",
+      "back": "ORDER BY"
+    },
+    {
+      "front": "What does `SELECT DISTINCT` do?",
+      "back": "Removes duplicate rows from the result"
+    },
+    {
+      "front": "What does `COUNT(col)` skip that `COUNT(*)` does not?",
+      "back": "Rows where col is NULL"
+    },
+    {
+      "front": "How do you model a many-to-many relation between two tables?",
+      "back": "With a third table holding a foreign key to each"
+    },
+    {
+      "front": "What is a view?",
+      "back": "A saved query that can be used like a table"
+    },
+    {
+      "front": "Which standard SQL operator keeps rows of the first query that are not in the second?",
+      "back": "EXCEPT"
+    },
+    {
+      "front": "An index on (a, b): can it serve a search on b alone well?",
+      "back": "Usually not, because it is ordered by a first"
+    },
+    {
+      "front": "What is a deadlock?",
+      "back": "Transactions waiting for each other's locks in a circle"
+    },
+    {
+      "front": "What is a non-repeatable read?",
+      "back": "Reading the same row twice and finding it changed by another transaction"
+    },
+    {
+      "front": "What does sharding do?",
+      "back": "Splits the rows of a database across several machines"
+    },
+    {
+      "front": "What does the CAP theorem force you to choose between during a network partition?",
+      "back": "Consistency and availability"
     }
   ]
 }

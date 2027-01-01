@@ -84,6 +84,54 @@
     {
       "front": "Area of a triangle with sides a, b and the angle C between them",
       "back": "½ab sin C"
+    },
+    {
+      "front": "sin(π/6)",
+      "back": "1/2"
+    },
+    {
+      "front": "tan(π/4)",
+      "back": "1"
+    },
+    {
+      "front": "sin(2π/3)",
+      "back": "√3/2"
+    },
+    {
+      "front": "cos π",
+      "back": "−1"
+    },
+    {
+      "front": "225° in radians",
+      "back": "5π/4"
+    },
+    {
+      "front": "Period of sin 3x",
+      "back": "2π/3"
+    },
+    {
+      "front": "Amplitude of y = 4 cos 2x",
+      "back": "4"
+    },
+    {
+      "front": "Cosine rule for side c, opposite angle C",
+      "back": "c² = a² + b² − 2ab cos C"
+    },
+    {
+      "front": "Sine rule for a triangle",
+      "back": "a/sin A = b/sin B = c/sin C"
+    },
+    {
+      "front": "cos 2x in terms of sin x only",
+      "back": "1 − 2sin²x"
+    },
+    {
+      "front": "tan(A + B)",
+      "back": "(tan A + tan B)/(1 − tan A tan B)"
+    },
+    {
+      "front": "Solve 2 cos x = 1 for 0 ≤ x < 2π",
+      "back": "x = π/3 or x = 5π/3"
     }
   ]
 }

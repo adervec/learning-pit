@@ -98,6 +98,54 @@
       "front": "Which rotation axis of a rigid body is unstable?",
       "back": "The one with the middle moment of inertia",
       "note": "Spin a phone or a tennis racket to see it."
+    },
+    {
+      "front": "Conditions for a rigid body to be in equilibrium",
+      "back": "Zero net force and zero net torque"
+    },
+    {
+      "front": "What is conserved in an elastic collision but not in an inelastic one?",
+      "back": "Kinetic energy"
+    },
+    {
+      "front": "Equal masses collide head-on elastically, one at rest. What happens?",
+      "back": "They swap velocities"
+    },
+    {
+      "front": "Centripetal acceleration at speed v on a circle of radius r",
+      "back": "v²/r"
+    },
+    {
+      "front": "Launch angle for the greatest range on flat ground, with no air resistance",
+      "back": "45°"
+    },
+    {
+      "front": "Speed of a satellite in a circular orbit of radius r round a mass M",
+      "back": "√(GM/r)"
+    },
+    {
+      "front": "Moment of inertia of a thin hoop about its central axis",
+      "back": "MR²"
+    },
+    {
+      "front": "Kinetic energy of a body rotating at angular speed ω",
+      "back": "½Iω²"
+    },
+    {
+      "front": "Solid sphere and hoop roll down the same slope without slipping. Which is first?",
+      "back": "The solid sphere"
+    },
+    {
+      "front": "Force on a particle whose potential energy is U(x) = ½kx²",
+      "back": "−kx"
+    },
+    {
+      "front": "Poisson bracket of q and p",
+      "back": "1"
+    },
+    {
+      "front": "Reduced mass of two bodies",
+      "back": "m₁m₂/(m₁ + m₂)"
     }
   ]
 }

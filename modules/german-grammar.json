@@ -92,6 +92,55 @@
     {
       "front": "Plural of Buch",
       "back": "Bücher"
+    },
+    {
+      "front": "Article of Buch, nominative",
+      "back": "das"
+    },
+    {
+      "front": "Ich gebe … Kind einen Apfel (definite article)",
+      "back": "dem"
+    },
+    {
+      "front": "Wir fahren mit … Zug (definite article, der Zug)",
+      "back": "dem",
+      "note": "Mit takes the dative."
+    },
+    {
+      "front": "Das Auto … Mannes (definite article)",
+      "back": "des"
+    },
+    {
+      "front": "Das ist … Hund (a dog, der Hund)",
+      "back": "ein"
+    },
+    {
+      "front": "Ich habe … Hund (a dog, der Hund)",
+      "back": "einen"
+    },
+    {
+      "front": "wir … (werden, present)",
+      "back": "werden"
+    },
+    {
+      "front": "er … (sehen, present)",
+      "back": "sieht"
+    },
+    {
+      "front": "Past participle of schreiben",
+      "back": "geschrieben"
+    },
+    {
+      "front": "Past participle of arbeiten",
+      "back": "gearbeitet"
+    },
+    {
+      "front": "Ich … morgen ins Kino gehen (wollen, present)",
+      "back": "will"
+    },
+    {
+      "front": "Gender of nouns ending in -heit or -keit",
+      "back": "Feminine"
     }
   ]
 }

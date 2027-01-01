@@ -109,6 +109,54 @@
     {
       "front": "What does a compatibilist claim about free will?",
       "back": "It can exist even if determinism is true"
+    },
+    {
+      "front": "What does Plato's allegory of the cave say most people mistake for reality?",
+      "back": "Shadows, the mere appearance of things"
+    },
+    {
+      "front": "What does Socrates say makes him wiser than others, in the Apology?",
+      "back": "He does not think he knows what he does not"
+    },
+    {
+      "front": "What is the trolley problem about?",
+      "back": "Whether it is right to cause one death to prevent several"
+    },
+    {
+      "front": "What does a deontologist judge an act by?",
+      "back": "Duties and rules, not only its results"
+    },
+    {
+      "front": "What is the problem of evil?",
+      "back": "How a good, all-powerful God could allow suffering"
+    },
+    {
+      "front": "What does Anselm's ontological argument start from?",
+      "back": "The very idea of God, as that than which nothing greater can be conceived"
+    },
+    {
+      "front": "What is Pascal's wager?",
+      "back": "Believing in God is the better bet, whatever the odds"
+    },
+    {
+      "front": "What does Descartes's dualism say about mind and body?",
+      "back": "They are two different kinds of substance"
+    },
+    {
+      "front": "What does the ship of Theseus ask?",
+      "back": "Whether a thing stays the same when all its parts are replaced"
+    },
+    {
+      "front": "What did Locke think personal identity over time depends on?",
+      "back": "Continuity of consciousness, such as memory"
+    },
+    {
+      "front": "What does Sartre mean by \"existence precedes essence\"?",
+      "back": "We exist first and make ourselves what we are by choosing"
+    },
+    {
+      "front": "What does Berkeley say it is for a thing to exist?",
+      "back": "To be perceived, or to be a mind that perceives"
     }
   ]
 }

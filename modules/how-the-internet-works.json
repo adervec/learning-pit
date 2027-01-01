@@ -84,6 +84,54 @@
     {
       "front": "What is open source software?",
       "back": "Software whose code anyone may read, use and change under its licence"
+    },
+    {
+      "front": "Which method does a browser normally use to fetch a page, GET or POST?",
+      "back": "GET"
+    },
+    {
+      "front": "What does a status code that starts with 5 mean?",
+      "back": "Something went wrong on the server"
+    },
+    {
+      "front": "What does a browser cache save?",
+      "back": "Copies of files, so they need not be downloaded again"
+    },
+    {
+      "front": "In https://example.org/map, which part is the domain?",
+      "back": "example.org"
+    },
+    {
+      "front": "What is bandwidth?",
+      "back": "How much data a connection can carry each second"
+    },
+    {
+      "front": "What is latency?",
+      "back": "The delay before data starts to arrive"
+    },
+    {
+      "front": "What carries most internet traffic between continents?",
+      "back": "Undersea fibre-optic cables"
+    },
+    {
+      "front": "How many bits are in a byte?",
+      "back": "8"
+    },
+    {
+      "front": "What does a firewall do?",
+      "back": "Blocks network traffic that breaks its rules"
+    },
+    {
+      "front": "What is malware?",
+      "back": "Software made to do harm"
+    },
+    {
+      "front": "What does end-to-end encryption mean?",
+      "back": "Only the people talking can read the messages"
+    },
+    {
+      "front": "What does a search engine's crawler do?",
+      "back": "Follows links to find pages to index"
     }
   ]
 }

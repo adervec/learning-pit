@@ -113,6 +113,54 @@
     {
       "front": "What does Green's theorem turn a line integral around a closed plane curve into?",
       "back": "A double integral over the region the curve encloses"
+    },
+    {
+      "front": "∫ x eˣ dx",
+      "back": "(x − 1)eˣ + C"
+    },
+    {
+      "front": "∫ ln x dx",
+      "back": "x ln x − x + C"
+    },
+    {
+      "front": "∫ 1/(1 + x²) dx",
+      "back": "arctan x + C"
+    },
+    {
+      "front": "∫ from 0 to ∞ of e^(−x) dx",
+      "back": "1"
+    },
+    {
+      "front": "Limit of (1 − cos x)/x² as x goes to 0",
+      "back": "1/2"
+    },
+    {
+      "front": "Limit of (1 + 3/n)ⁿ as n goes to infinity",
+      "back": "e³"
+    },
+    {
+      "front": "Derivative of arcsin x",
+      "back": "1/√(1 − x²)"
+    },
+    {
+      "front": "Derivative of xˣ for x > 0",
+      "back": "xˣ(ln x + 1)"
+    },
+    {
+      "front": "Maclaurin series of eˣ",
+      "back": "Σ xⁿ/n!, from n = 0"
+    },
+    {
+      "front": "Radius of convergence of Σ xⁿ/2ⁿ",
+      "back": "2"
+    },
+    {
+      "front": "Does the alternating harmonic series Σ (−1)ⁿ⁺¹/n converge?",
+      "back": "Yes, to ln 2, but not absolutely"
+    },
+    {
+      "front": "Volume when y = f(x) ≥ 0, from a to b, turns round the x-axis",
+      "back": "π∫ f(x)² dx from a to b"
     }
   ]
 }

@@ -72,7 +72,8 @@
       "back": "When every vertex has even degree"
     },
     {
-      "front": "How many colours are enough for any planar graph?",
+      "id": "jmqhbf",
+      "front": "What is the smallest number of colours that is enough for every planar graph?",
       "back": "Four"
     },
     {
@@ -98,6 +99,55 @@
     {
       "front": "Is the set of real numbers countable?",
       "back": "No, by Cantor's diagonal argument"
+    },
+    {
+      "front": "Ways to arrange the letters of LEVEL",
+      "back": "30",
+      "note": "5!/(2! 2!), since L and E each appear twice."
+    },
+    {
+      "front": "Ways to choose 2 people from 10",
+      "back": "45"
+    },
+    {
+      "front": "Negation of \"there is an x with P(x) and Q(x)\"",
+      "back": "For every x, P(x) fails or Q(x) fails"
+    },
+    {
+      "front": "How many functions go from a 3-element set to a 4-element set?",
+      "back": "64"
+    },
+    {
+      "front": "How many one-to-one functions go from a 3-element set to a 5-element set?",
+      "back": "60"
+    },
+    {
+      "front": "Edges in the complete graph Kₙ",
+      "back": "n(n − 1)/2"
+    },
+    {
+      "front": "Sum of row n of Pascal's triangle",
+      "back": "2ⁿ"
+    },
+    {
+      "front": "How many bit strings of length 8 have exactly three 1s?",
+      "back": "56"
+    },
+    {
+      "front": "Closed form of aₙ = 3aₙ₋₁ with a₀ = 2",
+      "back": "2·3ⁿ"
+    },
+    {
+      "front": "How many whole numbers from 1 to 100 are divisible by 2 or 5?",
+      "back": "60"
+    },
+    {
+      "front": "When does a connected graph have an Euler path that is not a circuit?",
+      "back": "When exactly two vertices have odd degree"
+    },
+    {
+      "front": "What is the smallest number of people that guarantees two share a birth month?",
+      "back": "13"
     }
   ]
 }

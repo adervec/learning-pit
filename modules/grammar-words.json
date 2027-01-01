@@ -106,6 +106,54 @@
     {
       "front": "\"The wind whispered\" is an example of",
       "back": "Personification"
+    },
+    {
+      "front": "Find the verb: \"The tired dog slept all day.\"",
+      "back": "Slept"
+    },
+    {
+      "front": "Find the adjective: \"She wore a bright scarf.\"",
+      "back": "Bright"
+    },
+    {
+      "front": "Find the adverb: \"He quietly closed the door.\"",
+      "back": "Quietly"
+    },
+    {
+      "front": "Its or it's: \"___ raining.\"",
+      "back": "It's"
+    },
+    {
+      "front": "Their, there or they're: \"___ going home.\"",
+      "back": "They're"
+    },
+    {
+      "front": "Your or you're: \"Is this ___ bag?\"",
+      "back": "Your"
+    },
+    {
+      "front": "Plural of \"child\"",
+      "back": "Children"
+    },
+    {
+      "front": "Past tense of \"bring\"",
+      "back": "Brought"
+    },
+    {
+      "front": "Comparative of \"good\"",
+      "back": "Better"
+    },
+    {
+      "front": "Superlative of \"bad\"",
+      "back": "Worst"
+    },
+    {
+      "front": "Where does the apostrophe go for toys owned by several dogs?",
+      "back": "After the s: the dogs' toys"
+    },
+    {
+      "front": "Statement, question or command: \"Shut the door.\"",
+      "back": "Command"
     }
   ]
 }

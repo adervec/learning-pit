@@ -97,6 +97,54 @@
     {
       "front": "What does `\"a,b\".split(\",\")` give?",
       "back": "['a', 'b']"
+    },
+    {
+      "front": "What does `\"pit\"[0]` give?",
+      "back": "'p'"
+    },
+    {
+      "front": "What does `\"learning\"[1:4]` give?",
+      "back": "'ear'"
+    },
+    {
+      "front": "What does `int(\"7\") + 1` give?",
+      "back": "8"
+    },
+    {
+      "front": "What happens with `\"7\" + 1`?",
+      "back": "A TypeError"
+    },
+    {
+      "front": "What does `bool([])` give?",
+      "back": "False"
+    },
+    {
+      "front": "What does `10 / 4` give?",
+      "back": "2.5"
+    },
+    {
+      "front": "What does `sorted([3, 1, 2])` give?",
+      "back": "[1, 2, 3]"
+    },
+    {
+      "front": "What does `{\"a\": 1}.get(\"b\", 0)` give?",
+      "back": "0"
+    },
+    {
+      "front": "What does `\"-\".join([\"a\", \"b\"])` give?",
+      "back": "'a-b'"
+    },
+    {
+      "front": "What does a function return when it has no `return`?",
+      "back": "None"
+    },
+    {
+      "front": "What does `f\"{2 + 3}!\"` give?",
+      "back": "'5!'"
+    },
+    {
+      "front": "After `a = [1]; b = a; b.append(2)`, what is `a`?",
+      "back": "[1, 2], because both names point to the same list"
     }
   ]
 }

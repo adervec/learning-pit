@@ -92,6 +92,54 @@
     {
       "front": "Loss of fertile dryland until little will grow, through drought or overuse",
       "back": "desertification"
+    },
+    {
+      "front": "Water soaking into the ground",
+      "back": "infiltration"
+    },
+    {
+      "front": "Area of land drained by a river and its tributaries",
+      "back": "drainage basin"
+    },
+    {
+      "front": "Waterfalls form where a river flows from hard rock onto",
+      "back": "soft rock"
+    },
+    {
+      "front": "Steep-sided hollow at the head of a glacier's valley",
+      "back": "corrie (or cirque)"
+    },
+    {
+      "front": "Sharp ridge between two corries",
+      "back": "arête"
+    },
+    {
+      "front": "Ridge of sand or shingle joined to the coast at one end, built by drift",
+      "back": "spit"
+    },
+    {
+      "front": "Waves wearing rock away by throwing stones at it",
+      "back": "abrasion"
+    },
+    {
+      "front": "Rock broken down where it stands, by weather, without being carried off",
+      "back": "weathering"
+    },
+    {
+      "front": "Winds that blow steadily towards the equator in the tropics",
+      "back": "trade winds"
+    },
+    {
+      "front": "Force caused by the Earth's turning that deflects winds",
+      "back": "Coriolis effect"
+    },
+    {
+      "front": "Contour lines drawn close together show a slope that is",
+      "back": "steep"
+    },
+    {
+      "front": "Line of 0° longitude",
+      "back": "prime meridian"
     }
   ]
 }

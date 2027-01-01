@@ -92,6 +92,54 @@
     {
       "front": "How do most exoplanets found by Kepler show themselves?",
       "back": "By dimming their star as they cross it"
+    },
+    {
+      "front": "How long does sunlight take to reach the Earth?",
+      "back": "About 8 minutes"
+    },
+    {
+      "front": "What is a parsec, in light years?",
+      "back": "About 3.26"
+    },
+    {
+      "front": "Which force holds a star together against its own pressure?",
+      "back": "Gravity"
+    },
+    {
+      "front": "What is a nebula?",
+      "back": "A cloud of gas and dust in space"
+    },
+    {
+      "front": "On which part of the Hertzsprung–Russell diagram does the Sun lie?",
+      "back": "The main sequence"
+    },
+    {
+      "front": "Which live longer, heavy stars or light ones?",
+      "back": "Light ones, because they burn their fuel slowly"
+    },
+    {
+      "front": "What will the Sun swell into after its core runs out of hydrogen?",
+      "back": "A red giant"
+    },
+    {
+      "front": "What is the boundary of a black hole called?",
+      "back": "The event horizon"
+    },
+    {
+      "front": "Why do we always see the same side of the Moon?",
+      "back": "It turns once on its axis for each orbit"
+    },
+    {
+      "front": "What causes the seasons on Earth?",
+      "back": "The tilt of its axis"
+    },
+    {
+      "front": "Where do most short-period comets, such as those from beyond Neptune, come from?",
+      "back": "The Kuiper belt and its scattered disc"
+    },
+    {
+      "front": "What is the faint glow left over from the early universe called?",
+      "back": "The cosmic microwave background"
     }
   ]
 }

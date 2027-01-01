@@ -81,6 +81,54 @@
     {
       "front": "Expand (a + b)³",
       "back": "a³ + 3a²b + 3ab² + b³"
+    },
+    {
+      "front": "Solve x² + 2x − 15 = 0",
+      "back": "x = 3 or x = −5"
+    },
+    {
+      "front": "Solve 2x² − 7x + 3 = 0",
+      "back": "x = 1/2 or x = 3"
+    },
+    {
+      "front": "What number is the discriminant of 2x² + 3x − 4?",
+      "back": "41"
+    },
+    {
+      "front": "Axis of symmetry of y = x² − 6x + 2",
+      "back": "x = 3"
+    },
+    {
+      "front": "Largest value of 7 − (x + 1)²",
+      "back": "7"
+    },
+    {
+      "front": "For which k does x² + kx + 9 = 0 have one repeated real root?",
+      "back": "k = 6 or k = −6"
+    },
+    {
+      "front": "Solve x² − 2x − 1 = 0",
+      "back": "x = 1 + √2 or x = 1 − √2"
+    },
+    {
+      "front": "Solve x² − x − 6 < 0",
+      "back": "−2 < x < 3"
+    },
+    {
+      "front": "Remainder when x³ − 2x + 5 is divided by x − 2",
+      "back": "9"
+    },
+    {
+      "front": "A quadratic has roots 4 and −1 and leading coefficient 1. What is it?",
+      "back": "x² − 3x − 4"
+    },
+    {
+      "front": "Solve x⁴ − 5x² + 4 = 0",
+      "back": "x = ±1 or x = ±2"
+    },
+    {
+      "front": "Coefficient of x² in (1 + x)⁵",
+      "back": "10"
     }
   ]
 }

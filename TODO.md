@@ -1,6 +1,8 @@
 # To do
 
 - [ ] Need much, much more content: many more bundled modules in `modules/` (197 as of 2027-01-01).
+  - [x] (2027-01-01) Deeper: 12 more cards in each of 40 school and first-year modules.
+  - [ ] Deeper: the other modules with under 25 cards, mostly 2nd year to postgraduate.
 - [x] (2026-12-26) Filter content by age range and advanced level, including in kid mode.
 - [x] (2026-12-26) More game modes: Find it on the map (with photo clues), Memory, Zoom out, Timeline.
 - [x] (2026-12-26) More public domain images: paintings, portraits, space and landmarks in `pics/`.

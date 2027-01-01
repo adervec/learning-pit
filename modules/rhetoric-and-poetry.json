@@ -97,6 +97,54 @@
     {
       "front": "Which of Aristotle's appeals works through emotion?",
       "back": "Pathos"
+    },
+    {
+      "front": "Repeating words at the end of successive clauses",
+      "back": "epistrophe"
+    },
+    {
+      "front": "\"Ask not what your country can do for you; ask what you can do for your country\" reverses its words. What is that called?",
+      "back": "chiasmus (or antimetabole)"
+    },
+    {
+      "front": "Setting two opposite ideas side by side in a balanced sentence",
+      "back": "antithesis"
+    },
+    {
+      "front": "A mild word in place of a harsh one, such as \"passed away\"",
+      "back": "euphemism"
+    },
+    {
+      "front": "A question asked for effect, not for an answer",
+      "back": "rhetorical question"
+    },
+    {
+      "front": "Repeated vowel sounds in nearby words, such as \"the rain in Spain\"",
+      "back": "assonance"
+    },
+    {
+      "front": "A sentence that runs on past the end of a line of verse",
+      "back": "enjambment"
+    },
+    {
+      "front": "A pause in the middle of a line of verse",
+      "back": "caesura"
+    },
+    {
+      "front": "One stressed and one unstressed syllable, DA-dum",
+      "back": "trochee"
+    },
+    {
+      "front": "Group of lines set apart in a poem, like a paragraph in prose",
+      "back": "stanza"
+    },
+    {
+      "front": "Rhyme scheme of a Shakespearean sonnet",
+      "back": "ABAB CDCD EFEF GG"
+    },
+    {
+      "front": "Poetry with no regular metre or rhyme",
+      "back": "free verse"
     }
   ]
 }

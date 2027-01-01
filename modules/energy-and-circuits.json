@@ -92,6 +92,54 @@
     {
       "front": "Heat carried by waves, even through empty space",
       "back": "radiation"
+    },
+    {
+      "front": "What do you call the push a battery gives to move charge round a circuit?",
+      "back": "Voltage"
+    },
+    {
+      "front": "A 12 V battery drives 2 A through a lamp. What is its resistance?",
+      "back": "6 ohms"
+    },
+    {
+      "front": "A 60 W lamp is on for 10 seconds. How much energy does it use?",
+      "back": "600 joules"
+    },
+    {
+      "front": "Energy stored in a stretched spring",
+      "back": "Elastic potential energy"
+    },
+    {
+      "front": "A force of 20 N moves a box 3 m. How much work is done?",
+      "back": "60 joules"
+    },
+    {
+      "front": "What is a material that lets electricity through easily called?",
+      "back": "A conductor"
+    },
+    {
+      "front": "What is a material that hardly lets electricity through called?",
+      "back": "An insulator"
+    },
+    {
+      "front": "What does a fuse do when the current is too big?",
+      "back": "It melts and breaks the circuit"
+    },
+    {
+      "front": "Which meter measures current, and where does it go?",
+      "back": "An ammeter, in series"
+    },
+    {
+      "front": "Which meter measures voltage, and where does it go?",
+      "back": "A voltmeter, in parallel"
+    },
+    {
+      "front": "What does adding another bulb in series do to the current?",
+      "back": "It gets smaller"
+    },
+    {
+      "front": "Which wastes less electricity, an LED or an old filament bulb?",
+      "back": "An LED"
     }
   ]
 }

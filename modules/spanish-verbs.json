@@ -92,6 +92,55 @@
     {
       "front": "me … el café (gustar)",
       "back": "gusta"
+    },
+    {
+      "front": "tú … (ser, present)",
+      "back": "eres"
+    },
+    {
+      "front": "nosotros … (estar, present)",
+      "back": "estamos"
+    },
+    {
+      "front": "yo … (ir, present)",
+      "back": "voy"
+    },
+    {
+      "front": "ella … (querer, present)",
+      "back": "quiere"
+    },
+    {
+      "front": "yo … (saber, present)",
+      "back": "sé"
+    },
+    {
+      "front": "ellos … (decir, present)",
+      "back": "dicen"
+    },
+    {
+      "front": "yo … (tener, past, once)",
+      "back": "tuve"
+    },
+    {
+      "front": "nosotros … (comer, past, once)",
+      "back": "comimos"
+    },
+    {
+      "front": "I was (used to be), with ser, in Spanish",
+      "back": "era"
+    },
+    {
+      "front": "we have seen, in Spanish",
+      "back": "hemos visto"
+    },
+    {
+      "front": "I will do, in Spanish",
+      "back": "haré"
+    },
+    {
+      "front": "si yo … rico, viajaría (ser, the -ra form)",
+      "back": "fuera",
+      "note": "Fuese is equally correct."
     }
   ]
 }

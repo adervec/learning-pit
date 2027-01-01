@@ -64,7 +64,8 @@
       "back": "2 and the primes that are 1 mod 4"
     },
     {
-      "front": "How many squares are enough to write any natural number?",
+      "id": "j7nuhr",
+      "front": "What is the smallest number of squares that is enough to write every natural number?",
       "back": "Four (Lagrange)"
     },
     {
@@ -96,6 +97,54 @@
       "front": "What does Fermat's Last Theorem say?",
       "back": "xⁿ + yⁿ = zⁿ has no positive integer solutions for n > 2",
       "note": "Andrew Wiles's proof was published in 1995."
+    },
+    {
+      "front": "gcd(84, 30)",
+      "back": "6"
+    },
+    {
+      "front": "7¹⁰⁰ mod 10",
+      "back": "1"
+    },
+    {
+      "front": "Which number from 1 to 6 is the inverse of 3 modulo 7?",
+      "back": "5"
+    },
+    {
+      "front": "2¹⁰ mod 11",
+      "back": "1"
+    },
+    {
+      "front": "φ(p²) for a prime p",
+      "back": "p² − p"
+    },
+    {
+      "front": "How many positive divisors has 72?",
+      "back": "12"
+    },
+    {
+      "front": "Smallest positive x with x ≡ 2 (mod 3) and x ≡ 3 (mod 5)",
+      "back": "8"
+    },
+    {
+      "front": "What can a square be modulo 4?",
+      "back": "0 or 1"
+    },
+    {
+      "front": "What is a primitive root modulo p?",
+      "back": "An element whose powers give every nonzero class mod p"
+    },
+    {
+      "front": "What is a perfect number?",
+      "back": "One equal to the sum of its divisors smaller than itself, such as 28"
+    },
+    {
+      "front": "What is a Mersenne prime?",
+      "back": "A prime of the form 2ᵖ − 1"
+    },
+    {
+      "front": "What does Dirichlet's theorem say about a, a + d, a + 2d, … when gcd(a, d) = 1?",
+      "back": "It contains infinitely many primes"
     }
   ]
 }

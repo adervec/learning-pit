@@ -92,6 +92,54 @@
     {
       "front": "I do not speak, in French",
       "back": "je ne parle pas"
+    },
+    {
+      "front": "tu … (avoir, present)",
+      "back": "as"
+    },
+    {
+      "front": "vous … (être, present)",
+      "back": "êtes"
+    },
+    {
+      "front": "ils … (aller, present)",
+      "back": "vont"
+    },
+    {
+      "front": "je … (vouloir, present)",
+      "back": "veux"
+    },
+    {
+      "front": "nous … (pouvoir, present)",
+      "back": "pouvons"
+    },
+    {
+      "front": "elle … (venir, present)",
+      "back": "vient"
+    },
+    {
+      "front": "Past participle of mettre",
+      "back": "mis"
+    },
+    {
+      "front": "Past participle of lire",
+      "back": "lu"
+    },
+    {
+      "front": "we ate, in French (passé composé)",
+      "back": "nous avons mangé"
+    },
+    {
+      "front": "they (men) left, in French (passé composé of partir)",
+      "back": "ils sont partis"
+    },
+    {
+      "front": "I will be, in French",
+      "back": "je serai"
+    },
+    {
+      "front": "if I had the time, I would come: si j'… le temps, je viendrais",
+      "back": "avais"
     }
   ]
 }

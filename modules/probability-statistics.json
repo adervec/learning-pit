@@ -111,6 +111,54 @@
       "front": "In linear regression, what does R² measure?",
       "back": "The share of the outcome's variance that the model accounts for",
       "note": "A high R² shows neither causation nor that the model has the right form."
+    },
+    {
+      "front": "Two fair dice: probability that the total is 7",
+      "back": "1/6"
+    },
+    {
+      "front": "Three fair coins: probability of at least one head",
+      "back": "7/8"
+    },
+    {
+      "front": "Mean of a binomial(n, p) variable",
+      "back": "np"
+    },
+    {
+      "front": "Variance of a binomial(n, p) variable",
+      "back": "np(1 − p)"
+    },
+    {
+      "front": "How do the mean and variance of a Poisson variable compare?",
+      "back": "They are equal"
+    },
+    {
+      "front": "Var(3X + 2) in terms of Var(X)",
+      "back": "9 Var(X)"
+    },
+    {
+      "front": "Mean of an exponential variable with rate λ",
+      "back": "1/λ"
+    },
+    {
+      "front": "Variance of a uniform variable on [0, 1]",
+      "back": "1/12"
+    },
+    {
+      "front": "Average number of fair die rolls until the first six",
+      "back": "6"
+    },
+    {
+      "front": "Share of a normal distribution within two standard deviations of the mean",
+      "back": "About 95%"
+    },
+    {
+      "front": "What does Markov's inequality say for X ≥ 0 and a > 0?",
+      "back": "P(X ≥ a) ≤ E[X]/a"
+    },
+    {
+      "front": "What is a Type II error?",
+      "back": "Keeping a null hypothesis that is false"
     }
   ]
 }

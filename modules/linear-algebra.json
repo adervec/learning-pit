@@ -110,6 +110,55 @@
       "front": "What does positive definite mean for a real symmetric A?",
       "back": "xᵀAx > 0 for every nonzero x",
       "note": "Equivalently, all its eigenvalues are positive."
+    },
+    {
+      "front": "Determinant of the 2 × 2 matrix with rows (3, 1) and (4, 2)",
+      "back": "2"
+    },
+    {
+      "front": "Eigenvalues of the matrix with rows (2, 1) and (1, 2)",
+      "back": "1 and 3"
+    },
+    {
+      "front": "Inverse of the matrix with rows (1, 2) and (0, 1)",
+      "back": "The matrix with rows (1, −2) and (0, 1)"
+    },
+    {
+      "front": "A is 3 × 5 with rank 3. What is the dimension of its null space?",
+      "back": "2"
+    },
+    {
+      "front": "What does swapping two rows do to the determinant?",
+      "back": "It changes its sign"
+    },
+    {
+      "front": "A is 3 × 3 and det A = 5. What is det(2A)?",
+      "back": "40",
+      "note": "Each of the three rows is doubled, so the factor is 2³."
+    },
+    {
+      "front": "What does (AB)ᵀ equal?",
+      "back": "BᵀAᵀ"
+    },
+    {
+      "front": "What does the Cayley–Hamilton theorem say?",
+      "back": "A square matrix satisfies its own characteristic equation"
+    },
+    {
+      "front": "How do row rank and column rank compare?",
+      "back": "They are always equal"
+    },
+    {
+      "front": "What eigenvalues can a projection (P² = P) have?",
+      "back": "Only 0 and 1"
+    },
+    {
+      "front": "What can be said of every eigenvalue of a nilpotent matrix?",
+      "back": "It is 0"
+    },
+    {
+      "front": "Projection of b onto the line spanned by a nonzero vector a",
+      "back": "(a·b / a·a) a"
     }
   ]
 }

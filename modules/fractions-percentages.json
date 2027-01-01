@@ -106,6 +106,55 @@
     {
       "front": "Share 20 in the ratio 2 : 3",
       "back": "8 and 12"
+    },
+    {
+      "front": "Simplify 42/60",
+      "back": "7/10"
+    },
+    {
+      "front": "5/6 − 1/4",
+      "back": "7/12"
+    },
+    {
+      "front": "2 1/2 + 1 3/4",
+      "back": "4 1/4"
+    },
+    {
+      "front": "4/9 × 3/8",
+      "back": "1/6"
+    },
+    {
+      "front": "5 ÷ 1/3",
+      "back": "15"
+    },
+    {
+      "front": "0.045 as a percentage",
+      "back": "4.5%"
+    },
+    {
+      "front": "120% of 45",
+      "back": "54"
+    },
+    {
+      "front": "What is 3/8 of 64?",
+      "back": "24"
+    },
+    {
+      "front": "A price rises from 50 to 70. What is the percentage increase?",
+      "back": "40%"
+    },
+    {
+      "front": "After a 20% discount a bag costs 48. What did it cost before?",
+      "back": "60",
+      "note": "48 is 80% of the old price, so divide by 0.8."
+    },
+    {
+      "front": "Simplify the ratio 18 : 42",
+      "back": "3 : 7"
+    },
+    {
+      "front": "100 grows by 10% a year. What is it after two years?",
+      "back": "121"
     }
   ]
 }

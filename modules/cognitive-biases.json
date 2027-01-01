@@ -51,13 +51,15 @@
       "note": "Abraham Wald's answer: armour the places the returning bombers were *not* hit."
     },
     {
-      "front": "Assuming other people share your knowledge, tastes or beliefs more than they do",
+      "id": "fevd17",
+      "front": "Assuming that more people share your opinions and habits than really do",
       "back": "False consensus effect"
     },
     {
-      "front": "Explaining someone else's behaviour by their character and your own by your circumstances",
+      "id": "1u508lm",
+      "front": "Explaining what someone else did by their character, and overlooking the situation they were in",
       "back": "Fundamental attribution error",
-      "note": "They are late because they are careless; you are late because the traffic was bad."
+      "note": "You decide they are late because they are careless, and never think of the traffic."
     },
     {
       "front": "Being far more confident in your judgement than your accuracy justifies",
@@ -104,18 +106,68 @@
       "hint": "Pattern where there is none"
     },
     {
-      "front": "Wanting something more because it is scarce, or because it was hard to get",
+      "id": "1ukbisv",
+      "front": "Wanting something more because there is little of it, or little time left to get it",
       "back": "Scarcity effect"
     },
     {
-      "front": "Judging a group by the most extreme members you happened to notice",
+      "id": "1kwofs6",
+      "front": "Judging how likely something is from the case in front of you, and forgetting how common it is in general",
       "back": "Base rate neglect",
-      "hint": "Forgetting how common the thing actually is",
+      "hint": "Think of a positive result for a very rare disease",
       "note": "The classic case: a test that is 99% accurate for a disease one person in ten thousand has still gives mostly false positives."
     },
     {
       "front": "Deciding what is true by what most people around you seem to think",
       "back": "Bandwagon effect"
+    },
+    {
+      "front": "A choice looks better or worse depending on how the same facts are worded",
+      "back": "Framing effect"
+    },
+    {
+      "front": "Believing that after five heads a fair coin is due a tail",
+      "back": "Gambler's fallacy"
+    },
+    {
+      "front": "Underestimating how long your own task will take, even when past ones ran late",
+      "back": "Planning fallacy"
+    },
+    {
+      "front": "Valuing something more just because you own it",
+      "back": "Endowment effect"
+    },
+    {
+      "front": "Taking credit for success and blaming luck for failure",
+      "back": "Self-serving bias"
+    },
+    {
+      "front": "Liking something more simply because you have met it often",
+      "back": "Mere exposure effect"
+    },
+    {
+      "front": "Thinking other people notice you far more than they do",
+      "back": "Spotlight effect"
+    },
+    {
+      "front": "Favouring people from your own group",
+      "back": "In-group bias"
+    },
+    {
+      "front": "Trusting a claim more because someone in charge said it",
+      "back": "Authority bias"
+    },
+    {
+      "front": "Noticing something everywhere just after you first learn about it",
+      "back": "Frequency illusion"
+    },
+    {
+      "front": "Remembering the first items on a list better than the middle ones",
+      "back": "Primacy effect"
+    },
+    {
+      "front": "Each person is less likely to help when many others are watching",
+      "back": "Bystander effect"
     }
   ]
 }

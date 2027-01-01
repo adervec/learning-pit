@@ -96,6 +96,54 @@
     {
       "front": "Which relation gives the slope of a phase boundary?",
       "back": "Clausius–Clapeyron: dP/dT = L/(TΔV)"
+    },
+    {
+      "front": "Ideal gas law",
+      "back": "PV = nRT"
+    },
+    {
+      "front": "Most work an engine can get from 1,000 J of heat taken in at 600 K, rejecting heat at 300 K",
+      "back": "500 J"
+    },
+    {
+      "front": "An ideal gas expands isothermally. Does its internal energy rise, fall or stay the same?",
+      "back": "It stays the same"
+    },
+    {
+      "front": "Molar heat capacity at constant volume of a monatomic ideal gas",
+      "back": "(3/2)R"
+    },
+    {
+      "front": "Definition of enthalpy",
+      "back": "H = U + PV"
+    },
+    {
+      "front": "Work done by a gas expanding from V₁ to V₂ at constant pressure P",
+      "back": "P(V₂ − V₁)"
+    },
+    {
+      "front": "Entropy change when 6,000 J of heat slowly melts ice at 273 K",
+      "back": "About 22 J/K"
+    },
+    {
+      "front": "n moles of ideal gas expand freely into a vacuum to twice the volume. Entropy change?",
+      "back": "nR ln 2"
+    },
+    {
+      "front": "Best possible coefficient of performance of a fridge between T_c and T_h",
+      "back": "T_c/(T_h − T_c)"
+    },
+    {
+      "front": "Sign of ΔG for a process that runs by itself at constant T and P",
+      "back": "Negative"
+    },
+    {
+      "front": "Ratio γ = C_p/C_v for a monatomic ideal gas",
+      "back": "5/3"
+    },
+    {
+      "front": "Maxwell relation from dF = −S dT − P dV",
+      "back": "(∂S/∂V) at constant T = (∂P/∂T) at constant V"
     }
   ]
 }

@@ -113,6 +113,54 @@
     {
       "front": "What did Turing prove about the halting problem?",
       "back": "No algorithm decides it for every program and input"
+    },
+    {
+      "front": "About how many steps does binary search need for a million sorted items?",
+      "back": "20"
+    },
+    {
+      "front": "Solution of T(n) = T(n/2) + O(1)",
+      "back": "O(log n)"
+    },
+    {
+      "front": "Solution of T(n) = T(n − 1) + O(n)",
+      "back": "O(n²)"
+    },
+    {
+      "front": "What is a stable sort?",
+      "back": "One that keeps equal items in their original order"
+    },
+    {
+      "front": "Is heapsort stable?",
+      "back": "No"
+    },
+    {
+      "front": "Which data structure does depth-first search use, openly or through recursion?",
+      "back": "A stack"
+    },
+    {
+      "front": "Time of Floyd–Warshall for all shortest paths on n vertices",
+      "back": "O(n³)"
+    },
+    {
+      "front": "Time to find the smallest item in a min-heap, without removing it",
+      "back": "O(1)"
+    },
+    {
+      "front": "Average time of quickselect for the k-th smallest item",
+      "back": "O(n)"
+    },
+    {
+      "front": "What does union–find with path compression and union by rank cost per operation, amortised?",
+      "back": "Nearly constant: O(α(n))"
+    },
+    {
+      "front": "Time of the standard dynamic program for edit distance between lengths m and n",
+      "back": "O(mn)"
+    },
+    {
+      "front": "Time of breadth-first search on a graph with V vertices and E edges, stored as adjacency lists",
+      "back": "O(V + E)"
     }
   ]
 }

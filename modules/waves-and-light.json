@@ -88,6 +88,54 @@
     {
       "front": "Energy of a photon of frequency f",
       "back": "E = hf"
+    },
+    {
+      "front": "A wave has frequency 5 Hz and wavelength 2 m. What is its speed?",
+      "back": "10 m/s"
+    },
+    {
+      "front": "Period of a 50 Hz wave",
+      "back": "0.02 s"
+    },
+    {
+      "front": "Angle of reflection compared with the angle of incidence",
+      "back": "They are equal"
+    },
+    {
+      "front": "Two waves cancelling each other out",
+      "back": "Destructive interference"
+    },
+    {
+      "front": "Which colour of light does glass bend most, red or violet?",
+      "back": "Violet"
+    },
+    {
+      "front": "What does the amplitude of a sound wave decide?",
+      "back": "How loud it is"
+    },
+    {
+      "front": "Can sound travel through a vacuum?",
+      "back": "No"
+    },
+    {
+      "front": "What does a polarising filter do to light?",
+      "back": "Lets through only the vibrations in one direction"
+    },
+    {
+      "front": "Path difference for the first bright fringe beside the centre, in Young's double slit",
+      "back": "One wavelength"
+    },
+    {
+      "front": "Lens that brings parallel rays together at a point",
+      "back": "Converging lens"
+    },
+    {
+      "front": "Glass has a refractive index of 1.5. How fast does light travel in it?",
+      "back": "2 × 10⁸ m/s"
+    },
+    {
+      "front": "Infrared, X-rays, ultraviolet: which has the longest wavelength?",
+      "back": "Infrared"
     }
   ]
 }

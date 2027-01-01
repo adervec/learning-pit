@@ -106,6 +106,54 @@
     {
       "front": "In a plane electromagnetic wave in a vacuum, how are E, B and the direction of travel arranged?",
       "back": "Mutually perpendicular, with E and B in phase"
+    },
+    {
+      "front": "Coulomb's law for the force between two charges",
+      "back": "q₁q₂/(4πε₀r²)"
+    },
+    {
+      "front": "Magnetic field at distance r from a long straight wire carrying I",
+      "back": "μ₀I/(2πr)"
+    },
+    {
+      "front": "Field inside a long solenoid with n turns per metre carrying I",
+      "back": "μ₀nI"
+    },
+    {
+      "front": "Force on a length L of wire carrying I at right angles to a field B",
+      "back": "BIL"
+    },
+    {
+      "front": "Capacitance of parallel plates of area A, a distance d apart in a vacuum",
+      "back": "ε₀A/d"
+    },
+    {
+      "front": "Energy stored in an inductor",
+      "back": "½LI²"
+    },
+    {
+      "front": "Two capacitors C₁ and C₂ in series: total capacitance",
+      "back": "C₁C₂/(C₁ + C₂)"
+    },
+    {
+      "front": "Energy per unit volume of an electric field in a vacuum",
+      "back": "½ε₀E²"
+    },
+    {
+      "front": "What does Kirchhoff's junction rule follow from?",
+      "back": "Conservation of charge"
+    },
+    {
+      "front": "Field outside a uniformly charged sphere",
+      "back": "The same as if all the charge sat at its centre"
+    },
+    {
+      "front": "An ideal transformer has ten times more turns on the secondary. What happens to the current?",
+      "back": "It is ten times smaller there"
+    },
+    {
+      "front": "Electric field amplitude of a plane wave in a vacuum whose magnetic amplitude is B",
+      "back": "cB"
     }
   ]
 }

@@ -106,6 +106,54 @@
     {
       "front": "What directs Cas9 to its target?",
       "back": "A guide RNA matching the DNA, next to a PAM"
+    },
+    {
+      "front": "Genotype ratio of Aa × Aa",
+      "back": "1:2:1"
+    },
+    {
+      "front": "Two carriers of a recessive disease have a healthy child. How likely is the child to be a carrier?",
+      "back": "2 in 3"
+    },
+    {
+      "front": "Why are X-linked recessive conditions more common in men?",
+      "back": "They have only one X, so one copy is enough"
+    },
+    {
+      "front": "A colour-blind father and a mother with no such allele: which children carry it?",
+      "back": "All the daughters and none of the sons"
+    },
+    {
+      "front": "What is pleiotropy?",
+      "back": "One gene affecting several traits"
+    },
+    {
+      "front": "What is a polygenic trait?",
+      "back": "One shaped by many genes, such as height"
+    },
+    {
+      "front": "An allele has frequency 0.3 in Hardy–Weinberg equilibrium. What share are homozygous for it?",
+      "back": "9%"
+    },
+    {
+      "front": "Highest recombination frequency normally seen between two genes",
+      "back": "50%"
+    },
+    {
+      "front": "Parents with blood groups AB and O: which groups can their children have?",
+      "back": "A or B"
+    },
+    {
+      "front": "What is a silent mutation?",
+      "back": "One that changes the DNA but not the amino acid"
+    },
+    {
+      "front": "What does penetrance measure?",
+      "back": "The share of people with a genotype who show the trait"
+    },
+    {
+      "front": "What is heritability?",
+      "back": "The share of a trait's variation in a population that is due to genetic differences"
     }
   ]
 }
