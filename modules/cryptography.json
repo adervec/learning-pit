@@ -1,0 +1,102 @@
+{
+  "id": "cryptography",
+  "title": "Cryptography",
+  "description": "Secrets, signatures and the problems they rest on.",
+  "icon": "🔐",
+  "level": "advanced",
+  "tags": [
+    "computing",
+    "maths",
+    "security"
+  ],
+  "cards": [
+    {
+      "front": "Kerckhoffs's principle",
+      "back": "Security must rest on the key, not on hiding the method"
+    },
+    {
+      "front": "Cipher with perfect secrecy",
+      "back": "The one-time pad"
+    },
+    {
+      "front": "Three rules for a one-time pad key",
+      "back": "Truly random, as long as the message, and never reused"
+    },
+    {
+      "front": "Block size of AES",
+      "back": "128 bits"
+    },
+    {
+      "front": "Why is ECB mode unsafe?",
+      "back": "Equal blocks encrypt to equal blocks, so patterns show"
+    },
+    {
+      "front": "What must never repeat under one key in CTR or GCM mode?",
+      "back": "The nonce"
+    },
+    {
+      "front": "Diffie–Hellman lets two parties do what?",
+      "back": "Agree on a shared secret over a public channel"
+    },
+    {
+      "front": "Problem that classic Diffie–Hellman rests on",
+      "back": "Discrete logarithms"
+    },
+    {
+      "front": "Problem that RSA rests on",
+      "back": "Factoring large numbers"
+    },
+    {
+      "front": "RSA encryption of m with public key (n, e)",
+      "back": "mᵉ mod n"
+    },
+    {
+      "front": "Why is textbook RSA without padding insecure?",
+      "back": "It is deterministic and malleable"
+    },
+    {
+      "front": "Three properties wanted of a cryptographic hash",
+      "back": "Preimage, second-preimage and collision resistance"
+    },
+    {
+      "front": "Work to find a collision in an n-bit hash by the birthday bound",
+      "back": "About 2^(n/2)"
+    },
+    {
+      "front": "What does a MAC provide?",
+      "back": "Integrity and authenticity with a shared key"
+    },
+    {
+      "front": "What does a digital signature provide that a MAC does not?",
+      "back": "Anyone can check it, and the signer cannot credibly deny it"
+    },
+    {
+      "front": "What does AEAD combine?",
+      "back": "Encryption and authentication, with extra data authenticated in the clear"
+    },
+    {
+      "front": "Why are passwords stored with a slow, salted hash?",
+      "back": "To make guessing costly and precomputed tables useless"
+    },
+    {
+      "front": "What does forward secrecy protect?",
+      "back": "Past sessions, even if the long-term key leaks later"
+    },
+    {
+      "front": "Which quantum algorithm breaks RSA and elliptic curves?",
+      "back": "Shor's"
+    },
+    {
+      "front": "Effect of Grover's algorithm on a k-bit key search",
+      "back": "About 2^(k/2) steps"
+    },
+    {
+      "front": "What does a zero-knowledge proof reveal?",
+      "back": "Only that the statement is true"
+    },
+    {
+      "front": "What does IND-CPA security mean, loosely?",
+      "back": "Encryptions of two chosen messages cannot be told apart"
+    }
+  ]
+}

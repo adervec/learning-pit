@@ -1,0 +1,77 @@
+{
+  "id": "inside-a-computer",
+  "title": "Inside a Computer",
+  "description": "The parts, and what each one is for.",
+  "icon": "🖥",
+  "level": "primary",
+  "tags": [
+    "computing",
+    "kids"
+  ],
+  "cards": [
+    {
+      "front": "Part that does the thinking in a computer",
+      "back": "processor"
+    },
+    {
+      "front": "Part you type on",
+      "back": "keyboard"
+    },
+    {
+      "front": "Part you look at",
+      "back": "screen"
+    },
+    {
+      "front": "Where are your files kept when the computer is off?",
+      "back": "In storage"
+    },
+    {
+      "front": "What does a computer forget when it is switched off?",
+      "back": "What was in its working memory (RAM)"
+    },
+    {
+      "front": "What is a program?",
+      "back": "A list of instructions for a computer"
+    },
+    {
+      "front": "What is an input?",
+      "back": "Something you give to a computer"
+    },
+    {
+      "front": "What is an output?",
+      "back": "Something a computer gives back"
+    },
+    {
+      "front": "Is a microphone for input or output?",
+      "back": "Input"
+    },
+    {
+      "front": "Is a loudspeaker for input or output?",
+      "back": "Output"
+    },
+    {
+      "front": "Which two digits does a computer use inside?",
+      "back": "0 and 1"
+    },
+    {
+      "front": "What do we call a mistake in a program?",
+      "back": "a bug"
+    },
+    {
+      "front": "What is debugging?",
+      "back": "Finding and fixing mistakes in a program"
+    },
+    {
+      "front": "What should you never share online with strangers?",
+      "back": "Your passwords and where you live"
+    },
+    {
+      "front": "What makes a strong password?",
+      "back": "It is long and hard to guess"
+    },
+    {
+      "front": "What should you do if something online upsets you?",
+      "back": "Tell a grown-up you trust"
+    }
+  ]
+}

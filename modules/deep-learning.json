@@ -1,0 +1,101 @@
+{
+  "id": "deep-learning",
+  "title": "Deep Learning",
+  "description": "How networks are built, trained and kept from memorising.",
+  "icon": "🧠",
+  "level": "advanced",
+  "tags": [
+    "computing",
+    "ai"
+  ],
+  "cards": [
+    {
+      "front": "What does backpropagation compute?",
+      "back": "Gradients of the loss with respect to every weight"
+    },
+    {
+      "front": "Which rule of calculus is backpropagation?",
+      "back": "The chain rule"
+    },
+    {
+      "front": "Why are nonlinear activations needed?",
+      "back": "Without them any stack of layers is one linear map"
+    },
+    {
+      "front": "ReLU(x)",
+      "back": "max(0, x)"
+    },
+    {
+      "front": "What does softmax output?",
+      "back": "Positive numbers that add up to 1"
+    },
+    {
+      "front": "Usual loss for classification",
+      "back": "Cross-entropy"
+    },
+    {
+      "front": "What does dropout do in training?",
+      "back": "Zeroes random activations"
+    },
+    {
+      "front": "What problem do residual connections ease?",
+      "back": "Vanishing gradients in very deep networks"
+    },
+    {
+      "front": "What does a convolution layer share across positions?",
+      "back": "Its weights"
+    },
+    {
+      "front": "What does batch normalisation normalise?",
+      "back": "Activations, using the statistics of each batch"
+    },
+    {
+      "front": "Scaled dot-product attention",
+      "back": "softmax(QKᵀ/√d)V"
+    },
+    {
+      "front": "What happens to the softmax if large dot products are not scaled down?",
+      "back": "It saturates, and its gradients become tiny"
+    },
+    {
+      "front": "Why do transformers need positional information?",
+      "back": "Attention alone ignores order"
+    },
+    {
+      "front": "What does a causal mask prevent?",
+      "back": "A token attending to later tokens"
+    },
+    {
+      "front": "Cost of full self-attention in sequence length n",
+      "back": "O(n²)"
+    },
+    {
+      "front": "What does weight decay do?",
+      "back": "Pulls weights towards zero"
+    },
+    {
+      "front": "What does Adam add to plain gradient descent?",
+      "back": "Momentum and a step size for each parameter"
+    },
+    {
+      "front": "What is fine-tuning?",
+      "back": "Training a pretrained model further on a narrower task"
+    },
+    {
+      "front": "Two networks in a GAN",
+      "back": "Generator and discriminator"
+    },
+    {
+      "front": "What does a diffusion model learn to do?",
+      "back": "Remove noise step by step"
+    },
+    {
+      "front": "What does a variational autoencoder maximise?",
+      "back": "The evidence lower bound"
+    },
+    {
+      "front": "What does the universal approximation theorem promise?",
+      "back": "A wide enough network with a suitable nonlinear activation can approximate any continuous function on a compact set"
+    }
+  ]
+}

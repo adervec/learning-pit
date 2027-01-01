@@ -1,0 +1,97 @@
+{
+  "id": "atoms-and-mixtures",
+  "title": "Atoms and Mixtures",
+  "description": "Elements, compounds and the evidence of a reaction.",
+  "icon": "⚛",
+  "level": "middle",
+  "tags": [
+    "science",
+    "chemistry"
+  ],
+  "cards": [
+    {
+      "front": "Smallest part of an element that is still that element",
+      "back": "atom"
+    },
+    {
+      "front": "Particle made of two or more atoms joined together",
+      "back": "molecule"
+    },
+    {
+      "front": "Substance made of only one kind of atom",
+      "back": "element"
+    },
+    {
+      "front": "Substance of different elements chemically joined",
+      "back": "compound"
+    },
+    {
+      "front": "Different substances together but not joined",
+      "back": "mixture"
+    },
+    {
+      "front": "Three particles that make up most atoms",
+      "back": "protons, neutrons and electrons"
+    },
+    {
+      "front": "Which two particles are in the nucleus?",
+      "back": "Protons and neutrons"
+    },
+    {
+      "front": "What decides which element an atom is?",
+      "back": "Its number of protons"
+    },
+    {
+      "front": "Chemical symbol of iron",
+      "back": "Fe"
+    },
+    {
+      "front": "Chemical symbol of sodium",
+      "back": "Na"
+    },
+    {
+      "front": "Chemical name of table salt",
+      "back": "Sodium chloride"
+    },
+    {
+      "front": "What does H₂O tell you?",
+      "back": "Two hydrogen atoms and one oxygen atom in each molecule"
+    },
+    {
+      "front": "pH of pure water at 25 °C",
+      "back": "7"
+    },
+    {
+      "front": "Is lemon juice an acid or an alkali?",
+      "back": "An acid"
+    },
+    {
+      "front": "Acid and alkali together make",
+      "back": "a salt and water"
+    },
+    {
+      "front": "Common name of the reddish-brown substance that forms on iron in air and water",
+      "back": "Rust"
+    },
+    {
+      "front": "Which method separates the colours in ink?",
+      "back": "Chromatography"
+    },
+    {
+      "front": "Which method separates liquids with different boiling points?",
+      "back": "Distillation"
+    },
+    {
+      "front": "Which gas is about 78% of dry air?",
+      "back": "Nitrogen"
+    },
+    {
+      "front": "Which gas makes a glowing splint relight?",
+      "back": "Oxygen"
+    },
+    {
+      "front": "Which gas turns limewater cloudy?",
+      "back": "Carbon dioxide"
+    }
+  ]
+}

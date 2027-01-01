@@ -1,0 +1,93 @@
+{
+  "id": "fluid-dynamics",
+  "title": "Fluid Dynamics",
+  "description": "Flow, viscosity and turbulence.",
+  "icon": "🌊",
+  "level": "advanced",
+  "tags": [
+    "physics",
+    "science"
+  ],
+  "cards": [
+    {
+      "front": "Continuity equation for an incompressible fluid",
+      "back": "∇ · u = 0"
+    },
+    {
+      "front": "Navier–Stokes equation, incompressible, per unit volume",
+      "back": "ρ(∂u/∂t + u · ∇u) = −∇p + μ∇²u + f"
+    },
+    {
+      "front": "Which term makes the Navier–Stokes equations nonlinear?",
+      "back": "u · ∇u, the advection term"
+    },
+    {
+      "front": "Navier–Stokes with zero viscosity is",
+      "back": "the Euler equations"
+    },
+    {
+      "front": "Reynolds number",
+      "back": "ρUL/μ, the ratio of inertial to viscous forces"
+    },
+    {
+      "front": "Flow at very low Reynolds number",
+      "back": "Stokes (creeping) flow"
+    },
+    {
+      "front": "Bernoulli's equation along a streamline, steady inviscid incompressible flow",
+      "back": "p + ½ρu² + ρgz = constant"
+    },
+    {
+      "front": "Boundary condition of a viscous fluid at a solid wall",
+      "back": "No slip"
+    },
+    {
+      "front": "Flow rate in a pipe of radius R under Poiseuille flow varies as",
+      "back": "R⁴"
+    },
+    {
+      "front": "Stokes drag on a sphere",
+      "back": "6πμRU"
+    },
+    {
+      "front": "Vorticity",
+      "back": "ω = ∇ × u"
+    },
+    {
+      "front": "Kelvin's circulation theorem",
+      "back": "Circulation round a material loop is constant in inviscid barotropic flow with conservative body forces"
+    },
+    {
+      "front": "What is a boundary layer?",
+      "back": "The thin region near a wall where viscosity matters"
+    },
+    {
+      "front": "Kutta–Joukowski lift per unit span",
+      "back": "ρUΓ, density times speed times circulation"
+    },
+    {
+      "front": "d'Alembert's paradox",
+      "back": "Steady ideal potential flow past a body gives no drag"
+    },
+    {
+      "front": "Kolmogorov's energy spectrum in the inertial range",
+      "back": "E(k) ∝ k^(−5/3)"
+    },
+    {
+      "front": "Mach number",
+      "back": "Flow speed divided by the speed of sound"
+    },
+    {
+      "front": "Instability of two layers sliding past each other",
+      "back": "Kelvin–Helmholtz"
+    },
+    {
+      "front": "Instability of heavy fluid on top of light fluid",
+      "back": "Rayleigh–Taylor"
+    },
+    {
+      "front": "Instability that sets in when a layer is heated from below",
+      "back": "Rayleigh–Bénard convection"
+    }
+  ]
+}

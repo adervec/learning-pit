@@ -1,0 +1,93 @@
+{
+  "id": "economics-first-course",
+  "title": "Economics: First Course",
+  "description": "Markets, scarcity and what governments do.",
+  "icon": "📊",
+  "level": "secondary",
+  "tags": [
+    "economics",
+    "social science"
+  ],
+  "cards": [
+    {
+      "front": "Basic problem that economics studies",
+      "back": "Scarcity: unlimited wants, limited resources"
+    },
+    {
+      "front": "Law of demand",
+      "back": "When price rises, people buy less, other things equal"
+    },
+    {
+      "front": "Law of supply",
+      "back": "When price rises, producers offer more, other things equal"
+    },
+    {
+      "front": "Price at which quantity supplied equals quantity demanded",
+      "back": "equilibrium price"
+    },
+    {
+      "front": "A maximum price below equilibrium leads to",
+      "back": "a shortage"
+    },
+    {
+      "front": "A minimum price above equilibrium leads to",
+      "back": "a surplus"
+    },
+    {
+      "front": "Goods bought together, such as printers and ink",
+      "back": "complements"
+    },
+    {
+      "front": "Goods used instead of each other, such as tea and coffee",
+      "back": "substitutes"
+    },
+    {
+      "front": "Market with a single seller",
+      "back": "monopoly"
+    },
+    {
+      "front": "Market with a few large sellers",
+      "back": "oligopoly"
+    },
+    {
+      "front": "Total value of final goods and services made in a country in a year",
+      "back": "GDP"
+    },
+    {
+      "front": "Two quarters running of falling GDP is often called",
+      "back": "a recession"
+    },
+    {
+      "front": "Who sets the main interest rate in most countries?",
+      "back": "The central bank"
+    },
+    {
+      "front": "Cost borne by people outside a deal, such as pollution",
+      "back": "negative externality"
+    },
+    {
+      "front": "Good that no one can be kept from using and that is not used up",
+      "back": "public good"
+    },
+    {
+      "front": "Tax on goods brought into a country",
+      "back": "tariff"
+    },
+    {
+      "front": "Comparative advantage means producing at a lower",
+      "back": "opportunity cost"
+    },
+    {
+      "front": "Tax that takes a larger share from higher incomes",
+      "back": "progressive tax"
+    },
+    {
+      "front": "Spending and tax decisions of a government",
+      "back": "fiscal policy"
+    },
+    {
+      "front": "Elastic demand means buyers respond to price",
+      "back": "strongly"
+    }
+  ]
+}

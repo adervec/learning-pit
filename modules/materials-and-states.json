@@ -1,0 +1,82 @@
+{
+  "id": "materials-and-states",
+  "title": "Solids, Liquids and Gases",
+  "description": "What things are made of and how they change.",
+  "icon": "🧊",
+  "level": "primary",
+  "tags": [
+    "science",
+    "kids",
+    "chemistry"
+  ],
+  "cards": [
+    {
+      "front": "Which state keeps its own shape?",
+      "back": "solid"
+    },
+    {
+      "front": "Which state takes the shape of its cup but keeps the same amount?",
+      "back": "liquid"
+    },
+    {
+      "front": "Which state spreads out to fill any room?",
+      "back": "gas"
+    },
+    {
+      "front": "Solid turning into liquid",
+      "back": "melting"
+    },
+    {
+      "front": "Liquid turning into solid",
+      "back": "freezing"
+    },
+    {
+      "front": "Liquid turning into gas",
+      "back": "evaporating"
+    },
+    {
+      "front": "Gas turning into liquid",
+      "back": "condensing"
+    },
+    {
+      "front": "At what temperature does pure water freeze, at sea level?",
+      "back": "0 °C"
+    },
+    {
+      "front": "At what temperature does pure water boil, at sea level?",
+      "back": "100 °C"
+    },
+    {
+      "front": "Is burning wood a change you can undo?",
+      "back": "No, new materials are made"
+    },
+    {
+      "front": "Is melting chocolate a change you can undo?",
+      "back": "Yes, cool it and it sets again"
+    },
+    {
+      "front": "What is glass mostly made from?",
+      "back": "sand"
+    },
+    {
+      "front": "What is paper made from?",
+      "back": "wood"
+    },
+    {
+      "front": "Which animal's coat does most wool come from?",
+      "back": "a sheep"
+    },
+    {
+      "front": "How can you get the salt back out of salty water?",
+      "back": "Let the water evaporate"
+    },
+    {
+      "front": "How can you separate sand from water and keep the water?",
+      "back": "Pour it through a filter"
+    },
+    {
+      "front": "What does a good heat conductor do?",
+      "back": "Lets heat pass through it easily"
+    }
+  ]
+}

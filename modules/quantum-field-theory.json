@@ -1,0 +1,97 @@
+{
+  "id": "quantum-field-theory",
+  "title": "Quantum Field Theory",
+  "description": "Particles as excitations of fields.",
+  "icon": "🌀",
+  "level": "postgrad",
+  "tags": [
+    "physics",
+    "science"
+  ],
+  "cards": [
+    {
+      "front": "Klein–Gordon equation (ħ = c = 1)",
+      "back": "(□ + m²)φ = 0"
+    },
+    {
+      "front": "Dirac equation (ħ = c = 1)",
+      "back": "(iγ^μ∂_μ − m)ψ = 0"
+    },
+    {
+      "front": "Anticommutator of the gamma matrices",
+      "back": "{γ^μ, γ^ν} = 2g^μν"
+    },
+    {
+      "front": "What does the spin–statistics theorem link?",
+      "back": "Integer spin with bosons, half-integer spin with fermions"
+    },
+    {
+      "front": "Feynman propagator of a scalar field in momentum space",
+      "back": "i/(p² − m² + iε)"
+    },
+    {
+      "front": "What do internal lines in a Feynman diagram stand for?",
+      "back": "Propagators (virtual particles)"
+    },
+    {
+      "front": "What does the LSZ formula connect?",
+      "back": "Correlation functions and S-matrix elements"
+    },
+    {
+      "front": "Gauge group of quantum electrodynamics",
+      "back": "U(1)"
+    },
+    {
+      "front": "Gauge group of quantum chromodynamics",
+      "back": "SU(3)"
+    },
+    {
+      "front": "Gauge group of the Standard Model",
+      "back": "SU(3) × SU(2) × U(1)"
+    },
+    {
+      "front": "What does renormalisation absorb?",
+      "back": "Cut-off dependence, into measured parameters"
+    },
+    {
+      "front": "What does a beta function describe?",
+      "back": "How a coupling changes with energy scale"
+    },
+    {
+      "front": "Asymptotic freedom means",
+      "back": "the coupling gets weaker at high energy"
+    },
+    {
+      "front": "Goldstone's theorem",
+      "back": "Each broken generator of a continuous global internal symmetry gives a massless boson (in relativistic theories)"
+    },
+    {
+      "front": "What does the Higgs mechanism do?",
+      "back": "Gives gauge bosons mass through a symmetry-breaking vacuum"
+    },
+    {
+      "front": "First-order correction to the electron's g/2 − 1, by Schwinger",
+      "back": "α/2π"
+    },
+    {
+      "front": "Ghost fields are introduced to",
+      "back": "represent the Faddeev–Popov determinant, cancelling unphysical gauge modes"
+    },
+    {
+      "front": "What is an anomaly?",
+      "back": "A classical symmetry broken by quantisation"
+    },
+    {
+      "front": "What does the path integral sum over?",
+      "back": "All field configurations, weighted by e^(iS/ħ)"
+    },
+    {
+      "front": "Symmetry guaranteed for any local Lorentz-invariant unitary theory",
+      "back": "CPT"
+    },
+    {
+      "front": "Ward identity is a consequence of",
+      "back": "gauge invariance"
+    }
+  ]
+}

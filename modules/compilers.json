@@ -1,0 +1,97 @@
+{
+  "id": "compilers",
+  "title": "Compilers",
+  "description": "From text to machine code, one representation at a time.",
+  "icon": "⚙",
+  "level": "advanced",
+  "tags": [
+    "computing",
+    "languages"
+  ],
+  "cards": [
+    {
+      "front": "First stage of a compiler, which makes tokens",
+      "back": "Lexical analysis"
+    },
+    {
+      "front": "Stage that turns tokens into a tree",
+      "back": "Parsing"
+    },
+    {
+      "front": "Formal languages that lexers recognise",
+      "back": "Regular languages"
+    },
+    {
+      "front": "Grammars that parsers are usually built from",
+      "back": "Context-free grammars"
+    },
+    {
+      "front": "What makes a grammar ambiguous?",
+      "back": "Some string has more than one parse tree"
+    },
+    {
+      "front": "What must be removed before writing a simple recursive descent parser?",
+      "back": "Left recursion"
+    },
+    {
+      "front": "What does LL(1) mean?",
+      "back": "Left-to-right scan, leftmost derivation, one token of lookahead"
+    },
+    {
+      "front": "What does the R in LR stand for?",
+      "back": "Rightmost derivation, built in reverse"
+    },
+    {
+      "front": "What is an abstract syntax tree?",
+      "back": "The program's structure without the punctuation"
+    },
+    {
+      "front": "What does a symbol table hold?",
+      "back": "Names in scope with their types and locations"
+    },
+    {
+      "front": "What is a basic block?",
+      "back": "Straight-line code with one entry and one exit"
+    },
+    {
+      "front": "What is static single assignment form?",
+      "back": "One in which each variable is assigned exactly once"
+    },
+    {
+      "front": "What does a φ-function do in SSA?",
+      "back": "Picks a value according to the path taken"
+    },
+    {
+      "front": "What does liveness analysis find?",
+      "back": "Which variables may still be used later"
+    },
+    {
+      "front": "Register allocation is often modelled as",
+      "back": "graph colouring"
+    },
+    {
+      "front": "Replacing an expression with its value at compile time",
+      "back": "constant folding"
+    },
+    {
+      "front": "Removing code that can never affect the result",
+      "back": "dead code elimination"
+    },
+    {
+      "front": "What does a just-in-time compiler do?",
+      "back": "Compiles code while the program runs"
+    },
+    {
+      "front": "What is a self-hosting compiler?",
+      "back": "One written in the language it compiles"
+    },
+    {
+      "front": "What does a linker do?",
+      "back": "Joins object files and resolves their symbols"
+    },
+    {
+      "front": "How does mark-and-sweep find garbage?",
+      "back": "Whatever it cannot reach from the roots"
+    }
+  ]
+}

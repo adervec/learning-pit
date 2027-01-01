@@ -1,0 +1,93 @@
+{
+  "id": "solid-state",
+  "title": "Solid State Physics",
+  "description": "Why some crystals conduct and some do not.",
+  "icon": "💎",
+  "level": "advanced",
+  "tags": [
+    "physics",
+    "science"
+  ],
+  "cards": [
+    {
+      "front": "Number of Bravais lattices in three dimensions",
+      "back": "14"
+    },
+    {
+      "front": "What is the reciprocal lattice of a face-centred cubic lattice?",
+      "back": "Body-centred cubic"
+    },
+    {
+      "front": "Bragg's law",
+      "back": "nλ = 2d sin θ"
+    },
+    {
+      "front": "What is the first Brillouin zone?",
+      "back": "The Wigner–Seitz cell of the reciprocal lattice"
+    },
+    {
+      "front": "Bloch's theorem",
+      "back": "Electron states in a periodic potential are plane waves times a lattice-periodic function"
+    },
+    {
+      "front": "What separates an insulator from a metal in band theory?",
+      "back": "A filled band and a gap at the Fermi level"
+    },
+    {
+      "front": "What is a phonon?",
+      "back": "A quantum of lattice vibration"
+    },
+    {
+      "front": "What is a hole?",
+      "back": "A missing electron that acts as a positive charge carrier"
+    },
+    {
+      "front": "Doping silicon with phosphorus gives which type?",
+      "back": "n-type"
+    },
+    {
+      "front": "Doping silicon with boron gives which type?",
+      "back": "p-type"
+    },
+    {
+      "front": "Effective mass is set by what feature of the band?",
+      "back": "Its curvature"
+    },
+    {
+      "front": "What does the Hall effect reveal?",
+      "back": "The sign and density of the charge carriers"
+    },
+    {
+      "front": "What carries the current in a conventional superconductor?",
+      "back": "Cooper pairs"
+    },
+    {
+      "front": "Expulsion of magnetic field from a superconductor",
+      "back": "Meissner effect"
+    },
+    {
+      "front": "What glues Cooper pairs together in BCS theory?",
+      "back": "Exchange of phonons"
+    },
+    {
+      "front": "Hall conductance with ν filled Landau levels",
+      "back": "νe²/h"
+    },
+    {
+      "front": "Below which temperature does a ferromagnet order?",
+      "back": "The Curie temperature"
+    },
+    {
+      "front": "Free-electron density of states in 3D varies with energy as",
+      "back": "√E"
+    },
+    {
+      "front": "Heat capacity of the electrons in a metal at low temperature goes as",
+      "back": "T"
+    },
+    {
+      "front": "What lies at a p–n junction with no bias?",
+      "back": "A depletion region with a built-in field"
+    }
+  ]
+}

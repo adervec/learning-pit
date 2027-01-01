@@ -1,0 +1,90 @@
+{
+  "id": "rocks-and-earth",
+  "title": "Rocks and the Restless Earth",
+  "description": "Layers, plates, and how a mountain becomes sand.",
+  "icon": "🌋",
+  "level": "middle",
+  "tags": [
+    "science",
+    "earth",
+    "geography"
+  ],
+  "cards": [
+    {
+      "front": "Rock formed from cooled magma or lava",
+      "back": "igneous"
+    },
+    {
+      "front": "Rock formed from layers pressed together",
+      "back": "sedimentary"
+    },
+    {
+      "front": "Rock changed by heat and pressure",
+      "back": "metamorphic"
+    },
+    {
+      "front": "What does sedimentary rock often hold that igneous rock almost never does?",
+      "back": "Fossils"
+    },
+    {
+      "front": "Name of the rock that limestone becomes under heat and pressure",
+      "back": "Marble"
+    },
+    {
+      "front": "Thin outer layer of the Earth",
+      "back": "crust"
+    },
+    {
+      "front": "Thick hot layer of rock beneath the crust",
+      "back": "mantle"
+    },
+    {
+      "front": "What are the inner and outer core mostly made of?",
+      "back": "Iron and nickel"
+    },
+    {
+      "front": "Which part of the Earth's core is liquid?",
+      "back": "The outer core"
+    },
+    {
+      "front": "What are the large moving pieces of the Earth's outer shell called?",
+      "back": "Tectonic plates"
+    },
+    {
+      "front": "Where do most earthquakes happen?",
+      "back": "Along the edges of plates"
+    },
+    {
+      "front": "Melted rock under the ground",
+      "back": "magma"
+    },
+    {
+      "front": "Melted rock that has reached the surface",
+      "back": "lava"
+    },
+    {
+      "front": "Breaking down of rock where it stands",
+      "back": "weathering"
+    },
+    {
+      "front": "Carrying away of broken rock by water, wind or ice",
+      "back": "erosion"
+    },
+    {
+      "front": "What does a seismometer record?",
+      "back": "Shaking of the ground"
+    },
+    {
+      "front": "The single continent of about 300 million years ago",
+      "back": "Pangaea"
+    },
+    {
+      "front": "Process in which water moves between sea, air and land",
+      "back": "the water cycle"
+    },
+    {
+      "front": "What did the Himalayas form from?",
+      "back": "Two plates colliding, India into Asia"
+    }
+  ]
+}

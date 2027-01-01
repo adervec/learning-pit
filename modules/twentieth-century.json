@@ -1,0 +1,96 @@
+{
+  "id": "twentieth-century",
+  "title": "The Twentieth Century",
+  "description": "Wars, independence and the world that came out of them.",
+  "icon": "🕊",
+  "level": "secondary",
+  "tags": [
+    "history"
+  ],
+  "cards": [
+    {
+      "front": "Years of the First World War",
+      "back": "1914–1918"
+    },
+    {
+      "front": "Killing that set off the First World War",
+      "back": "Archduke Franz Ferdinand's, in Sarajevo"
+    },
+    {
+      "front": "Peace settlement signed with Germany in June 1919",
+      "back": "the Treaty of Versailles"
+    },
+    {
+      "front": "Event of 1917 that brought Lenin to power",
+      "back": "the October Revolution"
+    },
+    {
+      "front": "Where in New York did share prices crash in October 1929?",
+      "back": "Wall Street"
+    },
+    {
+      "front": "Years of the Second World War in Europe",
+      "back": "1939–1945"
+    },
+    {
+      "front": "Allied landings in Normandy, 6 June 1944",
+      "back": "D-Day"
+    },
+    {
+      "front": "Genocide of six million Jews by Nazi Germany",
+      "back": "the Holocaust"
+    },
+    {
+      "front": "Two cities hit by atomic bombs in August 1945",
+      "back": "Hiroshima and Nagasaki"
+    },
+    {
+      "front": "International organisation founded in 1945 to keep peace",
+      "back": "the United Nations"
+    },
+    {
+      "front": "Year India became independent of Britain",
+      "back": "1947"
+    },
+    {
+      "front": "Leader known for non-violent resistance in India",
+      "back": "Mohandas Gandhi"
+    },
+    {
+      "front": "Long rivalry between the United States and the Soviet Union",
+      "back": "the Cold War"
+    },
+    {
+      "front": "Stand-off of October 1962 over Soviet missiles near the United States",
+      "back": "the Cuban Missile Crisis"
+    },
+    {
+      "front": "First person in space, in 1961",
+      "back": "Yuri Gagarin"
+    },
+    {
+      "front": "First person to walk on the Moon, in 1969",
+      "back": "Neil Armstrong"
+    },
+    {
+      "front": "Year the Berlin Wall was opened",
+      "back": "1989"
+    },
+    {
+      "front": "Year the Soviet Union was dissolved",
+      "back": "1991"
+    },
+    {
+      "front": "System of racial separation in South Africa until the 1990s",
+      "back": "apartheid"
+    },
+    {
+      "front": "First president of South Africa elected by all races",
+      "back": "Nelson Mandela"
+    },
+    {
+      "front": "Document adopted by the United Nations on 10 December 1948",
+      "back": "the Universal Declaration of Human Rights"
+    }
+  ]
+}

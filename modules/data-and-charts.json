@@ -1,0 +1,95 @@
+{
+  "id": "data-and-charts",
+  "title": "Data and Charts",
+  "description": "Averages, spread and reading a graph honestly.",
+  "icon": "📊",
+  "level": "middle",
+  "tags": [
+    "maths",
+    "statistics"
+  ],
+  "cards": [
+    {
+      "front": "Add them all and divide by how many",
+      "back": "mean"
+    },
+    {
+      "front": "Middle value when they are in order",
+      "back": "median"
+    },
+    {
+      "front": "Value that appears most often",
+      "back": "mode"
+    },
+    {
+      "front": "Largest minus smallest",
+      "back": "range"
+    },
+    {
+      "front": "Mean of 2, 4, 9",
+      "back": "5"
+    },
+    {
+      "front": "Median of 3, 8, 1, 9, 6",
+      "back": "6",
+      "note": "In order: 1, 3, 6, 8, 9."
+    },
+    {
+      "front": "Median of 2, 6, 8, 12",
+      "back": "7",
+      "note": "Halfway between the middle two, 6 and 8."
+    },
+    {
+      "front": "Mode of 1, 2, 2, 7",
+      "back": "the number 2"
+    },
+    {
+      "front": "What does one huge value do to the mean?",
+      "back": "Pulls it up a lot, while the median hardly moves"
+    },
+    {
+      "front": "Best chart for change over time",
+      "back": "line graph"
+    },
+    {
+      "front": "Best chart for comparing separate groups",
+      "back": "bar chart"
+    },
+    {
+      "front": "Chart that shows shares of a whole",
+      "back": "pie chart"
+    },
+    {
+      "front": "Chart that shows how two measurements go together",
+      "back": "scatter graph"
+    },
+    {
+      "front": "Bars that do not start at zero can do what?",
+      "back": "Make a small difference look large"
+    },
+    {
+      "front": "Points far from all the rest",
+      "back": "outliers"
+    },
+    {
+      "front": "Two things rise together. Does one cause the other?",
+      "back": "Not necessarily"
+    },
+    {
+      "front": "Asking only your friends gives a sample that is",
+      "back": "biased"
+    },
+    {
+      "front": "Chance of something certain",
+      "back": "1"
+    },
+    {
+      "front": "Chance of something impossible",
+      "back": "0"
+    },
+    {
+      "front": "Chance of rolling an even number on a fair die",
+      "back": "1/2"
+    }
+  ]
+}

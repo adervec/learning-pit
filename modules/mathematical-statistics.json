@@ -1,0 +1,97 @@
+{
+  "id": "mathematical-statistics",
+  "title": "Mathematical Statistics",
+  "description": "Estimators, tests and why they work.",
+  "icon": "📉",
+  "level": "advanced",
+  "tags": [
+    "maths",
+    "statistics"
+  ],
+  "cards": [
+    {
+      "front": "Bias of an estimator",
+      "back": "E(θ̂) − θ"
+    },
+    {
+      "front": "Mean squared error in terms of bias and variance",
+      "back": "Variance plus bias squared"
+    },
+    {
+      "front": "What is a consistent estimator?",
+      "back": "One that converges in probability to the true value"
+    },
+    {
+      "front": "What is a sufficient statistic?",
+      "back": "One that keeps all the sample's information about θ"
+    },
+    {
+      "front": "Factorisation theorem: T is sufficient when the density splits as",
+      "back": "g(T(x), θ) h(x)"
+    },
+    {
+      "front": "Fisher information",
+      "back": "The variance of the score"
+    },
+    {
+      "front": "Cramér–Rao bound for an unbiased estimator, under regularity",
+      "back": "Variance at least 1/(n I(θ))"
+    },
+    {
+      "front": "Rao–Blackwell theorem",
+      "back": "Conditioning an unbiased estimator on a sufficient statistic never raises its variance"
+    },
+    {
+      "front": "Lehmann–Scheffé theorem",
+      "back": "An unbiased function of a complete sufficient statistic is the unique minimum-variance unbiased estimator"
+    },
+    {
+      "front": "Large-sample distribution of the maximum likelihood estimator, under regularity",
+      "back": "Normal around θ with variance 1/(n I(θ))"
+    },
+    {
+      "front": "Invariance of maximum likelihood",
+      "back": "The estimate of g(θ) is g of the estimate of θ"
+    },
+    {
+      "front": "Neyman–Pearson lemma",
+      "back": "The likelihood ratio test is most powerful for two simple hypotheses"
+    },
+    {
+      "front": "Power of a test",
+      "back": "The probability of rejecting a false null hypothesis"
+    },
+    {
+      "front": "Wilks's theorem: under the null hypothesis and regularity, −2 log Λ tends to",
+      "back": "a chi-squared distribution"
+    },
+    {
+      "front": "Conjugate prior for a binomial probability",
+      "back": "Beta"
+    },
+    {
+      "front": "Conjugate prior for a Poisson rate",
+      "back": "Gamma"
+    },
+    {
+      "front": "Delta method gives",
+      "back": "the limiting distribution of a smooth function of an estimator"
+    },
+    {
+      "front": "What does the bootstrap resample?",
+      "back": "The data, with replacement"
+    },
+    {
+      "front": "What does the James–Stein result say in three or more dimensions?",
+      "back": "Shrinkage beats the sample mean in total squared error"
+    },
+    {
+      "front": "Gauss–Markov theorem",
+      "back": "If errors have mean zero, equal variance and no correlation, ordinary least squares is the best linear unbiased estimator"
+    },
+    {
+      "front": "Bonferroni correction for m tests at level α",
+      "back": "Use α/m for each"
+    }
+  ]
+}

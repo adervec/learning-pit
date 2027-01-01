@@ -1,0 +1,97 @@
+{
+  "id": "developmental-biology",
+  "title": "Developmental Biology",
+  "description": "From one cell to a body plan.",
+  "icon": "🐣",
+  "level": "postgrad",
+  "tags": [
+    "biology",
+    "science"
+  ],
+  "cards": [
+    {
+      "front": "Three germ layers",
+      "back": "Ectoderm, mesoderm and endoderm"
+    },
+    {
+      "front": "Which germ layer makes the nervous system?",
+      "back": "Ectoderm"
+    },
+    {
+      "front": "Which germ layer makes muscle and blood?",
+      "back": "Mesoderm"
+    },
+    {
+      "front": "Which germ layer lines the gut?",
+      "back": "Endoderm"
+    },
+    {
+      "front": "Process that forms the germ layers",
+      "back": "gastrulation"
+    },
+    {
+      "front": "Process that forms the neural tube",
+      "back": "neurulation"
+    },
+    {
+      "front": "What did Spemann and Mangold's transplanted organiser cause?",
+      "back": "A second body axis"
+    },
+    {
+      "front": "What is a morphogen?",
+      "back": "A substance whose concentration tells cells what to become"
+    },
+    {
+      "front": "Morphogen that patterns the anterior of the fly embryo",
+      "back": "Bicoid"
+    },
+    {
+      "front": "Genes that give segments their identity",
+      "back": "Hox genes"
+    },
+    {
+      "front": "What is striking about Hox genes on the chromosome?",
+      "back": "Their order matches where they act along the body"
+    },
+    {
+      "front": "Order of the fly's zygotic segmentation genes",
+      "back": "Gap, pair-rule, segment polarity"
+    },
+    {
+      "front": "Morphogen from the notochord that patterns the ventral neural tube",
+      "back": "Sonic hedgehog"
+    },
+    {
+      "front": "Region that patterns the limb from thumb to little finger",
+      "back": "Zone of polarising activity"
+    },
+    {
+      "front": "Region at the limb tip that keeps it growing outward",
+      "back": "Apical ectodermal ridge"
+    },
+    {
+      "front": "Migrating cells that form much of the face and peripheral nerves",
+      "back": "Neural crest"
+    },
+    {
+      "front": "Oscillating genes that set the rhythm of somites",
+      "back": "The segmentation clock"
+    },
+    {
+      "front": "Yamanaka's four factors turn adult cells into",
+      "back": "induced pluripotent stem cells"
+    },
+    {
+      "front": "The four Yamanaka factors",
+      "back": "Oct4, Sox2, Klf4 and c-Myc"
+    },
+    {
+      "front": "Signalling between neighbouring cells by Delta and Notch does what?",
+      "back": "Makes neighbours take different fates (lateral inhibition)"
+    },
+    {
+      "front": "Programmed cell death that frees the fingers",
+      "back": "apoptosis"
+    }
+  ]
+}

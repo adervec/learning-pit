@@ -1,0 +1,102 @@
+{
+  "id": "python-basics",
+  "title": "Python Basics",
+  "description": "Reading short pieces of Python and knowing what they do.",
+  "icon": "🐍",
+  "level": "secondary",
+  "tags": [
+    "computing",
+    "coding"
+  ],
+  "cards": [
+    {
+      "front": "What does `len(\"pit\")` give?",
+      "back": "3"
+    },
+    {
+      "front": "What does `7 // 2` give?",
+      "back": "3"
+    },
+    {
+      "front": "What does `7 % 2` give?",
+      "back": "1"
+    },
+    {
+      "front": "What does `2 ** 5` give?",
+      "back": "32"
+    },
+    {
+      "front": "What is the first index of a list?",
+      "back": "0"
+    },
+    {
+      "front": "What does `[4, 5, 6][-1]` give?",
+      "back": "6",
+      "note": "Index -1 is the last item."
+    },
+    {
+      "front": "What does `range(4)` count through?",
+      "back": "0, 1, 2, 3"
+    },
+    {
+      "front": "What does `\"ab\" * 3` give?",
+      "back": "'ababab'"
+    },
+    {
+      "front": "Keyword that starts a function definition",
+      "back": "def"
+    },
+    {
+      "front": "Keyword that hands a value back from a function",
+      "back": "return"
+    },
+    {
+      "front": "Keyword for \"otherwise, if\"",
+      "back": "elif"
+    },
+    {
+      "front": "Which type holds key and value pairs?",
+      "back": "dict"
+    },
+    {
+      "front": "Which type keeps only distinct items?",
+      "back": "set"
+    },
+    {
+      "front": "Can a tuple be changed after it is made?",
+      "back": "No"
+    },
+    {
+      "front": "What does `list.append(x)` do?",
+      "back": "Adds x to the end of the list"
+    },
+    {
+      "front": "What marks a block of code in Python?",
+      "back": "Indentation"
+    },
+    {
+      "front": "Operator that tests whether two values are equal",
+      "back": "=="
+    },
+    {
+      "front": "Statement that leaves a loop early and carries on with the code after it",
+      "back": "break"
+    },
+    {
+      "front": "Statement that jumps to the next turn of a loop",
+      "back": "continue"
+    },
+    {
+      "front": "What does `try` go with to catch an error?",
+      "back": "except"
+    },
+    {
+      "front": "What does `[n * n for n in range(3)]` give?",
+      "back": "[0, 1, 4]"
+    },
+    {
+      "front": "What does `\"a,b\".split(\",\")` give?",
+      "back": "['a', 'b']"
+    }
+  ]
+}

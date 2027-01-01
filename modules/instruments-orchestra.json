@@ -1,0 +1,92 @@
+{
+  "id": "instruments-orchestra",
+  "title": "Instruments and the Orchestra",
+  "description": "The families, and who sits where.",
+  "icon": "🎻",
+  "level": "middle",
+  "tags": [
+    "music"
+  ],
+  "cards": [
+    {
+      "front": "Four families of the orchestra",
+      "back": "Strings, woodwind, brass and percussion"
+    },
+    {
+      "front": "Smallest and highest of the orchestral strings",
+      "back": "violin"
+    },
+    {
+      "front": "Largest and lowest of the orchestral strings",
+      "back": "double bass"
+    },
+    {
+      "front": "How many strings has a violin?",
+      "back": "4"
+    },
+    {
+      "front": "How many strings has a standard guitar?",
+      "back": "6"
+    },
+    {
+      "front": "How many keys has a standard piano?",
+      "back": "88"
+    },
+    {
+      "front": "Is the saxophone woodwind or brass?",
+      "back": "Woodwind, since it has a reed"
+    },
+    {
+      "front": "Woodwind with no reed",
+      "back": "flute"
+    },
+    {
+      "front": "Woodwind with a single reed",
+      "back": "clarinet"
+    },
+    {
+      "front": "Small double-reed woodwind that gives the tuning note",
+      "back": "oboe"
+    },
+    {
+      "front": "Low double-reed woodwind",
+      "back": "bassoon"
+    },
+    {
+      "front": "Brass with a slide",
+      "back": "trombone"
+    },
+    {
+      "front": "Largest and lowest common brass instrument",
+      "back": "tuba"
+    },
+    {
+      "front": "Large drums tuned to definite notes",
+      "back": "timpani"
+    },
+    {
+      "front": "Person who directs an orchestra, often with a baton",
+      "back": "conductor"
+    },
+    {
+      "front": "Highest common singing voice",
+      "back": "soprano"
+    },
+    {
+      "front": "Lowest common singing voice",
+      "back": "bass"
+    },
+    {
+      "front": "Musical word for quiet",
+      "back": "piano (p)"
+    },
+    {
+      "front": "Musical word for loud",
+      "back": "forte (f)"
+    },
+    {
+      "front": "Musical word for the speed of a piece",
+      "back": "tempo"
+    }
+  ]
+}

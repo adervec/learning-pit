@@ -1,0 +1,102 @@
+{
+  "id": "general-relativity",
+  "title": "General Relativity",
+  "description": "Gravity as the shape of spacetime.",
+  "icon": "🕳",
+  "level": "postgrad",
+  "tags": [
+    "physics",
+    "relativity",
+    "science"
+  ],
+  "cards": [
+    {
+      "front": "Einstein's field equations with cosmological constant",
+      "back": "G_μν + Λg_μν = (8πG/c⁴)T_μν"
+    },
+    {
+      "front": "Einstein tensor in terms of the Ricci tensor",
+      "back": "R_μν − ½R g_μν"
+    },
+    {
+      "front": "Equivalence principle, in one line",
+      "back": "Free fall is locally the same as no gravity"
+    },
+    {
+      "front": "Worldline of a freely falling massive particle",
+      "back": "A timelike geodesic"
+    },
+    {
+      "front": "Worldline of light in vacuum",
+      "back": "A null geodesic"
+    },
+    {
+      "front": "Christoffel symbols are built from",
+      "back": "first derivatives of the metric"
+    },
+    {
+      "front": "∇^μ T_μν = 0 expresses",
+      "back": "local conservation of energy and momentum"
+    },
+    {
+      "front": "Identity that makes the Einstein tensor divergence-free",
+      "back": "The contracted Bianchi identity"
+    },
+    {
+      "front": "Number of independent components of the Riemann tensor in 4D",
+      "back": "20"
+    },
+    {
+      "front": "Birkhoff's theorem",
+      "back": "A spherically symmetric vacuum solution is Schwarzschild"
+    },
+    {
+      "front": "Nature of r = 2GM/c² in the Schwarzschild solution",
+      "back": "A coordinate singularity and event horizon"
+    },
+    {
+      "front": "Nature of r = 0 in the Schwarzschild solution",
+      "back": "A true curvature singularity"
+    },
+    {
+      "front": "Radius of the photon sphere of a Schwarzschild black hole",
+      "back": "3GM/c²"
+    },
+    {
+      "front": "Innermost stable circular orbit around a Schwarzschild black hole",
+      "back": "6GM/c²"
+    },
+    {
+      "front": "Solution for a rotating black hole",
+      "back": "Kerr"
+    },
+    {
+      "front": "What does the ergosphere of a rotating hole allow?",
+      "back": "Extraction of rotational energy, as in the Penrose process"
+    },
+    {
+      "front": "First triumph of the theory in the solar system",
+      "back": "The precession of Mercury's perihelion, 43 arcseconds a century"
+    },
+    {
+      "front": "How many polarisations has a gravitational wave?",
+      "back": "Two, plus and cross"
+    },
+    {
+      "front": "Lowest multipole that radiates gravitational waves",
+      "back": "Quadrupole"
+    },
+    {
+      "front": "Action whose variation gives the vacuum field equations",
+      "back": "The Einstein–Hilbert action"
+    },
+    {
+      "front": "Hawking temperature depends on mass M as",
+      "back": "1/M"
+    },
+    {
+      "front": "What do the Penrose–Hawking theorems show?",
+      "back": "Singularities arise under general conditions, not just with symmetry"
+    }
+  ]
+}

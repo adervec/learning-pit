@@ -1,0 +1,97 @@
+{
+  "id": "geology-climate",
+  "title": "Geology and Climate",
+  "description": "Deep time, plates and the energy balance of a planet.",
+  "icon": "🌍",
+  "level": "undergrad",
+  "tags": [
+    "science",
+    "earth"
+  ],
+  "cards": [
+    {
+      "front": "Age of the Earth, roughly",
+      "back": "4.54 billion years"
+    },
+    {
+      "front": "Four eons of Earth's history, oldest first",
+      "back": "Hadean, Archean, Proterozoic, Phanerozoic"
+    },
+    {
+      "front": "Boundary event 66 million years ago",
+      "back": "The extinction that ended the non-avian dinosaurs"
+    },
+    {
+      "front": "Largest known mass extinction",
+      "back": "The end-Permian, about 252 million years ago"
+    },
+    {
+      "front": "Where is new oceanic crust made?",
+      "back": "At mid-ocean ridges"
+    },
+    {
+      "front": "Where does oceanic crust sink back into the mantle?",
+      "back": "At subduction zones"
+    },
+    {
+      "front": "What showed that the sea floor spreads?",
+      "back": "Symmetrical magnetic stripes either side of the ridges"
+    },
+    {
+      "front": "Which seismic waves do not pass through the outer core?",
+      "back": "S waves, since a liquid cannot carry shear"
+    },
+    {
+      "front": "Boundary between crust and mantle",
+      "back": "The Moho"
+    },
+    {
+      "front": "Principle of superposition in rock layers",
+      "back": "In undisturbed layers the oldest are at the bottom"
+    },
+    {
+      "front": "Which isotope system dates zircons billions of years old?",
+      "back": "Uranium–lead"
+    },
+    {
+      "front": "Why is carbon-14 useless for dinosaur bones?",
+      "back": "Its half-life of about 5,700 years is far too short"
+    },
+    {
+      "front": "What are Milankovitch cycles?",
+      "back": "Slow changes in the Earth's orbit and tilt that pace the ice ages"
+    },
+    {
+      "front": "How does carbon dioxide warm the surface?",
+      "back": "It absorbs outgoing infrared and re-emits some of it downwards"
+    },
+    {
+      "front": "Albedo means",
+      "back": "the fraction of sunlight reflected"
+    },
+    {
+      "front": "Ice–albedo feedback is positive or negative?",
+      "back": "Positive: less ice means more absorption and more melting"
+    },
+    {
+      "front": "Which greenhouse gas is the most abundant in the air?",
+      "back": "Water vapour"
+    },
+    {
+      "front": "What do ice cores preserve that records ancient air?",
+      "back": "Trapped bubbles"
+    },
+    {
+      "front": "What deflects winds to the right in the northern hemisphere?",
+      "back": "The Coriolis effect"
+    },
+    {
+      "front": "What is ocean acidification caused by?",
+      "back": "Seawater taking up carbon dioxide"
+    },
+    {
+      "front": "Long-term thermostat that removes carbon dioxide over millions of years",
+      "back": "Weathering of silicate rocks"
+    }
+  ]
+}

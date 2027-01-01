@@ -1,0 +1,97 @@
+{
+  "id": "philosophy-of-mind",
+  "title": "Philosophy of Mind",
+  "description": "What minds are, and whether physics is enough.",
+  "icon": "💭",
+  "level": "advanced",
+  "tags": [
+    "philosophy",
+    "psychology"
+  ],
+  "cards": [
+    {
+      "front": "Descartes's view of mind and body",
+      "back": "Substance dualism"
+    },
+    {
+      "front": "Main problem for substance dualism",
+      "back": "How an immaterial mind could move a body"
+    },
+    {
+      "front": "View that mental states are brain states",
+      "back": "identity theory"
+    },
+    {
+      "front": "View that mental states are defined by their causal role",
+      "back": "functionalism"
+    },
+    {
+      "front": "Argument that pain could occur in very different creatures",
+      "back": "multiple realisability"
+    },
+    {
+      "front": "View that there are no beliefs or desires as folk psychology has them",
+      "back": "eliminative materialism"
+    },
+    {
+      "front": "Searle's argument that symbol use is not understanding",
+      "back": "The Chinese room"
+    },
+    {
+      "front": "Turing's test judges a machine by",
+      "back": "whether its conversation can be told from a person's"
+    },
+    {
+      "front": "Nagel asked what it is like to be a",
+      "back": "bat"
+    },
+    {
+      "front": "Jackson's scientist who learns something on seeing red",
+      "back": "Mary"
+    },
+    {
+      "front": "Chalmers's name for explaining why there is experience at all",
+      "back": "The hard problem"
+    },
+    {
+      "front": "Being physically like us with no experience at all",
+      "back": "philosophical zombie"
+    },
+    {
+      "front": "What the felt qualities of experience are called",
+      "back": "qualia"
+    },
+    {
+      "front": "Brentano's mark of the mental",
+      "back": "Intentionality, being about something"
+    },
+    {
+      "front": "View that mental events are caused but cause nothing",
+      "back": "epiphenomenalism"
+    },
+    {
+      "front": "Putnam's Twin Earth argues that",
+      "back": "meanings are not in the head"
+    },
+    {
+      "front": "Clark and Chalmers's Otto and his notebook support",
+      "back": "the extended mind"
+    },
+    {
+      "front": "Dennett's strategy of predicting by beliefs and desires",
+      "back": "The intentional stance"
+    },
+    {
+      "front": "View that consciousness is a basic feature of all matter",
+      "back": "panpsychism"
+    },
+    {
+      "front": "Davidson's view: mental events are physical, yet no strict laws link them",
+      "back": "anomalous monism"
+    },
+    {
+      "front": "Kim's exclusion argument threatens",
+      "back": "non-reductive physicalism"
+    }
+  ]
+}

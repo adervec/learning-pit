@@ -1,0 +1,102 @@
+{
+  "id": "rhetoric-and-poetry",
+  "title": "Rhetoric and Poetry",
+  "description": "Names for what good lines do.",
+  "icon": "✒",
+  "level": "secondary",
+  "tags": [
+    "language",
+    "english",
+    "literature"
+  ],
+  "cards": [
+    {
+      "front": "\"Her smile was like sunshine\" is a",
+      "back": "simile"
+    },
+    {
+      "front": "\"The world is a stage\" is a",
+      "back": "metaphor"
+    },
+    {
+      "front": "\"Peter Piper picked a peck\" is an example of",
+      "back": "alliteration"
+    },
+    {
+      "front": "\"The old stairs groaned in protest\" is an example of",
+      "back": "personification"
+    },
+    {
+      "front": "\"Buzz\", \"hiss\", \"clang\" are examples of",
+      "back": "onomatopoeia"
+    },
+    {
+      "front": "\"I've told you a million times\" is",
+      "back": "hyperbole"
+    },
+    {
+      "front": "\"Deafening silence\" is an",
+      "back": "oxymoron"
+    },
+    {
+      "front": "Saying the opposite of what you mean, knowingly",
+      "back": "irony"
+    },
+    {
+      "front": "Repeating words at the start of successive clauses",
+      "back": "anaphora"
+    },
+    {
+      "front": "\"Not bad\" used to mean \"very good\" is",
+      "back": "litotes"
+    },
+    {
+      "front": "\"The pen is mightier than the sword\": pen for writing, sword for war",
+      "back": "metonymy"
+    },
+    {
+      "front": "\"All hands on deck\": a part standing for the whole",
+      "back": "synecdoche"
+    },
+    {
+      "front": "Lines in a sonnet",
+      "back": "14"
+    },
+    {
+      "front": "Syllables in an English haiku, by the school rule",
+      "back": "5, 7, 5"
+    },
+    {
+      "front": "One unstressed and one stressed syllable, da-DUM",
+      "back": "iamb"
+    },
+    {
+      "front": "Metre of \"Shall I compare thee to a summer's day?\"",
+      "back": "iambic pentameter"
+    },
+    {
+      "front": "Unrhymed iambic pentameter",
+      "back": "blank verse"
+    },
+    {
+      "front": "Two rhyming lines together",
+      "back": "couplet"
+    },
+    {
+      "front": "Poem that tells a story, often sung",
+      "back": "ballad"
+    },
+    {
+      "front": "Poem that mourns someone",
+      "back": "elegy"
+    },
+    {
+      "front": "Aristotle's three ways to persuade",
+      "back": "Ethos, pathos and logos"
+    },
+    {
+      "front": "Which of Aristotle's appeals works through emotion?",
+      "back": "Pathos"
+    }
+  ]
+}

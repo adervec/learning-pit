@@ -1,0 +1,100 @@
+{
+  "id": "harmony-counterpoint",
+  "title": "Harmony and Counterpoint",
+  "description": "How chords lead, and how voices move.",
+  "icon": "🎼",
+  "level": "undergrad",
+  "tags": [
+    "music"
+  ],
+  "cards": [
+    {
+      "front": "Roman numerals of the primary triads in a major key",
+      "back": "I, IV and V"
+    },
+    {
+      "front": "Quality of the chord on the seventh degree of a major scale",
+      "back": "Diminished"
+    },
+    {
+      "front": "Cadence V–I",
+      "back": "perfect (authentic) cadence"
+    },
+    {
+      "front": "Cadence IV–I",
+      "back": "plagal cadence"
+    },
+    {
+      "front": "Cadence V–vi",
+      "back": "deceptive (interrupted) cadence"
+    },
+    {
+      "front": "Cadence that ends on V",
+      "back": "half (imperfect) cadence"
+    },
+    {
+      "front": "Two parallel intervals forbidden in strict part-writing",
+      "back": "Fifths and octaves"
+    },
+    {
+      "front": "Notes of the dominant seventh of C major",
+      "back": "G, B, D, F"
+    },
+    {
+      "front": "Where does the leading note usually resolve?",
+      "back": "Up to the tonic"
+    },
+    {
+      "front": "Where does the seventh of a dominant seventh resolve?",
+      "back": "Down by a step"
+    },
+    {
+      "front": "First inversion has which chord member in the bass?",
+      "back": "The third"
+    },
+    {
+      "front": "Figured bass for a second-inversion triad",
+      "back": "6/4"
+    },
+    {
+      "front": "V of V in C major",
+      "back": "D major"
+    },
+    {
+      "front": "Notes of a Neapolitan sixth in C minor",
+      "back": "D flat, F, A flat, with F in the bass"
+    },
+    {
+      "front": "Chord that expands outwards to V, in Italian, French and German kinds",
+      "back": "augmented sixth"
+    },
+    {
+      "front": "Key that shares a key signature with C major",
+      "back": "A minor"
+    },
+    {
+      "front": "Note-against-note counterpoint is which species?",
+      "back": "First species"
+    },
+    {
+      "front": "Main theme of a fugue",
+      "back": "subject"
+    },
+    {
+      "front": "The fugue theme's reply at the fifth",
+      "back": "answer"
+    },
+    {
+      "front": "Overlapping entries of a fugue theme",
+      "back": "stretto"
+    },
+    {
+      "front": "Three parts of sonata form",
+      "back": "Exposition, development and recapitulation"
+    },
+    {
+      "front": "Borrowing chords from the parallel key",
+      "back": "modal mixture"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "waves-and-light",
+  "title": "Waves and Light",
+  "description": "Frequency, refraction and the electromagnetic spectrum.",
+  "icon": "〰",
+  "level": "secondary",
+  "tags": [
+    "science",
+    "physics"
+  ],
+  "cards": [
+    {
+      "front": "Speed of a wave from its frequency and wavelength",
+      "back": "v = fλ"
+    },
+    {
+      "front": "How many waves pass each second at 50 Hz?",
+      "back": "50"
+    },
+    {
+      "front": "Wave in which the vibration is at right angles to its travel",
+      "back": "transverse wave"
+    },
+    {
+      "front": "Wave in which the vibration is along its travel",
+      "back": "longitudinal wave"
+    },
+    {
+      "front": "Which way does the air move as a sound passes through it?",
+      "back": "Back and forth along the direction the sound travels"
+    },
+    {
+      "front": "Speed of light in a vacuum, roughly",
+      "back": "3 × 10⁸ m/s"
+    },
+    {
+      "front": "Bending of light as it passes into another material",
+      "back": "refraction"
+    },
+    {
+      "front": "Snell's law",
+      "back": "n₁ sin θ₁ = n₂ sin θ₂"
+    },
+    {
+      "front": "What happens beyond the critical angle inside glass?",
+      "back": "Total internal reflection"
+    },
+    {
+      "front": "Spreading of waves through a gap",
+      "back": "diffraction"
+    },
+    {
+      "front": "When is diffraction through a gap strongest?",
+      "back": "When the gap is no wider than about one wavelength"
+    },
+    {
+      "front": "Two waves adding to a bigger one",
+      "back": "constructive interference"
+    },
+    {
+      "front": "Visible colour with the longest wavelength",
+      "back": "Red"
+    },
+    {
+      "front": "Electromagnetic waves with the shortest wavelengths",
+      "back": "Gamma rays"
+    },
+    {
+      "front": "Which electromagnetic waves carry the lowest frequencies?",
+      "back": "Radio waves"
+    },
+    {
+      "front": "Doppler effect as a siren comes towards you",
+      "back": "The pitch sounds higher"
+    },
+    {
+      "front": "What does a standing wave have at a node?",
+      "back": "No movement at all"
+    },
+    {
+      "front": "Fundamental wavelength on a string of length L fixed at both ends",
+      "back": "2L"
+    },
+    {
+      "front": "What does the photoelectric effect show about light?",
+      "back": "It delivers energy in packets called photons"
+    },
+    {
+      "front": "Energy of a photon of frequency f",
+      "back": "E = hf"
+    }
+  ]
+}

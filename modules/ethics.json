@@ -1,0 +1,97 @@
+{
+  "id": "ethics",
+  "title": "Ethics",
+  "description": "Theories of what we ought to do, and the cases that test them.",
+  "icon": "⚖",
+  "level": "undergrad",
+  "tags": [
+    "philosophy",
+    "ethics"
+  ],
+  "cards": [
+    {
+      "front": "Any theory that judges acts only by their results, whatever results it counts as good",
+      "back": "consequentialism"
+    },
+    {
+      "front": "Theory that acts are right when they bring the greatest happiness",
+      "back": "utilitarianism"
+    },
+    {
+      "front": "Founder of classical utilitarianism",
+      "back": "Jeremy Bentham"
+    },
+    {
+      "front": "Who argued for higher and lower pleasures?",
+      "back": "John Stuart Mill"
+    },
+    {
+      "front": "Theory centred on duties and rules",
+      "back": "deontology"
+    },
+    {
+      "front": "Kant's test: act only on a maxim you could will as",
+      "back": "a universal law"
+    },
+    {
+      "front": "Kant's humanity formula",
+      "back": "Treat people never merely as means but always also as ends"
+    },
+    {
+      "front": "Theory centred on character, going back to Aristotle",
+      "back": "virtue ethics"
+    },
+    {
+      "front": "Aristotle's word for flourishing",
+      "back": "eudaimonia"
+    },
+    {
+      "front": "Aristotle's mean: courage lies between",
+      "back": "cowardice and recklessness"
+    },
+    {
+      "front": "Hume's gap between facts and values",
+      "back": "No \"ought\" follows from \"is\" alone"
+    },
+    {
+      "front": "Moore's error of defining good in natural terms",
+      "back": "the naturalistic fallacy"
+    },
+    {
+      "front": "View that moral truths depend on culture",
+      "back": "cultural relativism"
+    },
+    {
+      "front": "View that moral statements express attitudes, not facts",
+      "back": "expressivism"
+    },
+    {
+      "front": "Mackie's view that all moral claims are false",
+      "back": "error theory"
+    },
+    {
+      "front": "Who introduced the trolley problem in 1967?",
+      "back": "Philippa Foot"
+    },
+    {
+      "front": "Who wrote the violinist argument about abortion?",
+      "back": "Judith Jarvis Thomson"
+    },
+    {
+      "front": "Doctrine that tells intended harm from foreseen harm",
+      "back": "double effect"
+    },
+    {
+      "front": "Rawls's device for choosing fair principles",
+      "back": "the veil of ignorance"
+    },
+    {
+      "front": "Singer's drowning child argues for",
+      "back": "a duty to help distant strangers in need"
+    },
+    {
+      "front": "What is a supererogatory act?",
+      "back": "Good beyond what duty requires"
+    }
+  ]
+}

@@ -65,6 +65,7 @@ state  = { active, settings: {clientId, lastSync, lastBackup, nudged}, custom: [
                                stats: {reviews,correct,streak,bestStreak,lastDay,rested,stars,rank,
                                        days{},hits{},sessions:[{t,m,g,r,w,secs}…],
                                        confusions:[{a,b,n}…]},
+                               done:  { moduleId: {how:'exam'|'known'|'', t, right?, n?} },
                                opts:  {avatar,kid,tts,sound,voice,size,goal,sort,theme,lastAdd,
                                        hidden:[moduleId…], deadlines:{moduleId:'YYYY-MM-DD'}} } } }
 ```
@@ -123,8 +124,15 @@ state  = { active, settings: {clientId, lastSync, lastBackup, nudged}, custom: [
   text; give answers one of the classes in `ANSWERS` so they are numbered first. New commands go in
   `COMMANDS()` as "way / another way", translated as lists, and `core.test.js` fails if two clash in any
   language. Whole utterances only: loosening that lets song lyrics press buttons.
-- **A pure maths module**: also a line in `MATHS` in `core.js` (`id strand what-it-builds-on…`), after
-  everything it builds on. `core.test.js` fails on a missing module, a loop or a step that goes down a level.
+- **A bundled module**: also a line in `TREE` in `core.js` (`id strand what-it-builds-on…`, under its subject),
+  after everything it builds on. `core.test.js` fails on a module that is missing, a loop, a step that goes down
+  a level, or too few different answers for an exam.
+- **Passed, known, covered**: `profile.done` holds only what the learner did (`exam`, `known`, or `''` for an
+  undo, which sync carries as a tombstone). `treeState()` works out the rest: done reaches down to everything a
+  module builds on, and to whatever in the subject is two levels lower. Never store "covered".
+- **The exam** (`GAMES.exam`) is the only graded gate: `examPaper()`, 80%, nothing revealed until the end, and
+  the schedule untouched. Any other card's answer can turn up as a wrong option, so two cards in one module
+  must not have answers that mean the same in different words.
 - **A keyboard shortcut**: the `keydown` handler at the bottom of `app.js` branches on
   `session.key`; add a branch there and a phrase to `ACT.shortcuts`. Everything reachable by
   key must also be reachable by tapping something.

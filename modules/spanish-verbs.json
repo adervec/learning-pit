@@ -1,0 +1,97 @@
+{
+  "id": "spanish-verbs",
+  "title": "Spanish Verbs",
+  "description": "Ser and estar, the two pasts, and the stem changers.",
+  "icon": "💃",
+  "level": "secondary",
+  "tags": [
+    "language",
+    "spanish"
+  ],
+  "cards": [
+    {
+      "front": "yo … (ser, present)",
+      "back": "soy"
+    },
+    {
+      "front": "yo … (estar, present)",
+      "back": "estoy"
+    },
+    {
+      "front": "nosotros … (tener, present)",
+      "back": "tenemos"
+    },
+    {
+      "front": "ellos … (ir, present)",
+      "back": "van"
+    },
+    {
+      "front": "yo … (hacer, present)",
+      "back": "hago"
+    },
+    {
+      "front": "tú … (poder, present)",
+      "back": "puedes"
+    },
+    {
+      "front": "nosotros … (hablar, present)",
+      "back": "hablamos"
+    },
+    {
+      "front": "Ser or estar: where someone is right now",
+      "back": "estar"
+    },
+    {
+      "front": "Ser or estar: someone's profession",
+      "back": "ser"
+    },
+    {
+      "front": "I spoke (once, finished), in Spanish",
+      "back": "hablé"
+    },
+    {
+      "front": "I used to speak, in Spanish",
+      "back": "hablaba"
+    },
+    {
+      "front": "she went, in Spanish",
+      "back": "fue"
+    },
+    {
+      "front": "they did, in Spanish",
+      "back": "hicieron"
+    },
+    {
+      "front": "I have eaten, in Spanish",
+      "back": "he comido"
+    },
+    {
+      "front": "I will live, in Spanish",
+      "back": "viviré"
+    },
+    {
+      "front": "I would live, in Spanish",
+      "back": "viviría"
+    },
+    {
+      "front": "I am speaking (right now), in Spanish",
+      "back": "estoy hablando"
+    },
+    {
+      "front": "Past participle of escribir",
+      "back": "escrito"
+    },
+    {
+      "front": "Past participle of hacer",
+      "back": "hecho"
+    },
+    {
+      "front": "quiero que tú … (venir)",
+      "back": "vengas"
+    },
+    {
+      "front": "me … el café (gustar)",
+      "back": "gusta"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "social-developmental-psychology",
+  "title": "Social and Developmental Psychology",
+  "description": "How people grow up and how they sway each other.",
+  "icon": "👥",
+  "level": "undergrad",
+  "tags": [
+    "psychology"
+  ],
+  "cards": [
+    {
+      "front": "Piaget's four stages, in order",
+      "back": "Sensorimotor, preoperational, concrete operational, formal operational"
+    },
+    {
+      "front": "Knowing that hidden things still exist",
+      "back": "object permanence"
+    },
+    {
+      "front": "Vygotsky's gap between what a child can do alone and with help",
+      "back": "zone of proximal development"
+    },
+    {
+      "front": "Ainsworth's method for studying attachment",
+      "back": "the Strange Situation"
+    },
+    {
+      "front": "Secure, avoidant and ambivalent are types of",
+      "back": "attachment"
+    },
+    {
+      "front": "Task that tests whether a child knows others can be wrong",
+      "back": "false-belief task"
+    },
+    {
+      "front": "Harlow's monkeys preferred",
+      "back": "a soft cloth mother to a wire one with food"
+    },
+    {
+      "front": "Asch's experiments on line lengths showed",
+      "back": "conformity to a group"
+    },
+    {
+      "front": "Milgram's experiments studied",
+      "back": "obedience to authority"
+    },
+    {
+      "front": "People help less when others are present",
+      "back": "bystander effect"
+    },
+    {
+      "front": "People put in less effort in a group",
+      "back": "social loafing"
+    },
+    {
+      "front": "Discomfort at holding clashing beliefs",
+      "back": "cognitive dissonance"
+    },
+    {
+      "front": "Explaining others' acts by character rather than situation",
+      "back": "fundamental attribution error"
+    },
+    {
+      "front": "Favouring one's own group",
+      "back": "in-group bias"
+    },
+    {
+      "front": "Groups moving to more extreme views after discussion",
+      "back": "group polarisation"
+    },
+    {
+      "front": "Pressure for agreement that stops a group thinking critically",
+      "back": "groupthink"
+    },
+    {
+      "front": "Fear of confirming a negative belief about one's group, harming performance",
+      "back": "stereotype threat"
+    },
+    {
+      "front": "Bandura's Bobo doll showed",
+      "back": "learning by imitation"
+    },
+    {
+      "front": "The Big Five traits",
+      "back": "Openness, conscientiousness, extraversion, agreeableness, neuroticism"
+    },
+    {
+      "front": "Erikson's conflict of adolescence",
+      "back": "Identity versus role confusion"
+    },
+    {
+      "front": "Discovery that many published psychology findings failed when studies were repeated",
+      "back": "replication crisis"
+    }
+  ]
+}

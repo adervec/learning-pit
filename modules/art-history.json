@@ -1,0 +1,101 @@
+{
+  "id": "art-history",
+  "title": "Art History",
+  "description": "Movements, what they wanted, and who led them.",
+  "icon": "🖼",
+  "level": "undergrad",
+  "tags": [
+    "art",
+    "history"
+  ],
+  "cards": [
+    {
+      "front": "Technique of strong light and dark contrast",
+      "back": "chiaroscuro"
+    },
+    {
+      "front": "Painting into wet plaster",
+      "back": "fresco"
+    },
+    {
+      "front": "Mathematical method of depth shown by Brunelleschi",
+      "back": "linear perspective"
+    },
+    {
+      "front": "Leonardo's soft blurring of edges",
+      "back": "sfumato"
+    },
+    {
+      "front": "Movement of Caravaggio, Bernini and Rubens",
+      "back": "Baroque"
+    },
+    {
+      "front": "Light, playful court style of Watteau and Fragonard",
+      "back": "Rococo"
+    },
+    {
+      "front": "Movement of David that looked back to antiquity",
+      "back": "Neoclassicism"
+    },
+    {
+      "front": "Movement of Delacroix and Friedrich",
+      "back": "Romanticism"
+    },
+    {
+      "front": "Movement of Courbet, painting ordinary life",
+      "back": "Realism"
+    },
+    {
+      "front": "Painting that gave Impressionism its name",
+      "back": "Monet's Impression, Sunrise"
+    },
+    {
+      "front": "Seurat's technique of small dots",
+      "back": "pointillism"
+    },
+    {
+      "front": "Movement of Picasso and Braque",
+      "back": "Cubism"
+    },
+    {
+      "front": "Movement of Matisse and Derain, named after wild beasts",
+      "back": "Fauvism"
+    },
+    {
+      "front": "Movement of Dalí and Magritte",
+      "back": "Surrealism"
+    },
+    {
+      "front": "Duchamp's urinal of 1917",
+      "back": "Fountain"
+    },
+    {
+      "front": "What is a readymade?",
+      "back": "An ordinary object presented as art"
+    },
+    {
+      "front": "German school of design, 1919–1933",
+      "back": "the Bauhaus"
+    },
+    {
+      "front": "Movement of Pollock and Rothko",
+      "back": "Abstract Expressionism"
+    },
+    {
+      "front": "Movement of Warhol and Lichtenstein",
+      "back": "Pop Art"
+    },
+    {
+      "front": "Japanese woodblock prints of the \"floating world\"",
+      "back": "ukiyo-e"
+    },
+    {
+      "front": "Who wrote the Lives of the Artists in 1550?",
+      "back": "Giorgio Vasari"
+    },
+    {
+      "front": "Method of Panofsky, reading the meaning of images",
+      "back": "iconology"
+    }
+  ]
+}

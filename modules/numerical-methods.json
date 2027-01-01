@@ -1,0 +1,98 @@
+{
+  "id": "numerical-methods",
+  "title": "Numerical Methods",
+  "description": "Getting answers from a machine, and knowing how wrong they are.",
+  "icon": "🖩",
+  "level": "undergrad",
+  "tags": [
+    "maths",
+    "analysis",
+    "computing"
+  ],
+  "cards": [
+    {
+      "front": "Newton's method update",
+      "back": "xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)"
+    },
+    {
+      "front": "Convergence of Newton's method at a simple root",
+      "back": "Quadratic"
+    },
+    {
+      "front": "What does bisection need at the two ends?",
+      "back": "Opposite signs of a continuous function"
+    },
+    {
+      "front": "Convergence of bisection",
+      "back": "Linear, gaining one binary digit a step"
+    },
+    {
+      "front": "Error of the composite trapezium rule in step h",
+      "back": "O(h²)"
+    },
+    {
+      "front": "Error of the composite Simpson's rule in step h",
+      "back": "O(h⁴)"
+    },
+    {
+      "front": "Global error of Euler's method in step h",
+      "back": "O(h)"
+    },
+    {
+      "front": "Local (one-step) error of classical Runge–Kutta (RK4) in step h",
+      "back": "O(h⁵)"
+    },
+    {
+      "front": "What does a stiff differential equation call for?",
+      "back": "An implicit method"
+    },
+    {
+      "front": "Machine epsilon of double precision, roughly",
+      "back": "2 × 10⁻¹⁶"
+    },
+    {
+      "front": "Loss of digits when subtracting nearly equal numbers",
+      "back": "catastrophic cancellation"
+    },
+    {
+      "front": "Large condition number means",
+      "back": "small input errors can become large output errors"
+    },
+    {
+      "front": "Cost of Gaussian elimination on an n×n matrix",
+      "back": "O(n³)"
+    },
+    {
+      "front": "Why pivot in Gaussian elimination?",
+      "back": "To avoid dividing by small numbers and keep it stable"
+    },
+    {
+      "front": "Factorisation used for symmetric positive definite systems",
+      "back": "Cholesky"
+    },
+    {
+      "front": "Method for least squares that avoids forming AᵀA",
+      "back": "QR factorisation"
+    },
+    {
+      "front": "Method that finds the dominant eigenvalue by repeatedly multiplying by A and rescaling",
+      "back": "Power iteration"
+    },
+    {
+      "front": "Oscillation near the ends with high-degree equally spaced interpolation",
+      "back": "Runge's phenomenon"
+    },
+    {
+      "front": "Interpolation points that tame Runge's phenomenon",
+      "back": "Chebyshev nodes"
+    },
+    {
+      "front": "Cost of the fast Fourier transform",
+      "back": "O(n log n)"
+    },
+    {
+      "front": "Smooth piecewise interpolation by polynomials of degree three",
+      "back": "cubic splines"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "cells-and-food-webs",
+  "title": "Cells and Food Webs",
+  "description": "The unit of life, and who eats whom.",
+  "icon": "🦠",
+  "level": "middle",
+  "tags": [
+    "science",
+    "biology"
+  ],
+  "cards": [
+    {
+      "front": "What are all living things made of?",
+      "back": "Cells"
+    },
+    {
+      "front": "Which part of a cell holds the DNA, in plants and animals?",
+      "back": "The nucleus"
+    },
+    {
+      "front": "Which part controls what enters and leaves a cell?",
+      "back": "The cell membrane"
+    },
+    {
+      "front": "What do plant cells have outside the membrane that animal cells lack?",
+      "back": "A cell wall"
+    },
+    {
+      "front": "Where does photosynthesis happen?",
+      "back": "In chloroplasts"
+    },
+    {
+      "front": "What do plants take in for photosynthesis?",
+      "back": "Carbon dioxide and water, with light"
+    },
+    {
+      "front": "What does photosynthesis make?",
+      "back": "Glucose and oxygen"
+    },
+    {
+      "front": "Process that releases energy from glucose in cells",
+      "back": "respiration"
+    },
+    {
+      "front": "A living thing that makes its own food",
+      "back": "producer"
+    },
+    {
+      "front": "An animal that eats only plants",
+      "back": "herbivore"
+    },
+    {
+      "front": "An animal that eats only other animals",
+      "back": "carnivore"
+    },
+    {
+      "front": "Living things that break down dead matter",
+      "back": "decomposers"
+    },
+    {
+      "front": "What do the arrows in a food chain show?",
+      "back": "The way energy flows"
+    },
+    {
+      "front": "Group of different tissues working together as one, such as the heart",
+      "back": "organ"
+    },
+    {
+      "front": "What carries oxygen in the blood?",
+      "back": "Red blood cells"
+    },
+    {
+      "front": "Where does oxygen pass into the blood?",
+      "back": "In the air sacs of the lungs"
+    },
+    {
+      "front": "Change in a species over many generations",
+      "back": "evolution"
+    },
+    {
+      "front": "Animals with a backbone",
+      "back": "vertebrates"
+    },
+    {
+      "front": "Transfer of pollen from one flower to another",
+      "back": "pollination"
+    },
+    {
+      "front": "Place where a living thing makes its home",
+      "back": "habitat"
+    }
+  ]
+}

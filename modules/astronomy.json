@@ -1,0 +1,97 @@
+{
+  "id": "astronomy",
+  "title": "Astronomy",
+  "description": "Stars, galaxies and how we know their distances.",
+  "icon": "🔭",
+  "level": "secondary",
+  "tags": [
+    "science",
+    "space"
+  ],
+  "cards": [
+    {
+      "front": "What powers the Sun?",
+      "back": "Fusion of hydrogen into helium"
+    },
+    {
+      "front": "Distance from the Earth to the Sun on average, roughly",
+      "back": "150 million km (1 astronomical unit)"
+    },
+    {
+      "front": "Which unit of distance is about 9.5 trillion km?",
+      "back": "A light year"
+    },
+    {
+      "front": "Nearest star to the Sun",
+      "back": "Proxima Centauri"
+    },
+    {
+      "front": "Which galaxy are we in?",
+      "back": "The Milky Way"
+    },
+    {
+      "front": "Nearest large galaxy to ours",
+      "back": "Andromeda"
+    },
+    {
+      "front": "Kepler's first law",
+      "back": "Planets move in ellipses with the Sun at one focus"
+    },
+    {
+      "front": "Kepler's second law",
+      "back": "A planet sweeps out equal areas in equal times"
+    },
+    {
+      "front": "Kepler's third law",
+      "back": "The square of the period is proportional to the cube of the semi-major axis"
+    },
+    {
+      "front": "Are blue stars hotter or cooler than red ones?",
+      "back": "Hotter"
+    },
+    {
+      "front": "What does a star like the Sun end as?",
+      "back": "A white dwarf"
+    },
+    {
+      "front": "What can a very massive star leave behind after a supernova?",
+      "back": "A neutron star or a black hole"
+    },
+    {
+      "front": "What is a pulsar?",
+      "back": "A spinning neutron star whose beam sweeps past us"
+    },
+    {
+      "front": "What does the Hertzsprung–Russell diagram plot?",
+      "back": "Brightness of stars against temperature"
+    },
+    {
+      "front": "How is the distance to nearby stars measured directly?",
+      "back": "By parallax"
+    },
+    {
+      "front": "What causes the phases of the Moon?",
+      "back": "We see different parts of its sunlit half as it orbits"
+    },
+    {
+      "front": "When can a solar eclipse happen?",
+      "back": "At new moon"
+    },
+    {
+      "front": "When can a lunar eclipse happen?",
+      "back": "At full moon"
+    },
+    {
+      "front": "What does redshift of distant galaxies tell us?",
+      "back": "The universe is expanding"
+    },
+    {
+      "front": "Age of the universe, roughly",
+      "back": "13.8 billion years"
+    },
+    {
+      "front": "How do most exoplanets found by Kepler show themselves?",
+      "back": "By dimming their star as they cross it"
+    }
+  ]
+}

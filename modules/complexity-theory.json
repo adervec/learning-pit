@@ -1,0 +1,99 @@
+{
+  "id": "complexity-theory",
+  "title": "Complexity Theory",
+  "description": "What can be computed within limits of time, space and luck.",
+  "icon": "⏳",
+  "level": "postgrad",
+  "tags": [
+    "computing",
+    "maths",
+    "logic"
+  ],
+  "cards": [
+    {
+      "front": "Cook–Levin theorem",
+      "back": "SAT is NP-complete"
+    },
+    {
+      "front": "Time hierarchy theorem, in words",
+      "back": "Sufficiently more time lets you decide strictly more problems",
+      "note": "For deterministic machines, more than a log factor extra is enough."
+    },
+    {
+      "front": "Savitch's theorem",
+      "back": "NSPACE(s) ⊆ DSPACE(s²) for s ≥ log n"
+    },
+    {
+      "front": "Immerman–Szelepcsényi theorem",
+      "back": "NL = coNL"
+    },
+    {
+      "front": "What is PSPACE-complete about quantified Boolean formulas?",
+      "back": "Deciding whether one is true (TQBF)"
+    },
+    {
+      "front": "IP equals which class?",
+      "back": "PSPACE"
+    },
+    {
+      "front": "What is the class BPP?",
+      "back": "Problems solved in polynomial time by a randomised machine with error at most 1/3"
+    },
+    {
+      "front": "Is BPP known to be inside the polynomial hierarchy?",
+      "back": "Yes, in its second level (Sipser–Gács–Lautemann)"
+    },
+    {
+      "front": "What would P = NP do to the polynomial hierarchy?",
+      "back": "Collapse it to P"
+    },
+    {
+      "front": "Ladner's theorem",
+      "back": "If P ≠ NP, some problems in NP are neither in P nor NP-complete"
+    },
+    {
+      "front": "Why can relativising proofs not settle P versus NP?",
+      "back": "Oracles exist that make it true and others that make it false (Baker–Gill–Solovay)"
+    },
+    {
+      "front": "PCP theorem",
+      "back": "NP = PCP(O(log n), O(1))"
+    },
+    {
+      "front": "What does the PCP theorem imply about approximation?",
+      "back": "Some optimisation problems are NP-hard even to approximate closely"
+    },
+    {
+      "front": "Karp–Lipton theorem",
+      "back": "If NP ⊆ P/poly, the polynomial hierarchy collapses to its second level"
+    },
+    {
+      "front": "What does P/poly allow?",
+      "back": "Polynomial advice depending only on the input length, or equivalently polynomial-size circuits"
+    },
+    {
+      "front": "Håstad's result on parity",
+      "back": "Constant-depth circuits of AND, OR and NOT gates need exponential size for it"
+    },
+    {
+      "front": "Razborov–Rudich barrier",
+      "back": "Natural proofs cannot give strong circuit bounds if strong pseudorandom functions exist"
+    },
+    {
+      "front": "Toda's theorem",
+      "back": "The polynomial hierarchy is contained in P^#P"
+    },
+    {
+      "front": "Valiant's #P-complete problem about matrices",
+      "back": "The permanent of a 0–1 matrix"
+    },
+    {
+      "front": "Exponential time hypothesis",
+      "back": "3-SAT needs time 2^(Ω(n))"
+    },
+    {
+      "front": "Quantum analogue of BPP",
+      "back": "BQP"
+    }
+  ]
+}

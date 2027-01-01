@@ -1,0 +1,94 @@
+{
+  "id": "continents-oceans",
+  "title": "Continents and Oceans",
+  "description": "The big pieces of the map.",
+  "icon": "🌏",
+  "level": "primary",
+  "tags": [
+    "geography",
+    "kids"
+  ],
+  "cards": [
+    {
+      "front": "How many continents are usually taught in English-speaking schools?",
+      "back": "7"
+    },
+    {
+      "front": "Largest continent",
+      "back": "Asia"
+    },
+    {
+      "front": "Smallest continent, in the seven-continent list",
+      "back": "Australia (Oceania)"
+    },
+    {
+      "front": "Coldest continent",
+      "back": "Antarctica"
+    },
+    {
+      "front": "Continent with the most countries",
+      "back": "Africa"
+    },
+    {
+      "front": "Largest ocean",
+      "back": "the Pacific"
+    },
+    {
+      "front": "Ocean between Europe and North America",
+      "back": "the Atlantic"
+    },
+    {
+      "front": "Ocean between Africa and Australia",
+      "back": "the Indian Ocean"
+    },
+    {
+      "front": "Ocean around the North Pole",
+      "back": "the Arctic Ocean"
+    },
+    {
+      "front": "Line round the middle of the Earth",
+      "back": "the equator"
+    },
+    {
+      "front": "Lines that run from pole to pole on a map",
+      "back": "lines of longitude"
+    },
+    {
+      "front": "Lines that run round the Earth parallel to the equator",
+      "back": "lines of latitude"
+    },
+    {
+      "front": "In which direction does the Sun rise?",
+      "back": "east"
+    },
+    {
+      "front": "In which direction does the Sun set?",
+      "back": "west"
+    },
+    {
+      "front": "On most maps, which direction is at the top?",
+      "back": "north"
+    },
+    {
+      "front": "Which continent is Brazil in?",
+      "back": "South America"
+    },
+    {
+      "front": "Which continent is Egypt mostly in?",
+      "back": "Africa",
+      "note": "Its north-east corner."
+    },
+    {
+      "front": "Which continent is France mostly in?",
+      "back": "Europe"
+    },
+    {
+      "front": "Land with water all round it",
+      "back": "an island"
+    },
+    {
+      "front": "Largest island that is not a continent",
+      "back": "Greenland"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "software-engineering",
+  "title": "Software Engineering",
+  "description": "Changing code for years without breaking it.",
+  "icon": "🛠",
+  "level": "undergrad",
+  "tags": [
+    "computing",
+    "coding"
+  ],
+  "cards": [
+    {
+      "front": "What does a unit test check?",
+      "back": "One small piece of code on its own"
+    },
+    {
+      "front": "What does an integration test check?",
+      "back": "That parts work together"
+    },
+    {
+      "front": "What is a regression?",
+      "back": "Something that used to work and no longer does"
+    },
+    {
+      "front": "What is refactoring?",
+      "back": "Changing the structure of code without changing what it does"
+    },
+    {
+      "front": "What does `git rebase` do?",
+      "back": "Replays commits on top of another base"
+    },
+    {
+      "front": "What does `git bisect` do?",
+      "back": "Finds the commit that introduced a bug by binary search"
+    },
+    {
+      "front": "What is technical debt?",
+      "back": "The future cost of a shortcut taken now"
+    },
+    {
+      "front": "What is continuous integration?",
+      "back": "Building and testing every change as it is merged"
+    },
+    {
+      "front": "Good design has high cohesion and low what?",
+      "back": "coupling"
+    },
+    {
+      "front": "What does the S in SOLID stand for?",
+      "back": "Single responsibility"
+    },
+    {
+      "front": "What does DRY stand for?",
+      "back": "Don't repeat yourself"
+    },
+    {
+      "front": "What does YAGNI stand for?",
+      "back": "You aren't gonna need it"
+    },
+    {
+      "front": "Pattern that makes sure a class has one instance",
+      "back": "Singleton"
+    },
+    {
+      "front": "Pattern in which many objects are told when one changes",
+      "back": "Observer"
+    },
+    {
+      "front": "What is an idempotent operation?",
+      "back": "One that has the same effect done once or many times"
+    },
+    {
+      "front": "In semantic versioning, which number changes for a breaking change?",
+      "back": "The major number"
+    },
+    {
+      "front": "What is a race condition?",
+      "back": "A result that depends on the timing of concurrent steps"
+    },
+    {
+      "front": "Brooks's law",
+      "back": "Adding people to a late software project makes it later"
+    },
+    {
+      "front": "Conway's law",
+      "back": "Systems mirror the communication structure of the organisation that builds them"
+    },
+    {
+      "front": "What is dependency injection?",
+      "back": "Passing a component what it needs instead of letting it create it"
+    },
+    {
+      "front": "What does a feature flag allow?",
+      "back": "Turning a feature on or off without a new release"
+    }
+  ]
+}

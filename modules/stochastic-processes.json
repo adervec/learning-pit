@@ -1,0 +1,102 @@
+{
+  "id": "stochastic-processes",
+  "title": "Probability and Stochastic Processes",
+  "description": "Martingales, Brownian motion and Itô's formula.",
+  "icon": "🎰",
+  "level": "postgrad",
+  "tags": [
+    "maths",
+    "analysis",
+    "statistics"
+  ],
+  "cards": [
+    {
+      "front": "Conditional expectation E(X | 𝒢) is which kind of random variable?",
+      "back": "A 𝒢-measurable one with the same integral as X over every set in 𝒢"
+    },
+    {
+      "front": "Martingale property",
+      "back": "E(Mₙ₊₁ | ℱₙ) = Mₙ"
+    },
+    {
+      "front": "Doob's optional stopping theorem for a bounded stopping time T",
+      "back": "E(M_T) = E(M₀)"
+    },
+    {
+      "front": "Martingale convergence theorem",
+      "back": "An L¹-bounded martingale converges almost surely"
+    },
+    {
+      "front": "Borel–Cantelli lemma, first half",
+      "back": "If Σ P(Aₙ) < ∞, almost surely only finitely many Aₙ happen"
+    },
+    {
+      "front": "Extra condition in the second Borel–Cantelli lemma",
+      "back": "Independence of the events"
+    },
+    {
+      "front": "Kolmogorov's zero–one law",
+      "back": "A tail event of independent variables has probability 0 or 1"
+    },
+    {
+      "front": "Strong law of large numbers for iid variables needs",
+      "back": "a finite mean"
+    },
+    {
+      "front": "Pólya: in which dimensions is simple random walk recurrent?",
+      "back": "1 and 2"
+    },
+    {
+      "front": "Stationary distribution π of a Markov chain with matrix P",
+      "back": "πP = π"
+    },
+    {
+      "front": "Convergence to stationarity needs an irreducible positive recurrent chain to be",
+      "back": "aperiodic"
+    },
+    {
+      "front": "Memoryless continuous distribution",
+      "back": "Exponential"
+    },
+    {
+      "front": "Distribution of B_t − B_s for Brownian motion, s < t",
+      "back": "Normal, mean 0, variance t − s"
+    },
+    {
+      "front": "Brownian paths are almost surely continuous and nowhere",
+      "back": "differentiable"
+    },
+    {
+      "front": "Quadratic variation of Brownian motion on [0, t]",
+      "back": "t"
+    },
+    {
+      "front": "Itô's formula for f(B_t)",
+      "back": "df = f′(B_t) dB_t + ½f″(B_t) dt"
+    },
+    {
+      "front": "Itô isometry",
+      "back": "E[(∫ H dB)²] = E[∫ H² dt]"
+    },
+    {
+      "front": "Is B_t² a martingale?",
+      "back": "No, but B_t² − t is"
+    },
+    {
+      "front": "Lévy's characterisation of Brownian motion",
+      "back": "A continuous local martingale from 0 with quadratic variation t"
+    },
+    {
+      "front": "Girsanov's theorem changes",
+      "back": "the drift, by changing the measure"
+    },
+    {
+      "front": "Solution of dS = μS dt + σS dB",
+      "back": "S₀ exp((μ − σ²/2)t + σB_t)"
+    },
+    {
+      "front": "Donsker's theorem",
+      "back": "Rescaled random walks with iid steps of mean zero and finite variance converge in distribution to Brownian motion"
+    }
+  ]
+}

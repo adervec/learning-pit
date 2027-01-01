@@ -1,0 +1,100 @@
+{
+  "id": "classical-history",
+  "title": "Greece and Rome",
+  "description": "Sources, institutions and turning points.",
+  "icon": "🏺",
+  "level": "undergrad",
+  "tags": [
+    "history"
+  ],
+  "cards": [
+    {
+      "front": "Who wrote the history of the Persian Wars?",
+      "back": "Herodotus"
+    },
+    {
+      "front": "Who wrote the history of the Peloponnesian War?",
+      "back": "Thucydides"
+    },
+    {
+      "front": "Battle of 490 BC where Athens beat the Persians on land",
+      "back": "Marathon"
+    },
+    {
+      "front": "Naval battle of 480 BC that saved Greece",
+      "back": "Salamis"
+    },
+    {
+      "front": "Reformer of 508 BC credited with Athenian democracy",
+      "back": "Cleisthenes"
+    },
+    {
+      "front": "Vote that could exile a citizen of Athens for ten years",
+      "back": "ostracism"
+    },
+    {
+      "front": "Alliance of sea states led by Athens",
+      "back": "Delian League"
+    },
+    {
+      "front": "Unfree farming population under Sparta",
+      "back": "helots"
+    },
+    {
+      "front": "Alexander's death and place",
+      "back": "323 BC, in Babylon"
+    },
+    {
+      "front": "Dynasty that ruled Egypt after Alexander",
+      "back": "the Ptolemies"
+    },
+    {
+      "front": "Date given by tradition for the founding of Rome",
+      "back": "753 BC"
+    },
+    {
+      "front": "Two chief magistrates of the Roman Republic, elected yearly",
+      "back": "consuls"
+    },
+    {
+      "front": "Officials who could veto on behalf of the plebs",
+      "back": "tribunes"
+    },
+    {
+      "front": "Rome's three long conflicts with Carthage",
+      "back": "the Punic Wars"
+    },
+    {
+      "front": "Battle of 216 BC where Hannibal crushed a Roman army",
+      "back": "Cannae"
+    },
+    {
+      "front": "Brothers whose land reforms ended in their killing",
+      "back": "the Gracchi"
+    },
+    {
+      "front": "Battle of 31 BC that decided the civil wars",
+      "back": "Actium"
+    },
+    {
+      "front": "Two centuries of relative peace from Augustus on",
+      "back": "Pax Romana"
+    },
+    {
+      "front": "Emperor under whom the empire was largest, in 117",
+      "back": "Trajan"
+    },
+    {
+      "front": "Emperor who split rule among four, the tetrarchy",
+      "back": "Diocletian"
+    },
+    {
+      "front": "Agreement of 313 that gave Christians toleration",
+      "back": "the Edict of Milan"
+    },
+    {
+      "front": "Emperor who had Roman law codified in the 6th century",
+      "back": "Justinian"
+    }
+  ]
+}

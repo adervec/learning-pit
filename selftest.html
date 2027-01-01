@@ -1715,25 +1715,58 @@ try {
   await click('[data-act="back"]', 200);
   check(!!$('details.shelf[open]'), 'and is still open on the way back');
 
-  // ---- 74c1. pure mathematics, as one path ----
+  // ---- 74c1. the learning tree, the exam, and skipping what is known ----
   {
+    const ok = (m, good) => check(good, m), no = bad;      // here: what should be true, then whether it is
     await boot();
-    await click('[data-act="maths"]'); await wait(200);
-    const nodes = () => [...doc().querySelectorAll('.mnode')].map(n => n.dataset.id);
-    const nexts = () => [...doc().querySelectorAll('.mnodes.next .mnode')].map(n => n.dataset.id);
-    const start = async l => { const s = $('#mfrom'); s.value = l; s.dispatchEvent(new (frame.contentWindow.Event)('change')); await wait(200); };
-    ok('the maths path runs from counting to postgraduate', nodes().includes('counting') && nodes().includes('algebraic-geometry'));
-    await start('early');
-    ok('a beginner is sent to counting first', nexts()[0] === 'counting' && !nexts().includes('first-sums'));
-    await start('postgrad');
-    ok('starting at postgraduate offers postgraduate topics', nexts().length === 3 && nexts().includes('commutative-algebra') && !nexts().includes('counting'));
-    ok('and each says what it builds on', $('.mnodes.next').textContent.includes('Rings and Modules'));
-    await click('[data-act="strand"][data-k="logic"]'); await wait(200);
-    ok('a strand narrows the path', nodes().includes('set-theory') && !nodes().slice(3).includes('topology'));
-    await click('.mnode[data-id="set-theory"]'); await wait(200);
-    ok('a module shows its neighbours on the path', $('.mlinks')?.textContent.includes('Model Theory'));
-    await click('[data-act="back"]'); await wait(200);
-    ok('and back returns to the path', !!$('#mfrom'));
+    const me = () => { const s = JSON.parse(frame.contentWindow.localStorage.getItem('pit.v1')); return s.profiles[s.active]; };
+    const node = id => $('.tree .tnode[data-id="' + id + '"]');
+    const openModule = async id => { const b = doc().createElement('button'); b.dataset.act = 'open'; b.dataset.id = id; $('#app').append(b); b.click(); await wait(200); };
+    await click('[data-act="tree"]');
+    ok('the tree opens on the subjects', doc().querySelectorAll('.subject').length === 6);
+    await click('.subject[data-k="maths"]');
+    await click('[data-act="strand"][data-k="analysis"]');
+    ok('a strand is drawn with its branches', !!node('calculus') && doc().querySelectorAll('.tree path').length > 8);
+    ok('what is not ready says what comes first', node('real-analysis').classList.contains('later') && node('real-analysis').textContent.includes('Calculus'));
+    await openModule('calculus');
+    await click('[data-act="know"]');
+    ok('a module can be marked as known without an exam', me().done.calculus.how === 'known' && $('.standing').classList.contains('done'));
+    await openModule('times-tables');
+    ok('and what it builds on counts as known', $('.standing').textContent.includes('because Calculus is done'));
+    await openModule('calculus');
+    await click('[data-act="unknow"]');
+    ok('which can be taken back', me().done.calculus.how === '' && !!$('[data-act="know"]'));
+    // Sit the exam twice: once all wrong, once all right.
+    await openModule('sets-and-proof');
+    const file = await (await fetch('modules/sets-and-proof.json')).json();
+    const plain = x => { const d = document.createElement('div'); d.innerHTML = x; return d.textContent.trim(); };
+    const sit = async good => {
+      await click(good ? '[data-act="again"]' : '[data-act="sitexam"]');
+      let n = 0, told = false;
+      while ($('[data-act="examnext"]') && n < 30) {
+        const q = $('.face').textContent.trim(), card = file.cards.find(c => plain(c.front.replace(/</g, '&lt;')) === q), opts = [...doc().querySelectorAll('.opt')];
+        if (!card) { no('the exam asks a card of the module: ' + q); return n; }
+        if (!n) ok('an answer is needed before going on', $('[data-act="examnext"]').disabled);
+        opts.find(o => (o.textContent.trim() === card.back) === good).click();
+        told ||= !!$('.opt.right, .opt.wrong');
+        $('[data-act="examnext"]').click(); n++; await wait(30);
+      }
+      if (!good) ok('the exam tells nothing before the end', !told);
+      return n;
+    };
+    const before = JSON.stringify(me().srs);
+    ok('the exam asks twenty', await sit(false) === 20);
+    ok('a failed exam passes nothing', $('#app').textContent.includes('0/20') && !me().done['sets-and-proof']);
+    ok('and shows what went wrong', doc().querySelectorAll('.missed').length === 20 && !!$('[data-act="examstudy"]'));
+    await sit(true);
+    ok('a good one passes the module', me().done['sets-and-proof']?.how === 'exam' && me().done['sets-and-proof'].right === 20);
+    ok('and the schedule is untouched', JSON.stringify(me().srs) === before);
+    await click('[data-act="certificate"]');
+    ok('a pass earns a certificate', $('.cert').textContent.includes('passed'));
+    await openModule('sets-and-proof');
+    ok('the module says it is passed', $('.standing').textContent.includes('20 of 20'));
+    await click('.mlinks [data-act="treesubject"]');
+    ok('and so does the tree', node('sets-and-proof').classList.contains('passed'));
   }
 
   // ---- 74c2. the whole app by voice, with a scripted recogniser in place of Chrome's ----

@@ -1,0 +1,61 @@
+{
+  "id": "rhymes",
+  "title": "Rhymes",
+  "description": "Words that sound the same at the end.",
+  "icon": "🎵",
+  "level": "early",
+  "tags": [
+    "words",
+    "kids"
+  ],
+  "cards": [
+    {
+      "front": "What rhymes with cat: hat or dog?",
+      "back": "hat"
+    },
+    {
+      "front": "What rhymes with sun: moon or run?",
+      "back": "run"
+    },
+    {
+      "front": "What rhymes with bee: tree or bird?",
+      "back": "tree"
+    },
+    {
+      "front": "What rhymes with fox: box or wolf?",
+      "back": "box"
+    },
+    {
+      "front": "What rhymes with star: car or sky?",
+      "back": "car"
+    },
+    {
+      "front": "What rhymes with house: home or mouse?",
+      "back": "mouse"
+    },
+    {
+      "front": "What rhymes with cake: lake or bread?",
+      "back": "lake"
+    },
+    {
+      "front": "What rhymes with king: queen or ring?",
+      "back": "ring"
+    },
+    {
+      "front": "What rhymes with bear: chair or cave?",
+      "back": "chair"
+    },
+    {
+      "front": "What rhymes with boat: goat or ship?",
+      "back": "goat"
+    },
+    {
+      "front": "What rhymes with moon: night or spoon?",
+      "back": "spoon"
+    },
+    {
+      "front": "What rhymes with frog: log or toad?",
+      "back": "log"
+    }
+  ]
+}

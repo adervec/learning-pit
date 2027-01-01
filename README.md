@@ -134,8 +134,10 @@ A module can carry a **`level`** — `early` (3–6), `primary` (6–11), `middl
 (14–18), `undergrad` (university years 1–2), `advanced` (years 3–4) or `postgrad`. It drives the level
 picker on the home screen, and kid mode never shows the last three.
 
-**Pure mathematics** is also one path, from counting to algebraic geometry: a screen that shows each
-maths module by level and strand, what it builds on, how much of it you have met, and what to do next.
+The **learning tree** shows how the modules lead to each other: six subjects, each from the early years to
+postgraduate, with what every module builds on. **Pass** a module with its exam (up to 20 questions, 80% to
+pass, different each time), or press **I know this already** to skip it. Either way everything it builds on counts
+as known too, so passing calculus settles the times tables.
 
 A module can carry a **`lang`** tag (`"fr"`, `"de-AT"`): cards are then read aloud as that
 language, with a matching voice picked automatically — the difference between hearing *le chat*

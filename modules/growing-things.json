@@ -1,0 +1,62 @@
+{
+  "id": "growing-things",
+  "title": "Growing Things",
+  "description": "Seeds, plants and baby animals.",
+  "icon": "🌱",
+  "level": "early",
+  "tags": [
+    "science",
+    "kids",
+    "nature"
+  ],
+  "cards": [
+    {
+      "front": "What does a seed grow into?",
+      "back": "a plant"
+    },
+    {
+      "front": "What do plants drink?",
+      "back": "water"
+    },
+    {
+      "front": "Which part of a plant is under the ground?",
+      "back": "the roots"
+    },
+    {
+      "front": "What colour are most leaves?",
+      "back": "green"
+    },
+    {
+      "front": "A baby cat is called a",
+      "back": "kitten"
+    },
+    {
+      "front": "A baby dog is called a",
+      "back": "puppy"
+    },
+    {
+      "front": "A baby cow is called a",
+      "back": "calf"
+    },
+    {
+      "front": "A baby sheep is called a",
+      "back": "lamb"
+    },
+    {
+      "front": "A baby duck is called a",
+      "back": "duckling"
+    },
+    {
+      "front": "What comes out of a hen's egg?",
+      "back": "a chick"
+    },
+    {
+      "front": "What does a tiny acorn grow into?",
+      "back": "an oak tree"
+    },
+    {
+      "front": "Where do apples grow?",
+      "back": "on trees"
+    }
+  ]
+}

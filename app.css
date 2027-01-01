@@ -656,21 +656,38 @@ body.voice .sheet { padding-bottom: 76px; }
 .map .squares rect { fill: none; stroke: var(--dim); stroke-width: 1; stroke-opacity: .5; vector-effect: non-scaling-stroke; }
 .map .squares text { fill: var(--ink); font-weight: 700; pointer-events: none; }
 
-/* Pure mathematics as one path */
+/* The learning tree */
 details.shelf { display: block; }   /* .shelf is also the sticker row, which is a flexbox */
-.mnodes { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); width: 100%; margin-bottom: 8px; }
-.mnodes.next { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
-.mnode {
-  display: grid; grid-template-columns: 28px 1fr; gap: 2px 8px; align-content: space-between; text-align: start; min-height: 76px;
+.tree { position: relative; margin-top: 4px; }
+.tree svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.tree path { fill: none; stroke: var(--edge); stroke-width: 2.5; }
+.tree path.lit { stroke: var(--good); }
+.tree h3 { position: relative; display: table; margin: 22px 0 10px; padding: 2px 8px 2px 0; background: var(--bg); color: var(--dim); font-size: .85rem; font-weight: 600; }
+.trow { position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 30px; }
+.trow .tnode { flex: 1 1 150px; max-width: 200px; }
+.tnext, .subjects { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-bottom: 14px; }
+.tnode {
+  position: relative; display: grid; grid-template-columns: 26px 1fr; column-gap: 8px; align-content: center; text-align: start; min-height: 64px;
   padding: 10px 12px; font: inherit; color: var(--ink); cursor: pointer;
-  background: var(--surface); border: 1px solid var(--edge); border-radius: 14px;
+  background: var(--surface); border: 1.5px solid var(--edge); border-radius: 14px;
 }
-.mnode .tile-title { font-size: .95rem; line-height: 1.25; padding: 0; display: block; overflow-wrap: anywhere; }
-.mnode small { display: block; color: var(--dim); font-size: .78rem; line-height: 1.3; margin-top: 2px; }
-.mnode > .bar { grid-column: 1 / -1; height: 5px; background: var(--edge); display: block; margin-top: 6px; }
-.mnode.met { border-color: var(--goodline); }
-.mnode.met > .bar i { background: var(--good); }
-.mglyph { font-size: 1.1rem; line-height: 1.25; text-align: center; color: var(--cyan); }
-.maths-door small { color: var(--dim); font-weight: 400; margin-inline-start: 8px; }
-.maths-door { margin-bottom: 14px; }
+.tnode .ticon { grid-row: span 2; align-self: center; text-align: center; font-size: 1.25rem; overflow: hidden; }
+.tnode .tile-title { font-size: .93rem; line-height: 1.25; padding: 0; overflow-wrap: anywhere; }
+.tnode small { grid-column: 2; color: var(--dim); font-size: .78rem; line-height: 1.3; margin-top: 2px; }
+.tnode > .bar { grid-column: 1 / -1; height: 5px; margin-top: 8px; background: var(--edge); }
+.tnode.open, .tnode.learning, .tnode.exam { border-color: var(--cyan); }
+.tnode.exam { border-width: 2.5px; }
+.tnode.passed, .tnode.known { border-color: var(--good); background: color-mix(in srgb, var(--good) 14%, var(--surface)); }
+.tnode.covered { border-color: var(--good); }
+.tnode.later { border-style: dashed; }
+.tnode.later .tile-title, .tnode.later .ticon { opacity: .75; }
+.tree-door { margin-bottom: 14px; }
+.tree-door small { color: var(--dim); font-weight: 400; margin-inline-start: 8px; }
 .mlinks small { color: var(--dim); align-self: center; }
+.standing { margin: 4px 0 14px; }
+.standing p { margin: 0 0 8px; }
+.standing.done p { color: var(--good); }
+.standing .row { align-items: stretch; }
+.standing .btn { flex: 1 1 150px; }
+.standing .btn small { display: block; font-weight: 400; opacity: .8; }
+.opt.chosen { border-color: var(--cyan); background: color-mix(in srgb, var(--cyan) 16%, var(--surface)); }

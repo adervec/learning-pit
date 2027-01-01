@@ -1,6 +1,6 @@
 import { STICKERS, afterName, auditModule, bestTime, bumpStreak, cardKey, cloze, counts, coverage, dayStr, deadlinePlan, decoys, distractors, dueAcross, duplicatesAcross, esc, examScore, examSet, fmt, forecast, growPrompt, hash, hearCommand, hearNumber, ident, judgeTyped,
   letterTiles, mergeConfusions, mergeState, minutesFor, newCards, parseImport, pickSaid, pickSession, plain, rankFor, reminderIcs, schedule, sharpenPrompt, shuffle, slowAfter, spellable, spreadDue, tagTotals, starred, toMarkdown, stickerEarned, troubleSpots,
-  LEVELS, MATHS, STRANDS, atLevel, mathsNext, distanceKm, kidSafe, lineFits, placeGrade, placePoints, stickersFor, validateModule, weekSummary, weeklyTotals, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
+  LEVELS, MET, SUBJECTS, TREE, atLevel, examLength, examNeeds, examPaper, treeNext, treeRows, treeState, distanceKm, kidSafe, lineFits, placeGrade, placePoints, stickersFor, validateModule, weekSummary, weeklyTotals, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
 
 // Every word on screen is written in English straight into the code as t('…') or t.n(one, other, n);
 // font.js swaps in the reader's language from locales/ (machine translated, and it says so). Without
@@ -574,6 +574,7 @@ function renderBar() {
 
 // A thrown render would otherwise leave a blank screen and no explanation.
 addEventListener('error', e => {
+  if (/ResizeObserver loop/.test(e.message)) return;      // the browser saying "next frame", not a fault
   console.error(e.error || e.message);
   if (!document.querySelector('.toast')) toast(t('Something went wrong on that screen.'), t('Reload'), () => location.reload());
 });
@@ -639,7 +640,7 @@ function draw() {
   if (v.name === 'home') return home();
   if (v.name === 'module') return moduleView(v.id);
   if (v.name === 'voice') return voiceScreen();
-  if (v.name === 'maths') return mathsScreen();
+  if (v.name === 'tree') return v.subject ? subjectScreen() : treeScreen();
   if (v.name === 'session') {
     if (!session) { view = { name: 'home' }; return home(); }   // a stale entry in the history
     return session.game.frame();
@@ -674,22 +675,22 @@ function daysAgo(days) {
 
 function tile(m) {
   const c = counts(m.cards, P().srs, m.id);
-  const pct = Math.round((c.learned / c.total) * 100);
+  const how = doneHow(m.id), pct = how ? 100 : Math.round((c.learned / c.total) * 100);
   const seen = lastStudied(m);
   return `<button class="tile ${opt().kid ? 'big-icon' : ''}" data-act="open" data-id="${esc(m.id)}">
     <span class="tile-icon" aria-hidden="true">${esc(m.icon || '◈')}</span>
     <span class="tile-title">${esc(m.title)}</span>
     <span class="tile-sub">${t.n('{n} card', '{n} cards', c.total)}${m.tags.length ? ' · ' + esc(m.tags.slice(0, 2).join(' · ')) : ''}</span>
     ${deadlines()[m.id] ? `<span class="tile-sub deadline">📅 ${t('by {date}', { date: esc(dayLabel(deadlines()[m.id])) })}</span>` : ''}
-    <span class="ring" style="--pct:${pct}"><i>${c.due + c.fresh || '✓'}</i></span>
-    <span class="tile-sub dim">${c.due + c.fresh ? t('{due} due · {fresh} new', { due: c.due, fresh: c.fresh }) : t('all rested')}${
+    <span class="ring" style="--pct:${pct}"><i>${how ? '✓' : c.due + c.fresh || '✓'}</i></span>
+    <span class="tile-sub dim">${how ? (how === 'exam' ? '🎓 ' + t('passed') : t('known already')) : c.due + c.fresh ? t('{due} due · {fresh} new', { due: c.due, fresh: c.fresh }) : t('all rested')}${
       seen ? ` · ${esc(seen)}` : ''}</span>
   </button>`;
 }
 
 // Which levels are folded open lasts as long as the visit to the home screen does.
 document.addEventListener('toggle', e => {
-  if (e.target.matches?.('details.shelf') && ['home', 'maths'].includes(view.name)) (view.open ||= {})[e.target.dataset.level] = e.target.open;
+  if (e.target.matches?.('details.shelf') && view.name === 'home') (view.open ||= {})[e.target.dataset.level] = e.target.open;
 }, true);
 
 function libraryHtml(q, tag) {
@@ -804,8 +805,8 @@ function home() {
       return modules.length ? `<button class="btn wide due-all" data-act="learnnew">
         ${t('Learn something new')} <small>${t('nothing is due yet')}</small></button>` : '';
     })()}
-    ${mathsPath().length > 1 ? `<button class="btn wide maths-door" data-act="maths">
-      ∑ ${t('Pure mathematics')} <small>${opt().kid ? t('one step at a time') : t('one path, from counting to postgraduate')}</small></button>` : ''}
+    ${treeHere().length > 1 ? `<button class="btn wide tree-door" data-act="tree">
+      🌳 ${t('Learning tree')} <small>${treeDoor()}</small></button>` : ''}
     ${installPrompt && !opt().kid ? `<button class="linky addcard" data-act="install">⤓ ${t('install on this device')}</button>` : ''}
     ${(() => {
       const n = starred(visible(), P().srs).length;
@@ -942,6 +943,7 @@ function moduleView(id) {
         return asked >= 10 ? `<span><b>${Math.round((100 * right) / asked)}%</b>${t('you get right')}</span>` : '';
       })()}
     </div>
+    ${standing(m)}
     ${deadlineBar(m)}
     <div class="row wrap tagrow">
       <button class="chip ${view.rev ? 'on' : ''}" data-act="rev">⇄ ${view.rev ? t('Answer → question') : t('Question → answer')}</button>
@@ -954,7 +956,7 @@ function moduleView(id) {
         minutesFor(Math.min(opt().size, c.due + c.fresh || c.total), P().stats.sessions) })}</small></button>
     ${gameList(m, 'drill')}
     ${gameList(m, 'play')}
-    ${mathsLinks(m)}
+    ${treeLinks(m)}
     ${(() => {
       // The module's own sore teeth, by lapse count — the schedule knows, the learner should too.
       const rough = troubleSpots([m], P().srs, 3);
@@ -966,7 +968,7 @@ function moduleView(id) {
       </div>`;
     })()}
     <div class="row wrap">
-      ${c.total && c.learned === c.total
+      ${(c.total && c.learned === c.total) || doneHow(m.id) === 'exam'
         ? `<button class="ghost" data-act="certificate" data-id="${esc(m.id)}">🎓 ${t('Print certificate')}</button>` : ''}
       <button class="ghost" data-act="browse" data-id="${esc(m.id)}">${t('Read through')}</button>
       ${visible().length > 1 ? `<button class="ghost" data-act="mixwith" data-id="${esc(m.id)}">${t('Mix with…')}</button>` : ''}
@@ -979,63 +981,147 @@ function moduleView(id) {
     </div>`;
 }
 
-// ---------------- pure mathematics, as one path ----------------
-// The modules live on the shelf like any others; this is the map of how they lead to each other.
+// ---------------- the learning tree ----------------
+// The modules live on the shelf like any others; this is the map of how they lead to each other,
+// and of what this learner has passed, knows already, or is ready for.
 
-const STRAND = () => ({ number: ['#', t('Number')], algebra: ['𝑥', t('Algebra')], space: ['△', t('Shape and space')],
-  analysis: ['∫', t('Analysis')], logic: ['∴', t('Logic and counting')] });
-const mathsPath = () => { const by = new Map(visible().map(m => [m.id, m])); return MATHS.filter(x => by.has(x.id)).map(x => ({ ...x, m: by.get(x.id) })); };
-const mathsMet = m => { const c = counts(m.cards, P().srs, m.id); return c.total ? (c.total - c.fresh) / c.total : 0; };
-const MET = 0.8;       // four cards in five met is enough to build on
-// Where this learner said they start; else the highest level they have begun; else their shelf's level.
-const mathsFrom = path => opt().mathsFrom
-  || LEVELS.filter(l => path.some(x => x.m.level === l && mathsMet(x.m) > 0)).pop() || shelfLevel() || path[0]?.m.level || 'early';
+const SUBJECT = () => ({ maths: ['∑', t('Pure mathematics')], science: ['⚛', t('Science')], computing: ['⌨', t('Computing')],
+  language: ['✎', t('Words and languages')], world: ['◉', t('The world, art and music')], mind: ['◐', t('Mind, money and ideas')] });
+const STRAND = () => ({ number: t('Number'), algebra: t('Algebra'), space: t('Shape and space'), analysis: t('Analysis'),
+  logic: t('Logic and counting'), chance: t('Chance and data'), physics: t('Physics'), chemistry: t('Chemistry'), life: t('Living things'),
+  earth: t('Earth and space'), code: t('Programming'), machines: t('Machines and networks'), theory: t('Theory'), ai: t('AI'),
+  english: t('English'), french: t('French'), spanish: t('Spanish'), german: t('German'), study: t('How language works'),
+  places: t('Places'), past: t('History'), art: t('Art'), music: t('Music'), reason: t('Reasoning'), psyche: t('Mind'), money: t('Money') });
 
-function mathsNode(x, path, more) {
-  const pct = Math.round(mathsMet(x.m) * 100), on = more && x.after.map(a => path.find(y => y.id === a)?.m.title).filter(Boolean);
-  return `<button class="mnode ${pct >= MET * 100 ? 'met' : ''}" data-act="open" data-id="${esc(x.id)}">
-    <span class="mglyph" aria-hidden="true">${STRAND()[x.strand][0]}</span>
-    <span><span class="tile-title">${esc(x.m.title)}</span>${on?.length ? `<small>${t('builds on {modules}', { modules: esc(on.join(', ')) })}</small>` : ''}</span>
-    <i class="bar" role="img" aria-label="${esc(t('{n}% met', { n: pct }))}"><i style="width:${pct}%"></i></i></button>`;
+const doneHow = id => P().done?.[id]?.how || '';
+const treeHere = () => { const by = new Map(visible().map(m => [m.id, m])); return TREE.filter(x => by.has(x.id)).map(x => ({ ...x, m: by.get(x.id) })); };
+const metShare = m => { const c = counts(m.cards, P().srs, m.id); return c.total ? (c.total - c.fresh) / c.total : 0; };
+const levelOf = id => modules.find(m => m.id === id)?.level || 'early';
+// Where this learner said they start in a subject; else the level their shelf is set to, if the subject reaches it.
+function startsAt(subject, tree = treeHere()) {
+  const o = opt(), said = o.from?.[subject] ?? (subject === 'maths' ? o.mathsFrom : '');
+  const has = l => tree.some(x => x.subject === subject && LEVELS.indexOf(x.m.level) >= LEVELS.indexOf(l));
+  return said || (shelfLevel() && has(shelfLevel()) ? shelfLevel() : '');
+}
+function standings(tree = treeHere()) {
+  const met = new Map(tree.map(x => [x.id, metShare(x.m)])), level = new Map(tree.map(x => [x.id, x.m.level]));
+  return treeState(tree, { level: id => level.get(id), done: P().done, met: id => met.get(id) || 0,
+    from: Object.fromEntries(SUBJECTS.map(k => [k, startsAt(k, tree)])) });
+}
+const isSettled = (at, id) => doneHow(id) || ['passed', 'known', 'covered'].includes(at.get(id)?.is);
+const titleOf = id => modules.find(m => m.id === id)?.title || id;
+
+function treeDoor() {
+  const tree = treeHere(), at = standings(tree), n = tree.filter(x => at.get(x.id).is === 'passed').length;
+  const next = treeNext(tree, at, levelOf, 1)[0];
+  return `${n ? t.n('{n} exam passed', '{n} exams passed', n) + ' · ' : ''}${next ? t('next: {module}', { module: esc(next.m.title) }) : t('all done')}`;
 }
 
-function mathsScreen() {
-  const path = mathsPath(), from = mathsFrom(path), by = Object.fromEntries(path.map(x => [x.id, x]));
-  const next = mathsNext(path, id => by[id] ? by[id].m.level || 'early' : 'early', id => !by[id] || mathsMet(by[id].m) >= MET, from);
-  const due = dueEverything().filter(c => by[c.mid]).length, strand = view.strand || '';
-  const levels = LEVELS.filter(l => path.some(x => (x.m.level || 'early') === l));
-  const here = next[0] ? next[0].m.level || 'early' : from;
+
+function treeNode(x, st) {
+  const pct = Math.round(st.met * 100), is = st.is;
+  const line = { passed: '🎓 ' + t('passed'), known: '✓ ' + t('known already'), covered: '✓ ' + t('counts as known'), exam: t('ready for the exam'),
+    learning: t('{n}% met', { n: pct }), open: t('ready to start'), later: t('after {modules}', { modules: esc(st.needs.map(titleOf).join(', ')) }) }[is];
+  return `<button class="tnode ${is}" data-act="open" data-id="${esc(x.id)}">
+    <span class="ticon" aria-hidden="true">${esc(x.m.icon || '◈')}</span>
+    <span class="tile-title">${esc(x.m.title)}</span><small>${line}</small>
+    ${is === 'learning' || is === 'exam' ? `<i class="bar" aria-hidden="true"><i style="width:${pct}%"></i></i>` : ''}</button>`;
+}
+const nextNodes = (list, at) => list.length ? `<h2>${t('Next for you')}</h2><div class="tnext">${list.map(x => treeNode(x, at.get(x.id))).join('')}</div>` : '';
+
+function treeScreen() {
+  const tree = treeHere(), at = standings(tree), S = SUBJECT();
   app.innerHTML = `
     <button class="back" data-act="back">‹ ${t('back')}</button>
-    <h1>${t('Pure mathematics')}</h1>
-    <p class="lede">${t('One path in {n} modules. Each says what it builds on; nothing is locked.', { n: path.length })}</p>
-    <label class="row">${t('Start from')}
-      <select id="mfrom" data-tiles>${levels.map(l => `<option value="${l}" ${l === from ? 'selected' : ''}>${LEVEL_NAMES()[l]}</option>`).join('')}</select></label>
-    ${due ? `<button class="btn wide due-all" data-act="mathsdue">${t('Review {n} due', { n: due })}</button>` : ''}
-    ${next.length ? `<h2>${t('Next for you')}</h2><div class="mnodes next">${next.map(x => mathsNode(x, path, true)).join('')}</div>`
-      : `<p class="lede">${t('You have met everything from here on.')}</p>`}
-    <h2>${t('The whole path')}</h2>
-    <div class="row wrap tagrow">${STRANDS.filter(k => path.some(x => x.strand === k)).map(k =>
-      `<button class="chip ${k === strand ? 'on' : ''}" data-act="strand" data-k="${k}" aria-pressed="${k === strand}"><span aria-hidden="true">${STRAND()[k][0]}</span> ${STRAND()[k][1]}</button>`).join('')}</div>
-    ${levels.map(l => {
-      const all = path.filter(x => (x.m.level || 'early') === l), some = all.filter(x => !strand || x.strand === strand);
-      return !some.length ? '' : `<details class="shelf" data-level="${l}" ${view.open?.[l] ?? (l === here) ? 'open' : ''}>
-        <summary><b>${LEVEL_NAMES()[l]}</b> <small>${t('{done} of {n} met', { done: some.filter(x => mathsMet(x.m) >= MET).length, n: some.length })}</small></summary>
-        <div class="mnodes">${some.map(x => mathsNode(x, path)).join('')}</div></details>`;
-    }).join('')}`;
-  document.getElementById('mfrom').addEventListener('change', e => { view.open = {}; setOpt({ mathsFrom: e.target.value }); render(); });
+    <h1>${t('Learning tree')}</h1>
+    <p class="lede">${opt().kid ? t('one step at a time') : t('Pass a module with its exam, or mark it as known. Either way, everything it builds on counts as known too.')}</p>
+    ${nextNodes(treeNext(tree, at, levelOf, 2), at)}
+    <h2>${t('Subjects')}</h2>
+    <div class="subjects">${SUBJECTS.filter(k => tree.some(x => x.subject === k)).map(k => {
+      const all = tree.filter(x => x.subject === k), n = all.filter(x => isSettled(at, x.id)).length;
+      return `<button class="tnode subject" data-act="treesubject" data-k="${k}"><span class="ticon" aria-hidden="true">${S[k][0]}</span>
+        <span class="tile-title">${S[k][1]}</span><small>${t('{done} of {n} done', { done: n, n: all.length })}</small>
+        <i class="bar" aria-hidden="true"><i style="width:${Math.round(100 * n / all.length)}%"></i></i></button>`;
+    }).join('')}</div>`;
 }
 
-// On a module's own page: the steps either side of it.
-function mathsLinks(m) {
-  const path = mathsPath(), x = path.find(y => y.id === m.id);
+function subjectScreen() {
+  const all = treeHere(), at = standings(all), k = view.subject, tree = all.filter(x => x.subject === k);
+  if (!tree.length) { view = { name: 'tree' }; return treeScreen(); }
+  const next = treeNext(tree, at, levelOf, 3), strands = [...new Set(TREE.filter(x => x.subject === k).map(x => x.strand))].filter(r => tree.some(x => x.strand === r));
+  const strand = strands.includes(view.strand) ? view.strand : next[0]?.strand || strands[0], mine = tree.filter(x => x.strand === strand);
+  const levels = LEVELS.filter(l => tree.some(x => x.m.level === l)), from = startsAt(k, all) || levels[0];
+  const due = dueEverything().filter(c => tree.some(x => x.id === c.mid)).length;
+  app.innerHTML = `
+    <button class="back" data-act="back">‹ ${t('back')}</button>
+    <h1>${SUBJECT()[k][1]}</h1>
+    ${levels.length > 1 ? `<label class="row">${t('Start from')}
+      <select id="tfrom" data-tiles>${levels.map(l => `<option value="${l}" ${l === from ? 'selected' : ''}>${LEVEL_NAMES()[l]}</option>`).join('')}</select></label>` : ''}
+    ${due ? `<button class="btn wide due-all" data-act="subjectdue" data-k="${k}">${t('Review {n} due', { n: due })}</button>` : ''}
+    ${nextNodes(next, at) || `<p class="lede">${t('Everything here is done.')}</p>`}
+    <div class="row wrap tagrow strands">${strands.map(r => `<button class="chip ${r === strand ? 'on' : ''}" data-act="strand" data-k="${r}"
+      aria-pressed="${r === strand}">${STRAND()[r]}</button>`).join('')}</div>
+    <div class="tree" id="tree"><svg aria-hidden="true"></svg>${treeRows(mine, levelOf).map(b => `<h3>${LEVEL_NAMES()[b.level]}</h3>
+      ${b.rows.map(row => `<div class="trow">${row.map(x => treeNode(x, at.get(x.id))).join('')}</div>`).join('')}`).join('')}</div>`;
+  document.getElementById('tfrom')?.addEventListener('change', e => { setOpt({ from: { ...opt().from, [k]: e.target.value } }); render(); });
+  drawBranches(mine, at);
+}
+
+// The branches: from each module down to what builds on it. A parent reached through another is left out.
+let branches = null;
+function drawBranches(nodes, at) {
+  branches = () => {
+    const box = document.getElementById('tree');
+    if (!box) return void (branches = null);
+    const svg = box.querySelector('svg'), o = box.getBoundingClientRect(), by = new Map(nodes.map(x => [x.id, x]));
+    const where = id => { const r = box.querySelector(`[data-id="${CSS.escape(id)}"]`).getBoundingClientRect(); return { x: r.left - o.left + r.width / 2, top: r.top - o.top, end: r.bottom - o.top }; };
+    const above = (id, a) => by.get(id).after.some(p => by.has(p) && (p === a || above(p, a)));
+    const lines = nodes.flatMap(x => { const up = x.after.filter(a => by.has(a)); return up.filter(a => !up.some(b => b !== a && above(b, a))).map(a => [a, x.id]); });
+    svg.setAttribute('viewBox', `0 0 ${o.width} ${o.height}`);
+    svg.innerHTML = lines.sort((p, q) => !!isSettled(at, p[0]) - !!isSettled(at, q[0])).map(([a, b]) => { const p = where(a), q = where(b), mid = Math.max(14, (q.top - p.end) / 2);
+      return `<path class="${isSettled(at, a) ? 'lit' : ''}" d="M${p.x} ${p.end}C${p.x} ${p.end + mid} ${q.x} ${q.top - mid} ${q.x} ${q.top}"/>`; }).join('');
+  };
+  branches();
+}
+new ResizeObserver(() => branches?.()).observe(app);
+
+// On a module's own page: where the learner stands with it, and the two ways of being done with it.
+function standing(m) {
+  const d = P().done?.[m.id], st = standings().get(m.id), n = examLength(m), kid = opt().kid;
+  const exam = n ? `<button class="btn ${d?.how ? 'ghost' : ''}" data-act="sitexam" data-id="${esc(m.id)}">🎓 ${kid ? t('Show what you know') : d?.how === 'exam' ? t('Take it again') : t('Take the exam')}
+      <small>${t('{n} questions, {need} right to pass', { n, need: examNeeds(n) })}</small></button>` : '';
+  const line = d?.how === 'exam' ? t('You passed this on {date} with {right} of {n}.', { date: esc(dayLabel(dayStr(d.t))), right: d.right, n: d.n })
+    : d?.how ? t('You marked this as known. Its cards stay out of your reviews.')
+    : st?.is === 'covered' ? (st.by ? t('This counts as known, because {module} is done.', { module: esc(titleOf(st.by)) }) : t('This counts as known, because you start from a higher level.'))
+    : st?.is === 'exam' ? t('You have met most of these cards. Time for the exam?') : '';
+  return `<div class="standing ${d?.how ? 'done' : ''}">${line ? `<p>${line}</p>` : ''}<div class="row wrap">${exam}${
+    d?.how === 'known' ? `<button class="btn ghost" data-act="unknow" data-id="${esc(m.id)}">${t('I want to study it')}</button>`
+    : d?.how || kid ? '' : `<button class="btn ghost" data-act="know" data-id="${esc(m.id)}">✓ ${t('I know this already')}
+      <small>${t('skip it, no exam')}</small></button>`}</div></div>`;
+}
+
+// The steps either side of a module on the tree.
+function treeLinks(m) {
+  const tree = treeHere(), x = tree.find(y => y.id === m.id);
   if (!x) return '';
   const link = y => `<button class="chip" data-act="open" data-id="${esc(y.id)}">${esc(y.m.title)}</button>`;
-  const before = path.filter(y => x.after.includes(y.id)), after = path.filter(y => y.after.includes(m.id)).slice(0, 4);
+  const before = tree.filter(y => x.after.includes(y.id)), after = tree.filter(y => y.after.includes(m.id)).slice(0, 4);
   return `<div class="row wrap tagrow mlinks">
     ${before.length ? `<small>${t('Builds on')}</small>${before.map(link).join('')}` : ''}
     ${after.length ? `<small>${t('Leads to')}</small>${after.map(link).join('')}` : ''}
-    <button class="chip" data-act="maths">∑ ${t('The whole path')}</button></div>`;
+    <button class="chip" data-act="treesubject" data-k="${x.subject}" data-strand="${x.strand}">🌳 ${t('Learning tree')}</button></div>`;
+}
+
+function markDone(id, how, more = {}) {
+  const was = P().done?.[id], m = modules.find(x => x.id === id);
+  (P().done ||= {})[id] = { how, t: Date.now(), ...more };
+  save();
+  render();
+  if (how === 'exam' || !m) return;
+  toast(how ? t('{module} is marked as known.', { module: m.title }) : t('{module} is back in play.', { module: m.title }), t('Undo'), () => {
+    P().done[id] = { ...(was || { how: '' }), t: Date.now() };
+    save(); render();
+  });
 }
 
 // Which exercises this module and this learner can actually use right now.
@@ -1126,7 +1212,42 @@ function portalActivity(startedAt) {
   window.appFont?.logSession?.({ kind: 'study', minutes: Math.max(1, Math.round((Date.now() - start) / 60000)), id: String(start) });
 }
 
+function examResults() {
+  const s = session, n = s.paper.length, need = examNeeds(n), won = s.right >= need, m = s.module, kid = opt().kid;
+  if (!s.counted) {
+    s.counted = true;
+    const was = P().done?.[m.id];
+    // A pass stays a pass, and its best score stands.
+    if (won && !(was?.how === 'exam' && was.right / was.n >= s.right / n)) (P().done ||= {})[m.id] = { how: 'exam', t: Date.now(), right: s.right, n };
+    P().stats.sessions = [{ t: Date.now(), m: m.title, g: 'exam', r: s.right, w: s.wrong, secs: Math.round((Date.now() - s.startedAt) / 1000) },
+      ...(P().stats.sessions || [])].slice(0, 50);
+    save();
+    portalActivity(s.startedAt);
+    blip(won ? 'win' : 'good');
+  }
+  const wrong = s.paper.filter(q => q.opts[q.took] !== q.card.back), tree = treeHere(), at = standings(tree);
+  const opened = won ? tree.filter(x => x.after.includes(m.id) && ['open', 'learning', 'exam'].includes(at.get(x.id).is)).slice(0, 3) : [];
+  app.innerHTML = `
+    <div class="pit done"><div class="card"><div class="face">
+      <span class="score">${s.right}<small>/${n}</small></span>
+      <p><b>${won ? '🎓 ' + t('Passed!') : t('Not yet.')}</b></p>
+      <p>${won ? t('{module} is done, and everything it builds on counts as known.', { module: esc(m.title) })
+        : t('You need {need} of {n}. Look at what went wrong, then try again: the questions change each time.', { need, n })}</p>
+    </div></div></div>
+    ${opened.length ? `<h2>${t('Now open')}</h2><div class="tnext">${opened.map(x => treeNode(x, at.get(x.id))).join('')}</div>` : ''}
+    ${wrong.length ? `<h2>${t('What went wrong')}</h2><div class="list" data-clamp>${wrong.map(q => `<div class="li missed"><span><b>${fmt(q.card.front)}</b>
+      <em>${fmt(q.card.back)}</em><em class="dim">${t('you said: {answer}', { answer: fmt(q.opts[q.took]) })}</em></span></div>`).join('')}</div>` : ''}
+    <div class="row wrap">
+      ${wrong.length ? `<button class="btn" data-act="examstudy">${t('Study what I missed')}</button>` : ''}
+      ${won ? `<button class="btn ghost" data-act="certificate" data-id="${esc(m.id)}">🎓 ${t('Print certificate')}</button>` : `<button class="btn ghost" data-act="again">${t('Try again')}</button>`}
+      <button class="btn ghost" data-act="${tree.some(x => x.id === m.id) ? 'treesubject' : 'home'}" data-k="${esc(tree.find(x => x.id === m.id)?.subject || '')}"
+        data-strand="${esc(tree.find(x => x.id === m.id)?.strand || '')}">${t('Done')}</button>
+    </div>`;
+  say(`${won ? t('Passed!') : t('Not yet.')} ${t('Session complete. {right} of {total} correct.', { right: s.right, total: n })}`);
+}
+
 function results() {
+  if (session.key === 'exam') return examResults();
   const { right, wrong, module: m } = session;
   const total = right + wrong || 1;
   const ratio = right / total;
@@ -2584,7 +2705,7 @@ function voiceCommand({ cmd, words }, led) {
   const nudge = (x, y) => voiceMap() ? mapStep(x, y) : turnModel && x ? () => turnModel(x * .6, 0) : null;
   const danger = voiceScope().querySelector?.('[data-ok].again');
   switch (cmd) {
-    case 'next': return voiceHit('[data-act="next"]', '[data-act="duelnext"]', '[data-act="studynext"]', '[data-ok]:not(.again)')
+    case 'next': return voiceHit('[data-act="next"]', '[data-act="examnext"]:not([disabled])', '[data-act="duelnext"]', '[data-act="studynext"]', '[data-ok]:not(.again)')
       || (inSession && session.verdict && ['listen', 'sayit'].includes(session.key) ? () => ACT.handsnext() : null);
     case 'back': return sheet ? voiceHit('[data-cancel]') : () => back();
     case 'home': return sheet ? null : () => ACT.home();
@@ -2947,7 +3068,7 @@ function finish() {
 }
 
 // Exercise names and hints are shown through t(g.label) / t(g.hint).
-// i18n-keys: Recall | Flip the card, rate yourself | Study first | See a few, then be asked them | Identify | Pick the right answer | Write it | Type the answer from memory | Explain it | Write what you remember, then check yourself | Fill the blank | One word missing from the answer | Hands free | It asks aloud, you answer out loud | Say it | Hear it, then say it yourself | Ladder | Each card asked the way it has earned | Duel | Everyone on this device takes turns | Sort | Which module does this card belong to? | Number pad | Tap the digits, no keyboard | True or false | Is that really the answer? | Point at it | Hear the word, tap the picture | Find it on the map | Tap where it is, scored by distance | Memory | Turn over two and find the pairs | Zoom out | Name the picture from a tiny piece of it | Timeline | Put each event in its place | Write it out | Trace the word with a finger | Spell it | Build the answer from letters | Order it | Put the steps in the right order | Speed round | One minute, as many as you can | Match | Pair them up, no timer
+// i18n-keys: Exam | Recall | Flip the card, rate yourself | Study first | See a few, then be asked them | Identify | Pick the right answer | Write it | Type the answer from memory | Explain it | Write what you remember, then check yourself | Fill the blank | One word missing from the answer | Hands free | It asks aloud, you answer out loud | Say it | Hear it, then say it yourself | Ladder | Each card asked the way it has earned | Duel | Everyone on this device takes turns | Sort | Which module does this card belong to? | Number pad | Tap the digits, no keyboard | True or false | Is that really the answer? | Point at it | Hear the word, tap the picture | Find it on the map | Tap where it is, scored by distance | Memory | Turn over two and find the pairs | Zoom out | Name the picture from a tiny piece of it | Timeline | Put each event in its place | Write it out | Trace the word with a finger | Spell it | Build the answer from letters | Order it | Put the steps in the right order | Speed round | One minute, as many as you can | Match | Pair them up, no timer
 let world = null;       // the map's outlines, once the map game has asked for them
 const numText = n => window.appFont?.fmt?.number ? window.appFont.fmt.number(n, { max: 0 }) : String(n);
 const farText = km => window.appFont?.fmt?.distance ? window.appFont.fmt.distance(km * 1000, 0) : Math.round(km) + ' km';
@@ -2956,6 +3077,27 @@ function movePin(x, y) {
 }
 
 const GAMES = {
+  // The exam that passes a module. Nothing is said about right or wrong until it is handed in, and
+  // the schedule is left alone: it measures, it does not teach. Reached from the module, never dealt.
+  exam: {
+    label: 'Exam', glyph: '🎓', hint: '', min: 4, group: 'exam', module: () => false,
+    start(s) { s.paper = examPaper(s.module); s.total = s.paper.length; },
+    frame() {
+      const s = session, q = s.paper[s.done];
+      if (!q) return finish();
+      app.innerHTML = `
+        ${progress()}
+        <div class="pit small">
+          <div class="card static"><div class="face">${pic(q.card)}${fmt(q.card.front)}</div></div>
+          <button class="speak" data-act="speak" aria-label="${esc(t('Read aloud'))}">🔊</button>
+        </div>
+        <div class="options">${q.opts.map((o, i) => `<button class="opt ${q.took === i ? 'chosen' : ''}" data-act="examsay" data-i="${i}"
+          aria-pressed="${q.took === i}">${fmt(o)}</button>`).join('')}</div>
+        <div class="row"><button class="btn wide" data-act="examnext" ${q.took == null ? 'disabled' : ''}>${s.done + 1 < s.paper.length ? t('Next question') : t('Hand it in')}</button></div>`;
+      speak(q.card.front);
+    },
+  },
+
   recall: {
     label: 'Recall', glyph: '◈', hint: 'Flip the card, rate yourself', min: 1, group: 'drill',
     start(s) { s.queue = s.cards.slice(); s.flipped = false; s.total = s.queue.length; },
@@ -3846,7 +3988,7 @@ function launch(module, key, cards, pool, exam, again) {
   go({ name: 'session' });
 }
 
-const dueEverything = () => dueAcross(visible(), P().srs);
+const dueEverything = () => dueAcross(visible().filter(m => doneHow(m.id) !== 'known'), P().srs);
 
 // Cards that have graduated out of the new pile — the number every rank is measured against.
 const learnedCount = () => visible().reduce((n, m) => {
@@ -3987,7 +4129,8 @@ const ACT = {
       const c = counts(m.cards, srs, m.id), age = m.level ? LEVELS.indexOf(m.level) : 1;
       return c.due || c.fresh ? c.due * 1000 - age * 100 + Math.min(c.fresh, 99) : -Infinity;
     };
-    const pick = shelf().map(m => [load(m), m]).sort((a, b) => b[0] - a[0] || 0)[0]?.[1];
+    const at = standings();
+    const pick = shelf().filter(m => doneHow(m.id) !== 'known').map(m => [load(m) - (isSettled(at, m.id) ? 500 : 0), m]).sort((a, b) => b[0] - a[0] || 0)[0]?.[1];
     if (!pick) return;
     ACT.surprise({ dataset: { id: pick.id } });
   },
@@ -4051,6 +4194,7 @@ const ACT = {
     const m = modules.find(x => x.id === el.dataset.id);
     if (!m || !await askYes(t("Clear {name}'s progress on {module}?", { name: state.active, module: m.title }), t('Clear'))) return;
     for (const c of m.cards) delete P().srs[cardKey(m.id, c)];
+    if (doneHow(m.id)) P().done[m.id] = { how: '', t: Date.now() };
     save();
     render();
   },
@@ -4146,7 +4290,8 @@ const ACT = {
         <div class="cert-icon" aria-hidden="true">${esc(m.icon || '◈')}</div>
         <p class="cert-head">${t('Certificate of Mastery')}</p>
         <p class="cert-who">${esc(opt().avatar || '')} ${esc(state.active)}</p>
-        <p class="cert-what">${t('has learned every one of the {n} cards in', { n: `<b>${m.cards.length}</b>` })}</p>
+        <p class="cert-what">${doneHow(m.id) === 'exam' ? t('has passed the exam in')
+          : t('has learned every one of the {n} cards in', { n: `<b>${m.cards.length}</b>` })}</p>
         <p class="cert-module">${esc(m.title)}</p>
         <p class="cert-meta">${new Date().toLocaleDateString()} · ${esc(r.name)} of the Learning Pit</p>
       </div>
@@ -4825,9 +4970,10 @@ ${toMarkdown(visible())}`;
   },
   resume: () => { const r = readSession(); if (r) resume(r); else render(); },
   learnnew: () => {
-    // Whichever module has the most unseen cards — no menu, just start.
+    // Of what this learner is ready for, the module with the most unseen cards — no menu, just start.
     const p = P();
-    const best = shelf()
+    const at = standings(), open = shelf().filter(m => !isSettled(at, m.id)), now = open.filter(m => at.get(m.id)?.is !== 'later');
+    const best = (now.some(m => counts(m.cards, p.srs, m.id).fresh) ? now : open)
       .map(m => ({ m, n: counts(m.cards, p.srs, m.id).fresh }))
       .sort((a, b) => b.n - a.n)[0];
     if (!best?.n) return toast(t('Every card has been seen — import or write a new module.'));
@@ -4900,11 +5046,34 @@ ${toMarkdown(visible())}`;
     if (el) el.value = s.guess;
     ACT[(s.sub || s.key) === 'cloze' ? 'checkblank' : 'check']();
   },
-  maths: () => go({ name: 'maths' }),
-  strand: el => { view.strand = view.strand === el.dataset.k ? '' : el.dataset.k; render(); },
-  mathsdue: () => {
-    const ids = mathsPath().map(x => x.id), due = dueEverything().filter(c => ids.includes(c.mid)).slice(0, opt().size);
-    if (due.length) launch({ id: 'maths', title: t('Pure mathematics'), cards: due }, 'recall', due, null, false, ACT.mathsdue);
+  tree: () => go({ name: 'tree' }),
+  treesubject: el => go({ name: 'tree', subject: el.dataset.k, strand: el.dataset.strand || '' }),
+  strand: el => { view.strand = el.dataset.k; render(); },
+  subjectdue: el => {
+    const ids = TREE.filter(x => x.subject === el.dataset.k).map(x => x.id), due = dueEverything().filter(c => ids.includes(c.mid)).slice(0, opt().size);
+    if (due.length) launch({ id: 'everything', title: SUBJECT()[el.dataset.k][1], cards: due }, 'recall', due, null, false, () => ACT.subjectdue(el));
+  },
+  know: el => markDone(el.dataset.id, 'known'),
+  unknow: el => markDone(el.dataset.id, ''),
+  sitexam: el => {
+    const m = modules.find(x => x.id === el.dataset.id);
+    if (m && examLength(m)) launch(m, 'exam', m.cards, m.cards, true, () => ACT.sitexam(el));
+  },
+  examsay: el => {
+    session.paper[session.done].took = +el.dataset.i;
+    app.querySelectorAll('.opt').forEach((o, i) => { o.classList.toggle('chosen', i === +el.dataset.i); o.setAttribute('aria-pressed', i === +el.dataset.i); });
+    app.querySelector('[data-act="examnext"]').disabled = false;
+  },
+  examnext: () => {
+    const s = session, q = s.paper[s.done];
+    if (q?.took == null) return;
+    if (q.opts[q.took] === q.card.back) s.right++; else s.wrong++;
+    s.done++;
+    if (s.done < s.paper.length) render(); else finish();
+  },
+  examstudy: () => {
+    const m = session.module, cards = session.paper.filter(q => q.opts[q.took] !== q.card.back).map(q => q.card);
+    if (cards.length) launch(m, 'recall', cards, m.cards, false, () => startGame(m.id, 'recall'));
   },
   voice: () => voiceOn() ? voiceStop() : voiceStart(),
   voicehelp: () => view.name === 'voice' ? undefined : go({ name: 'voice' }),
@@ -4980,7 +5149,7 @@ ${toMarkdown(visible())}`;
     render();
   },
   speak: () => {
-    const c = session.queue[0];
+    const c = session.key === 'exam' ? session.paper[session.done].card : session.queue[0];
     // Flipped, a recording is what you want to hear; face down, the question.
     if (session.flipped && c.audio) return void playClip(c);
     speak(session.flipped ? c.back : c.front, true, null, session.flipped ? c : null);
@@ -5307,6 +5476,10 @@ document.addEventListener('keydown', e => {
     if (typing) return;
     if (k === ' ' || k === 'Enter') return hit(s.flipped ? '[data-g="good"]' : '[data-act="flip"]');
     if (s.flipped && '123'.includes(k)) return hit(`[data-g="${['again', 'good', 'easy'][+k - 1]}"]`);
+  } else if (mode === 'exam') {
+    if (typing) return;
+    if ('1234'.includes(k)) return hit(`.opt[data-i="${+k - 1}"]`);
+    if (k === 'Enter') return hit('[data-act="examnext"]');
   } else if (mode === 'choice') {
     if (typing) return;
     if ('1234'.includes(k)) return hit(`[data-i="${+k - 1}"]`);

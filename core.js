@@ -748,10 +748,11 @@ const GROWN_UP = ['undergrad', 'advanced', 'postgrad'];
 export const kidSafe = m => !GROWN_UP.includes(m.level);
 export const atLevel = (m, level) => !level || !m.level || m.level === level;
 
-// Pure mathematics as one path: [module, strand, what it builds on]. The level is the module's own.
-// Order matters within a level: it is the order things are offered in.
-export const STRANDS = ['number', 'algebra', 'space', 'analysis', 'logic'];
-export const MATHS = `
+// Every bundled module but the guide to the app itself, as trees: one per subject, each split into
+// strands. A line is: module, strand, what it builds on. The level is the module's own. Order matters
+// within a level: it is the order things are offered in.
+export const TREE = Object.entries({
+maths: `
 counting number
 more-or-less number counting
 first-sums number counting
@@ -759,13 +760,16 @@ patterns algebra
 shapes space
 adding-to-twenty number first-sums more-or-less
 place-value number adding-to-twenty
+telling-time number counting
 times-tables number adding-to-twenty
 division number times-tables
+roman-numerals number place-value
 kinds-of-numbers number times-tables division
 first-fractions number division
 solids-3d space shapes
 lines-and-angles space shapes
 fractions-percentages number first-fractions place-value
+data-and-charts chance fractions-percentages
 negatives-powers-roots number kinds-of-numbers
 algebra-basics algebra patterns negatives-powers-roots
 angles-and-circles space lines-and-angles
@@ -777,13 +781,15 @@ functions-graphs analysis quadratics-polynomials
 trigonometry space school-geometry functions-graphs
 exponentials-logs analysis functions-graphs
 sequences-series analysis functions-graphs
-counting-chance logic sets-and-proof
+counting-chance chance fractions-percentages data-and-charts
 vectors-matrices algebra school-geometry
 complex-numbers algebra quadratics-polynomials trigonometry
 first-calculus analysis functions-graphs trigonometry exponentials-logs
 discrete-maths logic sets-and-proof counting-chance
 calculus analysis first-calculus sequences-series
 linear-algebra algebra vectors-matrices sets-and-proof
+numerical-methods analysis calculus linear-algebra
+probability-statistics chance counting-chance first-calculus
 number-theory number kinds-of-numbers sets-and-proof
 groups-first-course algebra sets-and-proof linear-algebra
 multivariable-calculus analysis calculus linear-algebra
@@ -798,6 +804,7 @@ formal-logic logic discrete-maths
 set-theory logic formal-logic
 curves-and-surfaces space multivariable-calculus surfaces-3d
 measure-theory analysis real-analysis
+mathematical-statistics chance probability-statistics multivariable-calculus
 functional-analysis analysis measure-theory linear-algebra
 rings-modules algebra abstract-algebra
 galois-theory algebra abstract-algebra
@@ -817,15 +824,195 @@ harmonic-analysis analysis functional-analysis
 pde-sobolev analysis functional-analysis differential-equations
 operator-algebras analysis functional-analysis
 dynamics-ergodic analysis measure-theory
-model-theory-forcing logic formal-logic set-theory
-`.trim().split('\n').map(l => { const [id, strand, ...after] = l.split(' '); return { id, strand, after }; });
+stochastic-processes chance measure-theory probability-statistics
+model-theory-forcing logic formal-logic set-theory`,
+science: `
+push-and-pull physics
+animal-sounds life
+growing-things life
+light-sound-magnets physics push-and-pull
+materials-and-states chemistry
+nature-facts life growing-things animal-sounds
+human-body life
+weather-seasons earth
+solar-system earth
+space-pictures earth solar-system
+energy-and-circuits physics light-sound-magnets
+atoms-and-mixtures chemistry materials-and-states
+cells-and-food-webs life nature-facts human-body
+rocks-and-earth earth weather-seasons
+in-order earth solar-system
+school-physics physics energy-and-circuits algebra-basics
+waves-and-light physics school-physics
+elements chemistry atoms-and-mixtures
+school-chemistry chemistry atoms-and-mixtures
+molecules-3d chemistry school-chemistry
+vsepr chemistry school-chemistry
+school-biology life cells-and-food-webs
+astronomy earth solar-system school-physics
+classical-mechanics physics school-physics first-calculus
+thermodynamics physics school-physics first-calculus
+electromagnetism physics classical-mechanics multivariable-calculus
+relativity physics classical-mechanics
+organic-chemistry chemistry school-chemistry vsepr
+physical-chemistry chemistry school-chemistry first-calculus
+crystals-orbitals chemistry vsepr
+biomolecules-3d chemistry organic-chemistry molecules-3d
+genetics life school-biology
+molecular-biology life school-biology school-chemistry
+neuroscience life school-biology
+evolution-ecology life genetics
+geology-climate earth rocks-and-earth
+quantum-mechanics physics classical-mechanics waves-and-light linear-algebra
+fluid-dynamics physics classical-mechanics multivariable-calculus
+statistical-mechanics physics thermodynamics quantum-mechanics
+solid-state physics quantum-mechanics statistical-mechanics
+inorganic-chemistry chemistry crystals-orbitals physical-chemistry
+metabolism life molecular-biology organic-chemistry
+immunology life molecular-biology
+astrophysics earth astronomy thermodynamics
+general-relativity physics relativity curves-and-surfaces
+quantum-field-theory physics quantum-mechanics relativity
+developmental-biology life molecular-biology genetics
+cosmology earth astrophysics general-relativity`,
+computing: `
+inside-a-computer machines
+coding-first-steps code inside-a-computer
+python-basics code coding-first-steps
+how-the-internet-works machines inside-a-computer
+llm-literacy ai how-the-internet-works
+algorithms theory python-basics
+databases code python-basics
+software-engineering code python-basics
+computer-architecture machines how-the-internet-works
+networks machines how-the-internet-works
+machine-learning ai python-basics linear-algebra probability-statistics
+operating-distributed-systems machines computer-architecture networks
+theory-of-computation theory algorithms discrete-maths
+compilers code theory-of-computation computer-architecture
+cryptography theory algorithms number-theory
+deep-learning ai machine-learning multivariable-calculus
+complexity-theory theory theory-of-computation
+type-theory theory theory-of-computation formal-logic`,
+language: `
+first-words english
+letters english
+picture-words english first-words
+opposites english first-words
+rhymes english first-words
+days-and-months english first-words
+word-building english letters rhymes
+grammar-words english word-building
+premiers-mots french
+petites-phrases french premiers-mots
+frases-cortas spanish
+erste-woerter german
+confused-words english grammar-words
+rhetoric-and-poetry english grammar-words
+world-literature english rhetoric-and-poetry
+french-verbs french petites-phrases
+spanish-verbs spanish frases-cortas
+german-grammar german erste-woerter
+linguistics study grammar-words
+syntax-semantics study linguistics`,
+world: `
+colours art
+continents-oceans places
+flags places continents-oceans
+world-capitals places continents-oceans flags
+mountains-rivers-seas places continents-oceans
+where-was-this-taken places mountains-rivers-seas
+ancient-worlds past
+inventions-timeline past ancient-worlds
+famous-faces past ancient-worlds
+instruments-orchestra music
+where-on-earth places world-capitals where-was-this-taken
+physical-geography places mountains-rivers-seas rocks-and-earth
+world-history-timeline past ancient-worlds inventions-timeline
+twentieth-century past world-history-timeline
+who-painted-this art colours
+name-that-painting art who-painted-this
+music-theory music instruments-orchestra
+classical-history past world-history-timeline
+art-history art name-that-painting
+harmony-counterpoint music music-theory`,
+mind: `
+feelings psyche
+money-basics money fractions-percentages
+learning-science psyche
+cognitive-biases psyche learning-science
+logical-fallacies reason
+economics-first-course money money-basics
+cognitive-psychology psyche cognitive-biases
+social-developmental-psychology psyche cognitive-biases
+philosophy reason logical-fallacies
+ethics reason philosophy
+political-theory reason ethics
+microeconomics money economics-first-course first-calculus
+macroeconomics money economics-first-course
+game-theory money microeconomics
+philosophy-of-mind reason philosophy cognitive-psychology
+econometrics money microeconomics probability-statistics linear-algebra
+microeconomic-theory money microeconomics game-theory real-analysis`,
+}).flatMap(([subject, text]) => text.trim().split('\n').map(l => {
+  const [id, strand, ...after] = l.split(' ');
+  return { id, subject, strand, after };
+}));
+export const SUBJECTS = [...new Set(TREE.map(x => x.subject))];
+export const MET = 0.8;       // four cards in five met: enough to build on, and to sit the exam
 
-// What to do next, starting at a level: not yet met, and everything it builds on from that level up
-// is. What lies below the starting level is taken as known; that is what starting there means.
-export function mathsNext(path, levelOf, met, from, n = 3) {
-  const at = id => LEVELS.indexOf(levelOf(id)), start = Math.max(0, LEVELS.indexOf(from));
-  return path.filter(x => at(x.id) >= start && !met(x.id)
-    && x.after.every(a => at(a) < start || met(a))).sort((a, b) => at(a.id) - at(b.id)).slice(0, n);
+// Where a learner stands on every node of the tree they can see. Done means the exam was passed or the
+// module was marked as known, and done reaches down: whoever passed calculus need not prove the times
+// tables. It also covers whatever in the subject lies two or more levels lower, so nobody who passed
+// real analysis is sent back to telling the time. A subject can also start from a level, and what lies below that is taken as known.
+//   passed | known | covered (something above it is done) | exam (met, not yet passed)
+//   | learning (begun) | open (all it builds on is settled) | later
+export function treeState(tree, { level, done = {}, met = () => 0, from = {} }) {
+  const here = new Map(tree.map(x => [x.id, x])), at = id => LEVELS.indexOf(level(id) || 'early');
+  const covered = new Map();
+  const cover = (x, by) => x.after.forEach(a => { if (here.has(a) && !covered.has(a)) { covered.set(a, by); cover(here.get(a), by); } });
+  const top = {};
+  for (const x of tree) if (done[x.id]?.how) { cover(x, x.id); if (!top[x.subject] || at(x.id) > at(top[x.subject])) top[x.subject] = x.id; }
+  for (const x of tree) if (!covered.has(x.id) && top[x.subject] && at(x.id) <= at(top[x.subject]) - 2) covered.set(x.id, top[x.subject]);
+  const below = x => from[x.subject] && at(x.id) < LEVELS.indexOf(from[x.subject]);
+  const settled = id => !here.has(id) || !!done[id]?.how || covered.has(id) || below(here.get(id)) || met(id) >= MET;
+  return new Map(tree.map(x => {
+    const d = done[x.id]?.how, m = met(x.id);
+    const is = d === 'exam' ? 'passed' : d ? 'known' : covered.has(x.id) || below(x) ? 'covered'
+      : m >= MET ? 'exam' : m > 0 ? 'learning' : x.after.every(settled) ? 'open' : 'later';
+    return [x.id, { is, met: m, by: covered.get(x.id) || '', needs: is === 'later' ? x.after.filter(a => !settled(a)) : [] }];
+  }));
+}
+const WANTED = ['exam', 'learning', 'open'];
+/** What to do next: an exam that is ready, then what is begun, then what has opened, lowest level first. */
+export const treeNext = (tree, states, level, n = 3) => tree
+  .filter(x => WANTED.includes(states.get(x.id)?.is))
+  .sort((a, b) => WANTED.indexOf(states.get(a.id).is) - WANTED.indexOf(states.get(b.id).is)
+    || LEVELS.indexOf(level(a.id)) - LEVELS.indexOf(level(b.id))).slice(0, n);
+
+/** One strand as rows to draw: within a level, a module sits below what it builds on in the same strand. */
+export function treeRows(nodes, level) {
+  const by = new Map(nodes.map(x => [x.id, x]));
+  const depth = x => Math.max(0, ...x.after.filter(a => by.has(a) && level(a) === level(x.id)).map(a => depth(by.get(a)) + 1));
+  return LEVELS.map(l => {
+    const rows = [];
+    for (const x of nodes) if ((level(x.id) || 'early') === l) (rows[depth(x)] ||= []).push(x);
+    return { level: l, rows: rows.filter(Boolean) };
+  }).filter(b => b.rows.length);
+}
+
+// ---- the exam that passes a module ----
+export const PASS = 0.8;
+export const examNeeds = n => Math.ceil(n * PASS - 1e-9);
+/** How many questions a module's exam asks: all of a small one, twenty at most, ten for the youngest. 0: too small. */
+export const examLength = m => new Set(m.cards.map(c => ident({ front: c.back }))).size < 4 ? 0 : Math.min(m.level === 'early' ? 10 : 20, m.cards.length);
+/** The paper: cards drawn at random, each with up to three wrong answers and never one that is also right. */
+export function examPaper(m, rnd = Math.random) {
+  return shuffle(m.cards, rnd).slice(0, examLength(m)).map(card => {
+    const right = [card.back, ...(card.alt || [])].map(x => String(x).trim().toLowerCase());
+    const wrong = distractors(card, m.cards, 6, rnd).filter(x => !right.includes(String(x).trim().toLowerCase())).slice(0, 3);
+    return { card, opts: shuffle([card.back, ...wrong], rnd), took: null };
+  });
 }
 
 /** Great-circle distance in kilometres between two [latitude, longitude] pairs. */
@@ -1217,7 +1404,10 @@ export function mergeState(local, remote) {
     // stamp a device that has only ever filled in defaults would overwrite real choices.
     const newer = ((b.opts || {}).t || 0) > ((a.opts || {}).t || 0) ? b.opts : a.opts;
     const older = newer === a.opts ? b.opts : a.opts;
-    out.profiles[n] = { srs, stats: mergeStats(a.stats, b.stats), opts: Object.assign({}, older, newer) };
+    // Exams passed and modules marked as known: per module the latest word wins, an undo included.
+    const done = Object.assign({}, a.done);
+    for (const [k, v] of Object.entries(b.done || {})) if (!done[k] || (v.t || 0) > (done[k].t || 0)) done[k] = v;
+    out.profiles[n] = { srs, done, stats: mergeStats(a.stats, b.stats), opts: Object.assign({}, older, newer) };
   }
   const byId = new Map();
   for (const m of [...(remote.custom || []), ...(local.custom || [])]) {

@@ -1,0 +1,97 @@
+{
+  "id": "physical-geography",
+  "title": "Physical Geography",
+  "description": "Rivers, coasts, climates and the shapes they leave.",
+  "icon": "🏞",
+  "level": "secondary",
+  "tags": [
+    "geography",
+    "earth"
+  ],
+  "cards": [
+    {
+      "front": "Flat land beside a river, covered when it bursts its banks",
+      "back": "floodplain"
+    },
+    {
+      "front": "Winding bend in a river",
+      "back": "meander"
+    },
+    {
+      "front": "Cut-off bend left as a lake",
+      "back": "oxbow lake"
+    },
+    {
+      "front": "Fan of sediment where a river meets the sea",
+      "back": "delta"
+    },
+    {
+      "front": "Point where a river begins",
+      "back": "source"
+    },
+    {
+      "front": "Place where one river joins another",
+      "back": "confluence"
+    },
+    {
+      "front": "U-shaped valleys are carved by",
+      "back": "glaciers"
+    },
+    {
+      "front": "Flooded glacial valley",
+      "back": "fjord"
+    },
+    {
+      "front": "Ridge of debris left by a glacier",
+      "back": "moraine"
+    },
+    {
+      "front": "Column of rock left standing in the sea",
+      "back": "stack"
+    },
+    {
+      "front": "Movement of sand along a beach by angled waves",
+      "back": "longshore drift"
+    },
+    {
+      "front": "Dry side of a mountain range, away from the wind off the sea",
+      "back": "rain shadow"
+    },
+    {
+      "front": "Winds that bring South Asia its rainy season",
+      "back": "monsoon"
+    },
+    {
+      "front": "Cold treeless biome with frozen subsoil",
+      "back": "tundra"
+    },
+    {
+      "front": "Ground that stays frozen for two years or more",
+      "back": "permafrost"
+    },
+    {
+      "front": "Biome of northern conifer forests",
+      "back": "taiga"
+    },
+    {
+      "front": "Hot grassland with scattered trees",
+      "back": "savanna"
+    },
+    {
+      "front": "Lines on a map joining places of equal height",
+      "back": "contour lines"
+    },
+    {
+      "front": "Difference between weather and climate",
+      "back": "Weather is today; climate is the average over decades"
+    },
+    {
+      "front": "Periodic warming of the eastern tropical Pacific",
+      "back": "El Niño"
+    },
+    {
+      "front": "Loss of fertile dryland until little will grow, through drought or overuse",
+      "back": "desertification"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "inorganic-chemistry",
+  "title": "Inorganic Chemistry",
+  "description": "Transition metals, ligands and symmetry.",
+  "icon": "🧪",
+  "level": "advanced",
+  "tags": [
+    "chemistry",
+    "science"
+  ],
+  "cards": [
+    {
+      "front": "What is a ligand?",
+      "back": "An ion or molecule that donates an electron pair to a metal"
+    },
+    {
+      "front": "Coordination number of the metal in [Fe(CN)₆]⁴⁻",
+      "back": "6"
+    },
+    {
+      "front": "Oxidation state of iron in [Fe(CN)₆]⁴⁻",
+      "back": "+2"
+    },
+    {
+      "front": "Splitting of d orbitals in an octahedral field",
+      "back": "Three lower (t₂g) and two higher (e_g)"
+    },
+    {
+      "front": "Splitting of d orbitals in a tetrahedral field",
+      "back": "Two lower (e) and three higher (t₂)"
+    },
+    {
+      "front": "Size of the tetrahedral splitting compared with octahedral, same ligands",
+      "back": "4/9 of it"
+    },
+    {
+      "front": "Order of ligands by field strength",
+      "back": "spectrochemical series"
+    },
+    {
+      "front": "Is cyanide a strong-field or a weak-field ligand?",
+      "back": "Strong-field"
+    },
+    {
+      "front": "Spin of octahedral d⁶ with strong-field ligands",
+      "back": "Low spin, no unpaired electrons"
+    },
+    {
+      "front": "Unpaired electrons in octahedral high-spin d⁵",
+      "back": "5"
+    },
+    {
+      "front": "Spin-only magnetic moment for n unpaired electrons",
+      "back": "√(n(n + 2)) Bohr magnetons"
+    },
+    {
+      "front": "What does the Jahn–Teller theorem predict?",
+      "back": "Nonlinear molecules with degenerate ground states distort"
+    },
+    {
+      "front": "18-electron rule applies mainly to",
+      "back": "organometallic complexes of transition metals"
+    },
+    {
+      "front": "What is back-bonding in a metal carbonyl?",
+      "back": "Metal d electrons entering the π* orbitals of CO"
+    },
+    {
+      "front": "Point group of water",
+      "back": "C₂ᵥ"
+    },
+    {
+      "front": "Point group of an octahedral complex ML₆ with identical simple ligands",
+      "back": "O_h"
+    },
+    {
+      "front": "Which halide ion does a hard acid such as Al³⁺ bind most strongly?",
+      "back": "Fluoride, the hardest of them"
+    },
+    {
+      "front": "Usual geometry of d⁸ platinum(II) complexes",
+      "back": "Square planar"
+    },
+    {
+      "front": "Ligand that binds through two or more atoms",
+      "back": "chelating (polydentate) ligand"
+    },
+    {
+      "front": "Lanthanide contraction means",
+      "back": "ions shrink steadily across the 4f series"
+    }
+  ]
+}

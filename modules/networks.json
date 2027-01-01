@@ -1,0 +1,97 @@
+{
+  "id": "networks",
+  "title": "Computer Networks",
+  "description": "The layers, from a wire to a web page.",
+  "icon": "📡",
+  "level": "undergrad",
+  "tags": [
+    "computing",
+    "networks"
+  ],
+  "cards": [
+    {
+      "front": "Layers of the TCP/IP model, top to bottom",
+      "back": "Application, transport, internet, link"
+    },
+    {
+      "front": "What does TCP give that UDP does not?",
+      "back": "Reliable, ordered delivery"
+    },
+    {
+      "front": "Three steps of opening a TCP connection",
+      "back": "SYN, SYN-ACK, ACK"
+    },
+    {
+      "front": "Default port of HTTPS",
+      "back": "443"
+    },
+    {
+      "front": "Default port of SSH",
+      "back": "22"
+    },
+    {
+      "front": "Bits in an IPv4 address",
+      "back": "32"
+    },
+    {
+      "front": "Bits in an IPv6 address",
+      "back": "128"
+    },
+    {
+      "front": "Usable host addresses in a /24 IPv4 network",
+      "back": "254"
+    },
+    {
+      "front": "Protocol that finds the hardware address for an IPv4 address on a local network",
+      "back": "ARP"
+    },
+    {
+      "front": "Protocol that hands out IP addresses automatically",
+      "back": "DHCP"
+    },
+    {
+      "front": "What does NAT do?",
+      "back": "Lets many private addresses share a public one"
+    },
+    {
+      "front": "Protocol that routes between the large networks of the internet",
+      "back": "BGP"
+    },
+    {
+      "front": "What does OSPF use to find routes?",
+      "back": "Dijkstra's shortest paths over the link states"
+    },
+    {
+      "front": "Purpose of TCP's congestion window",
+      "back": "To limit sending to what the network can carry"
+    },
+    {
+      "front": "Purpose of TCP's receive window",
+      "back": "To stop the sender overwhelming the receiver"
+    },
+    {
+      "front": "What does TTL in an IPv4 packet count?",
+      "back": "Hops left before it is dropped"
+    },
+    {
+      "front": "Which tool uses TTL to list the routers on a path?",
+      "back": "traceroute"
+    },
+    {
+      "front": "What does a switch use to forward frames?",
+      "back": "MAC addresses"
+    },
+    {
+      "front": "Which transport does HTTP/3 run over?",
+      "back": "QUIC, on top of UDP"
+    },
+    {
+      "front": "What does a TLS certificate prove?",
+      "back": "That a trusted authority ties this public key to this name"
+    },
+    {
+      "front": "Bandwidth–delay product measures",
+      "back": "how much data can be in flight"
+    }
+  ]
+}

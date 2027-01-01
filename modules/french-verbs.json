@@ -1,0 +1,97 @@
+{
+  "id": "french-verbs",
+  "title": "French Verbs",
+  "description": "Être, avoir, aller and the tenses that do most of the work.",
+  "icon": "🥐",
+  "level": "secondary",
+  "tags": [
+    "language",
+    "french"
+  ],
+  "cards": [
+    {
+      "front": "je … (être, present)",
+      "back": "suis"
+    },
+    {
+      "front": "nous … (être, present)",
+      "back": "sommes"
+    },
+    {
+      "front": "ils … (avoir, present)",
+      "back": "ont"
+    },
+    {
+      "front": "tu … (aller, present)",
+      "back": "vas"
+    },
+    {
+      "front": "vous … (faire, present)",
+      "back": "faites"
+    },
+    {
+      "front": "nous … (parler, present)",
+      "back": "parlons"
+    },
+    {
+      "front": "ils … (finir, present)",
+      "back": "finissent"
+    },
+    {
+      "front": "je … (prendre, present)",
+      "back": "prends"
+    },
+    {
+      "front": "I have spoken, in French",
+      "back": "j'ai parlé"
+    },
+    {
+      "front": "she went, in French",
+      "back": "elle est allée"
+    },
+    {
+      "front": "Auxiliary used with aller, venir, naître and mourir in the passé composé",
+      "back": "être"
+    },
+    {
+      "front": "I was speaking, in French",
+      "back": "je parlais"
+    },
+    {
+      "front": "I will speak, in French",
+      "back": "je parlerai"
+    },
+    {
+      "front": "I would speak, in French",
+      "back": "je parlerais"
+    },
+    {
+      "front": "we are going to eat, in French",
+      "back": "nous allons manger"
+    },
+    {
+      "front": "Past participle of voir",
+      "back": "vu"
+    },
+    {
+      "front": "Past participle of prendre",
+      "back": "pris"
+    },
+    {
+      "front": "Past participle of ouvrir",
+      "back": "ouvert"
+    },
+    {
+      "front": "il faut que tu … (être)",
+      "back": "sois"
+    },
+    {
+      "front": "il faut que je … (faire)",
+      "back": "fasse"
+    },
+    {
+      "front": "I do not speak, in French",
+      "back": "je ne parle pas"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "type-theory",
+  "title": "Types and Programming Languages",
+  "description": "Programs as proofs, and proofs as programs.",
+  "icon": "λ",
+  "level": "postgrad",
+  "tags": [
+    "computing",
+    "logic"
+  ],
+  "cards": [
+    {
+      "front": "β-reduction of (λx. M) N",
+      "back": "M with N substituted for x"
+    },
+    {
+      "front": "Church–Rosser theorem",
+      "back": "If a term reduces in two ways, the results can be reduced to a common term"
+    },
+    {
+      "front": "Which untyped term reduces to itself for ever?",
+      "back": "(λx. x x)(λx. x x)"
+    },
+    {
+      "front": "What does the Y combinator provide?",
+      "back": "A fixed point, and so recursion"
+    },
+    {
+      "front": "Simply typed lambda calculus: does every term terminate?",
+      "back": "Yes, it is strongly normalising"
+    },
+    {
+      "front": "Two halves of type soundness",
+      "back": "Progress and preservation"
+    },
+    {
+      "front": "Curry–Howard correspondence for functions",
+      "back": "A → B is the implication A ⇒ B"
+    },
+    {
+      "front": "Curry–Howard correspondence for pairs",
+      "back": "The product type is conjunction"
+    },
+    {
+      "front": "Curry–Howard correspondence for the empty type",
+      "back": "Falsity"
+    },
+    {
+      "front": "What does System F add?",
+      "back": "Quantification over types"
+    },
+    {
+      "front": "Who found System F independently?",
+      "back": "Girard and Reynolds"
+    },
+    {
+      "front": "What does parametricity give?",
+      "back": "Theorems about a term from its polymorphic type alone"
+    },
+    {
+      "front": "What does Hindley–Milner inference find?",
+      "back": "The principal type, without annotations"
+    },
+    {
+      "front": "What is a dependent type?",
+      "back": "A type that depends on a value"
+    },
+    {
+      "front": "What does Π(x : A). B(x) stand for under propositions as types?",
+      "back": "For all x in A, B(x)"
+    },
+    {
+      "front": "Function types are contravariant in which position?",
+      "back": "The argument"
+    },
+    {
+      "front": "What does a Hoare triple {P} C {Q} say?",
+      "back": "If P holds before C and C terminates, Q holds after"
+    },
+    {
+      "front": "In separation logic, what does P ∗ Q say?",
+      "back": "P and Q hold of disjoint parts of memory"
+    },
+    {
+      "front": "What is a monad used for in functional languages?",
+      "back": "Sequencing computations with effects"
+    },
+    {
+      "front": "What does call-by-need add to call-by-name?",
+      "back": "Each argument is evaluated at most once"
+    },
+    {
+      "front": "What does denotational semantics assign to a program?",
+      "back": "A mathematical object as its meaning"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "feelings",
+  "title": "Feelings and Friends",
+  "description": "Names for how we feel and what helps.",
+  "icon": "😊",
+  "level": "early",
+  "tags": [
+    "kids",
+    "feelings"
+  ],
+  "cards": [
+    {
+      "front": "😀 How does this face feel?",
+      "back": "happy"
+    },
+    {
+      "front": "😢 How does this face feel?",
+      "back": "sad"
+    },
+    {
+      "front": "😡 How does this face feel?",
+      "back": "angry"
+    },
+    {
+      "front": "😨 How does this face feel?",
+      "back": "scared"
+    },
+    {
+      "front": "😴 How does this face feel?",
+      "back": "sleepy"
+    },
+    {
+      "front": "😮 How does this face feel?",
+      "back": "surprised"
+    },
+    {
+      "front": "What do you say when someone gives you something?",
+      "back": "thank you"
+    },
+    {
+      "front": "What do you say when you want something?",
+      "back": "please"
+    },
+    {
+      "front": "What do you say when you hurt someone by mistake?",
+      "back": "sorry"
+    },
+    {
+      "front": "Your friend is crying. What could you do?",
+      "back": "ask if they are all right"
+    },
+    {
+      "front": "You both want the same toy. What could you do?",
+      "back": "take turns"
+    },
+    {
+      "front": "You feel very cross. What can help?",
+      "back": "slow breaths"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "id": "operator-algebras",
   "title": "Operator Algebras and Spectral Theory",
   "description": "Infinite matrices, and the algebras they live in.",
-  "icon": "σ(T)",
+  "icon": "σ",
   "level": "postgrad",
   "tags": [
     "maths",

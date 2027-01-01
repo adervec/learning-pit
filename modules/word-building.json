@@ -1,0 +1,95 @@
+{
+  "id": "word-building",
+  "title": "Word Building",
+  "description": "Plurals, opposites, beginnings and endings.",
+  "icon": "🧱",
+  "level": "primary",
+  "tags": [
+    "language",
+    "english",
+    "words",
+    "kids"
+  ],
+  "cards": [
+    {
+      "front": "One mouse, two …",
+      "back": "mice"
+    },
+    {
+      "front": "One child, two …",
+      "back": "children"
+    },
+    {
+      "front": "One foot, two …",
+      "back": "feet"
+    },
+    {
+      "front": "One leaf, two …",
+      "back": "leaves"
+    },
+    {
+      "front": "One sheep, two …",
+      "back": "sheep"
+    },
+    {
+      "front": "One box, two …",
+      "back": "boxes"
+    },
+    {
+      "front": "One baby, two …",
+      "back": "babies"
+    },
+    {
+      "front": "Today I go, yesterday I …",
+      "back": "went"
+    },
+    {
+      "front": "Today I eat, yesterday I …",
+      "back": "ate"
+    },
+    {
+      "front": "Today I run, yesterday I …",
+      "back": "ran"
+    },
+    {
+      "front": "Today I buy, yesterday I …",
+      "back": "bought"
+    },
+    {
+      "front": "What does \"un\" do to a word, as in unhappy?",
+      "back": "Makes it mean the opposite"
+    },
+    {
+      "front": "What does \"re\" mean at the start of rebuild?",
+      "back": "again"
+    },
+    {
+      "front": "What does \"pre\" mean at the start of preview?",
+      "back": "before"
+    },
+    {
+      "front": "What does \"less\" mean at the end of careless?",
+      "back": "without"
+    },
+    {
+      "front": "What does \"ful\" mean at the end of hopeful?",
+      "back": "full of"
+    },
+    {
+      "front": "Short for \"do not\"",
+      "back": "don't"
+    },
+    {
+      "front": "Short for \"I am\"",
+      "back": "I'm"
+    },
+    {
+      "front": "good, better, …",
+      "back": "best"
+    },
+    {
+      "front": "bad, worse, …",
+      "back": "worst"
+    }
+  ]
+}

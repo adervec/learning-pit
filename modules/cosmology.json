@@ -1,0 +1,94 @@
+{
+  "id": "cosmology",
+  "title": "Cosmology",
+  "description": "The expanding universe as one solution of one equation.",
+  "icon": "🌌",
+  "level": "postgrad",
+  "tags": [
+    "physics",
+    "space",
+    "science"
+  ],
+  "cards": [
+    {
+      "front": "Metric of a homogeneous and isotropic universe",
+      "back": "Friedmann–Lemaître–Robertson–Walker"
+    },
+    {
+      "front": "First Friedmann equation with c = 1",
+      "back": "H² = 8πGρ/3 − k/a² + Λ/3"
+    },
+    {
+      "front": "Redshift in terms of the scale factor now (1) and then (a)",
+      "back": "1 + z = 1/a"
+    },
+    {
+      "front": "How does matter density scale with a?",
+      "back": "a⁻³"
+    },
+    {
+      "front": "How does radiation density scale with a?",
+      "back": "a⁻⁴"
+    },
+    {
+      "front": "How does vacuum energy density change as the universe expands?",
+      "back": "It stays the same"
+    },
+    {
+      "front": "Scale factor in a flat matter-dominated universe",
+      "back": "a ∝ t^(2/3)"
+    },
+    {
+      "front": "Scale factor in a flat radiation-dominated universe",
+      "back": "a ∝ t^(1/2)"
+    },
+    {
+      "front": "Temperature of the cosmic microwave background today",
+      "back": "2.725 K"
+    },
+    {
+      "front": "Redshift of recombination, roughly",
+      "back": "1100"
+    },
+    {
+      "front": "Who discovered the cosmic microwave background, in the 1960s?",
+      "back": "Penzias and Wilson"
+    },
+    {
+      "front": "Primordial helium fraction by mass, roughly",
+      "back": "25%"
+    },
+    {
+      "front": "Problem that inflation solves: distant regions at the same temperature",
+      "back": "The horizon problem"
+    },
+    {
+      "front": "Problem that inflation solves: density so close to critical",
+      "back": "The flatness problem"
+    },
+    {
+      "front": "Share of today's energy density that is dark energy, roughly",
+      "back": "70%"
+    },
+    {
+      "front": "Share of today's energy density that is ordinary matter, roughly",
+      "back": "5%"
+    },
+    {
+      "front": "Evidence announced in 1998 for an accelerating universe",
+      "back": "Distant type Ia supernovae are fainter than expected"
+    },
+    {
+      "front": "What sets the scale of the first peak in the microwave background spectrum?",
+      "back": "The sound horizon at recombination"
+    },
+    {
+      "front": "What are baryon acoustic oscillations used as?",
+      "back": "A standard ruler"
+    },
+    {
+      "front": "What is the Hubble tension?",
+      "back": "Early- and late-universe measurements of H₀ disagree"
+    }
+  ]
+}

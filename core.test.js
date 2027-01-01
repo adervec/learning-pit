@@ -1137,23 +1137,77 @@ assert.equal(listItems({ front: 'Repeat', back: 'a; b; a' }), null, 'repeated it
   }
 }
 
-// ---- the pure maths path ----
+// ---- the learning tree and the exams ----
 {
-  const { MATHS, STRANDS, mathsNext } = await import('./core.js');
+  const { TREE, SUBJECTS, treeState, treeNext, treeRows, examPaper, examLength, examNeeds } = await import('./core.js');
   const { readFileSync } = await import('node:fs');
-  const level = Object.fromEntries(MATHS.map(x => [x.id, JSON.parse(readFileSync(new URL(`./modules/${x.id}.json`, import.meta.url), 'utf8')).level || 'early']));
-  const ids = MATHS.map(x => x.id), rank = id => LEVELS.indexOf(level[id]);
-  assert.equal(new Set(ids).size, ids.length, 'each module is on the path once');
-  MATHS.forEach((x, i) => {
-    assert.ok(STRANDS.includes(x.strand), x.id + ' is in a strand');
+  const read = f => JSON.parse(readFileSync(new URL('./modules/' + f, import.meta.url), 'utf8'));
+  const mods = Object.fromEntries(read('index.json').modules.map(f => read(f)).map(m => [m.id, m]));
+  const ids = TREE.map(x => x.id), level = id => mods[id].level, rank = id => LEVELS.indexOf(level(id));
+  assert.equal(new Set(ids).size, ids.length, 'each module is on the tree once');
+  assert.deepEqual(Object.keys(mods).filter(id => !ids.includes(id)), ['using-the-pit'], 'and every bundled module is on it');
+  TREE.forEach((x, i) => {
     for (const a of x.after) assert.ok(ids.indexOf(a) >= 0 && ids.indexOf(a) < i && rank(a) <= rank(x.id), `${x.id} comes after ${a}`);
+    assert.ok(examLength(mods[x.id]) >= 8, x.id + ' has enough for an exam');
   });
-  for (const l of LEVELS) assert.ok(ids.some(id => level[id] === l), 'the path passes through ' + l);
-  const next = (from, met = []) => mathsNext(MATHS, id => level[id], id => met.includes(id), from).map(x => x.id);
-  assert.equal(next('early')[0], 'counting');
-  assert.ok(!next('early').includes('first-sums') && next('early', ['counting']).includes('first-sums'), 'a step opens the next');
-  assert.ok(next('postgrad').every(id => level[id] === 'postgrad'), 'starting high takes the rest as known');
-  assert.deepEqual(next('postgrad', ids), [], 'and the path ends');
+  const strand = Object.fromEntries(TREE.map(x => [x.strand, x.subject]));
+  assert.ok(TREE.every(x => strand[x.strand] === x.subject), 'a strand belongs to one subject');
+  const st = (o = {}) => treeState(TREE, { level, ...o }), is = (s, id) => s.get(id).is;
+  let s = st();
+  assert.equal(is(s, 'counting'), 'open');
+  assert.equal(is(s, 'first-sums'), 'later');
+  assert.deepEqual(s.get('first-sums').needs, ['counting']);
+  const maths = TREE.filter(x => x.subject === 'maths');
+  assert.equal(treeNext(maths, s, level)[0].id, 'counting');
+  s = st({ done: { calculus: { how: 'exam', t: 1 } } });
+  assert.equal(is(s, 'calculus'), 'passed');
+  assert.equal(is(s, 'times-tables'), 'covered', 'passing calculus covers the times tables');
+  assert.equal(s.get('times-tables').by, 'calculus');
+  assert.equal(is(s, 'real-analysis'), 'later', 'but not what else real analysis needs');
+  assert.equal(is(s, 'telling-time'), 'covered', 'nor is anyone sent back two levels');
+  assert.notEqual(is(s, 'polyhedra'), 'covered', 'one level down is still offered');
+  assert.notEqual(is(s, 'push-and-pull'), 'covered', 'and other subjects are untouched');
+  s = st({ done: { counting: { how: 'known', t: 1 }, shapes: { how: '', t: 2 } } });
+  assert.equal(is(s, 'counting'), 'known');
+  assert.equal(is(s, 'first-sums'), 'open', 'a step opens the next');
+  assert.equal(is(s, 'shapes'), 'open', 'an undone mark counts for nothing');
+  s = st({ from: { maths: 'secondary' } });
+  assert.equal(is(s, 'division'), 'covered', 'starting high takes the rest as known');
+  assert.equal(is(s, 'push-and-pull'), 'open', 'in that subject only');
+  s = st({ met: id => id === 'shapes' ? 0.9 : id === 'counting' ? 0.3 : 0 });
+  assert.equal(is(s, 'shapes'), 'exam');
+  assert.equal(is(s, 'counting'), 'learning');
+  assert.equal(is(s, 'solids-3d'), 'open', 'met is enough to build on');
+  assert.deepEqual(treeNext(maths, s, level, 2).map(x => x.id), ['shapes', 'counting'], 'an exam that is ready comes first');
+  assert.deepEqual(treeNext(TREE, st({ done: Object.fromEntries(ids.map(i => [i, { how: 'exam' }])) }), level), [], 'and the tree ends');
+  for (const sub of SUBJECTS) {
+    const rows = treeRows(TREE.filter(x => x.subject === sub), level).flatMap(b => b.rows);
+    assert.equal(rows.flat().length, TREE.filter(x => x.subject === sub).length);
+    rows.forEach((row, i) => row.forEach(x => x.after.forEach(a => { const j = rows.findIndex(r => r.some(y => y.id === a)); assert.ok(j < i, a + ' is drawn above ' + x.id); })));
+  }
+  for (const m of Object.values(mods)) {
+    const paper = examPaper(m);
+    assert.equal(paper.length, examLength(m));
+    for (const q of paper) {
+      assert.ok(q.opts.includes(q.card.back) && new Set(q.opts).size === q.opts.length, m.id);
+      assert.ok(q.opts.length >= (q.card.options ? 2 : 3), m.id + ' has wrong answers to offer for ' + q.card.front);
+    }
+  }
+  assert.equal(examNeeds(20), 16); assert.equal(examNeeds(10), 8); assert.equal(examNeeds(8), 7);
+  assert.equal(examLength({ cards: [{ back: 'a' }, { back: 'b' }, { back: 'A' }, { back: 'b' }] }), 0, 'too few different answers');
+  const two = (a, b) => mergeState({ profiles: { x: { done: a } } }, { profiles: { x: { done: b } } }).profiles.x.done;
+  const p = { m: { how: 'exam', t: 5 } }, q = { m: { how: '', t: 9 }, n: { how: 'known', t: 1 } };
+  assert.deepEqual(two(p, q), two(q, p), 'both devices agree');
+  assert.equal(two(p, q).m.how, '', 'the later undo wins'); assert.equal(two(p, q).n.how, 'known');
+}
+
+// ---- two actions of the same name: the second silently replaces the first ----
+{
+  const { readFileSync } = await import('node:fs');
+  const s = readFileSync(new URL('./app.js', import.meta.url), 'utf8'), body = s.slice(s.search(/^const ACT = \{/m));
+  const keys = [...body.slice(0, body.search(/^\};/m)).matchAll(/^  ([a-z]\w*):/gm)].map(m => m[1]);
+  assert.ok(keys.length > 100, 'the actions were found');
+  assert.deepEqual(keys.filter((k, i) => keys.indexOf(k) !== i), [], 'every action has its own name');
 }
 
 // ---- voice ----

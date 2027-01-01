@@ -1,0 +1,97 @@
+{
+  "id": "energy-and-circuits",
+  "title": "Energy and Circuits",
+  "description": "Where energy goes, and what makes a bulb light.",
+  "icon": "🔌",
+  "level": "middle",
+  "tags": [
+    "science",
+    "physics"
+  ],
+  "cards": [
+    {
+      "front": "Energy of a moving object",
+      "back": "kinetic energy"
+    },
+    {
+      "front": "Energy stored by lifting something up",
+      "back": "gravitational potential energy"
+    },
+    {
+      "front": "Energy stored in food and fuel",
+      "back": "chemical energy"
+    },
+    {
+      "front": "Can energy be created or destroyed?",
+      "back": "No, it only moves or changes form"
+    },
+    {
+      "front": "Unit of energy",
+      "back": "joule"
+    },
+    {
+      "front": "Unit of power",
+      "back": "watt"
+    },
+    {
+      "front": "Unit of force",
+      "back": "newton"
+    },
+    {
+      "front": "Unit of electric current",
+      "back": "ampere"
+    },
+    {
+      "front": "Unit of voltage",
+      "back": "volt"
+    },
+    {
+      "front": "Unit of electrical resistance",
+      "back": "ohm"
+    },
+    {
+      "front": "What flows in a wire when there is a current?",
+      "back": "Electrons"
+    },
+    {
+      "front": "What happens to the current in a simple circuit when the switch is open?",
+      "back": "It stops"
+    },
+    {
+      "front": "In a series circuit, what do the other bulbs do if one breaks?",
+      "back": "They all go out"
+    },
+    {
+      "front": "In a parallel circuit at home, if one lamp breaks",
+      "back": "the others stay on"
+    },
+    {
+      "front": "Speed from distance and time",
+      "back": "distance ÷ time"
+    },
+    {
+      "front": "A car goes 150 km in 3 hours. Average speed?",
+      "back": "50 km/h"
+    },
+    {
+      "front": "Pressure from force and area",
+      "back": "force ÷ area"
+    },
+    {
+      "front": "Balanced forces on a moving object: what happens to its motion?",
+      "back": "It keeps the same speed and direction"
+    },
+    {
+      "front": "Heat moving through a solid by contact",
+      "back": "conduction"
+    },
+    {
+      "front": "Heat carried by a moving liquid or gas",
+      "back": "convection"
+    },
+    {
+      "front": "Heat carried by waves, even through empty space",
+      "back": "radiation"
+    }
+  ]
+}

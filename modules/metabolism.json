@@ -1,0 +1,98 @@
+{
+  "id": "metabolism",
+  "title": "Metabolism",
+  "description": "How a cell burns, stores and builds.",
+  "icon": "🔥",
+  "level": "advanced",
+  "tags": [
+    "biology",
+    "chemistry",
+    "science"
+  ],
+  "cards": [
+    {
+      "front": "Net ATP made by glycolysis per glucose",
+      "back": "2"
+    },
+    {
+      "front": "End product of glycolysis",
+      "back": "Pyruvate"
+    },
+    {
+      "front": "Where does glycolysis happen?",
+      "back": "In the cytosol"
+    },
+    {
+      "front": "Where does the citric acid cycle happen in eukaryotes?",
+      "back": "In the mitochondrial matrix"
+    },
+    {
+      "front": "Enzyme that makes the main regulatory step of glycolysis",
+      "back": "Phosphofructokinase-1"
+    },
+    {
+      "front": "Molecule that enters the citric acid cycle by joining oxaloacetate",
+      "back": "Acetyl-CoA"
+    },
+    {
+      "front": "What balances the two carbons that enter each turn of the citric acid cycle?",
+      "back": "Two carbons leave as carbon dioxide"
+    },
+    {
+      "front": "Final electron acceptor in aerobic respiration",
+      "back": "Oxygen"
+    },
+    {
+      "front": "What drives ATP synthase?",
+      "back": "The proton gradient across the inner membrane"
+    },
+    {
+      "front": "Who proposed the chemiosmotic theory?",
+      "back": "Peter Mitchell"
+    },
+    {
+      "front": "Making glucose from non-sugar sources",
+      "back": "gluconeogenesis"
+    },
+    {
+      "front": "Breaking down glycogen",
+      "back": "glycogenolysis"
+    },
+    {
+      "front": "Breakdown of fatty acids two carbons at a time",
+      "back": "β-oxidation"
+    },
+    {
+      "front": "What the liver makes from acetyl-CoA in starvation to feed the brain",
+      "back": "Ketone bodies"
+    },
+    {
+      "front": "What does the pentose phosphate pathway supply?",
+      "back": "NADPH and ribose 5-phosphate"
+    },
+    {
+      "front": "Michaelis–Menten equation",
+      "back": "v = V_max[S]/(K_m + [S])"
+    },
+    {
+      "front": "Meaning of K_m",
+      "back": "The substrate concentration at half the maximum rate"
+    },
+    {
+      "front": "Effect of a competitive inhibitor",
+      "back": "Raises the apparent K_m, leaves V_max unchanged"
+    },
+    {
+      "front": "Cycle that turns ammonia into a safer waste",
+      "back": "The urea cycle"
+    },
+    {
+      "front": "Enzyme that fixes carbon dioxide in the Calvin cycle",
+      "back": "Rubisco"
+    },
+    {
+      "front": "Hormone that signals high blood glucose and promotes storage",
+      "back": "Insulin"
+    }
+  ]
+}

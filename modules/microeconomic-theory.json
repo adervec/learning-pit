@@ -1,0 +1,102 @@
+{
+  "id": "microeconomic-theory",
+  "title": "Advanced Microeconomic Theory",
+  "description": "Choice, equilibrium and design, stated as theorems.",
+  "icon": "📐",
+  "level": "postgrad",
+  "tags": [
+    "economics",
+    "maths"
+  ],
+  "cards": [
+    {
+      "front": "Weak axiom of revealed preference, in words",
+      "back": "If x is chosen when y is affordable, y is never chosen when x is affordable (x ≠ y)"
+    },
+    {
+      "front": "Conditions for a continuous utility function on ℝⁿ (Debreu)",
+      "back": "Complete, transitive and continuous preferences"
+    },
+    {
+      "front": "Roy's identity gives",
+      "back": "Marshallian demand from indirect utility"
+    },
+    {
+      "front": "Shephard's lemma gives",
+      "back": "Hicksian demand from the expenditure function"
+    },
+    {
+      "front": "Slutsky equation splits a price effect into",
+      "back": "substitution and income effects"
+    },
+    {
+      "front": "Substitution matrix of a utility maximiser is",
+      "back": "symmetric and negative semidefinite"
+    },
+    {
+      "front": "First welfare theorem",
+      "back": "With locally non-satiated preferences, competitive equilibria are Pareto efficient"
+    },
+    {
+      "front": "Second welfare theorem needs which key assumption?",
+      "back": "Convexity"
+    },
+    {
+      "front": "Fixed point theorem behind the existence of competitive equilibrium",
+      "back": "Kakutani's (or Brouwer's)"
+    },
+    {
+      "front": "Sonnenschein–Mantel–Debreu theorem",
+      "back": "Aggregate excess demand has almost no structure"
+    },
+    {
+      "front": "Arrow's impossibility theorem rules out a non-dictatorial rule with",
+      "back": "Pareto and independence of irrelevant alternatives, for three or more options on all preferences"
+    },
+    {
+      "front": "Gibbard–Satterthwaite theorem",
+      "back": "With three or more possible outcomes, every strategy-proof voting rule is dictatorial"
+    },
+    {
+      "front": "Revelation principle",
+      "back": "Any implementable outcome can be had by a truthful direct mechanism"
+    },
+    {
+      "front": "Revenue equivalence needs what of the bidders?",
+      "back": "Independent private values and risk neutrality, among others"
+    },
+    {
+      "front": "Dominant strategy in a Vickrey auction",
+      "back": "Bid your true value"
+    },
+    {
+      "front": "Myerson–Satterthwaite theorem",
+      "back": "If gains from trade are uncertain, no incentive-compatible mechanism is efficient, budget-balanced and voluntary",
+      "note": "Buyer and seller have independent private values with overlapping ranges."
+    },
+    {
+      "front": "Hidden type before a contract leads to",
+      "back": "adverse selection"
+    },
+    {
+      "front": "Hidden action after a contract leads to",
+      "back": "moral hazard"
+    },
+    {
+      "front": "Coefficient of absolute risk aversion (Arrow–Pratt)",
+      "back": "−u″/u′"
+    },
+    {
+      "front": "Axiom of expected utility broken by the Allais paradox",
+      "back": "Independence"
+    },
+    {
+      "front": "Gale–Shapley algorithm finds",
+      "back": "a stable matching"
+    },
+    {
+      "front": "Folk theorem",
+      "back": "Patient players can sustain any feasible, strictly individually rational payoff in a repeated game"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "ancient-worlds",
+  "title": "Ancient Worlds",
+  "description": "Egypt, Mesopotamia, Greece, Rome and their neighbours.",
+  "icon": "🏛",
+  "level": "middle",
+  "tags": [
+    "history"
+  ],
+  "cards": [
+    {
+      "front": "River that ancient Egypt grew along",
+      "back": "the Nile"
+    },
+    {
+      "front": "Picture writing of ancient Egypt",
+      "back": "hieroglyphs"
+    },
+    {
+      "front": "Title of an Egyptian king",
+      "back": "pharaoh"
+    },
+    {
+      "front": "Two rivers of Mesopotamia",
+      "back": "Tigris and Euphrates"
+    },
+    {
+      "front": "Wedge-shaped writing on clay",
+      "back": "cuneiform"
+    },
+    {
+      "front": "King of Babylon known for his laws",
+      "back": "Hammurabi"
+    },
+    {
+      "front": "Object with one text in three scripts that helped people read hieroglyphs",
+      "back": "the Rosetta Stone"
+    },
+    {
+      "front": "City that gave the world an early democracy",
+      "back": "Athens"
+    },
+    {
+      "front": "Greek city famous for its soldiers",
+      "back": "Sparta"
+    },
+    {
+      "front": "King of Macedon who conquered as far as India",
+      "back": "Alexander the Great"
+    },
+    {
+      "front": "Language of ancient Rome",
+      "back": "Latin"
+    },
+    {
+      "front": "First Roman emperor",
+      "back": "Augustus"
+    },
+    {
+      "front": "Roman leader killed on the Ides of March, 44 BC",
+      "back": "Julius Caesar"
+    },
+    {
+      "front": "Volcano that buried Pompeii",
+      "back": "Vesuvius"
+    },
+    {
+      "front": "Chinese emperor buried with a clay army",
+      "back": "Qin Shi Huang"
+    },
+    {
+      "front": "Trade routes linking China with the Mediterranean",
+      "back": "the Silk Road"
+    },
+    {
+      "front": "People of Mexico and Central America who built Chichén Itzá",
+      "back": "the Maya"
+    },
+    {
+      "front": "People who built Machu Picchu",
+      "back": "the Inca"
+    },
+    {
+      "front": "Year usually given for the fall of the western Roman Empire",
+      "back": "476"
+    },
+    {
+      "front": "City that stood where Istanbul is now",
+      "back": "Constantinople"
+    }
+  ]
+}

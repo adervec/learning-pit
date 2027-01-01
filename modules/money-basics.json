@@ -1,0 +1,93 @@
+{
+  "id": "money-basics",
+  "title": "Money Basics",
+  "description": "Budgets, interest and prices.",
+  "icon": "💰",
+  "level": "middle",
+  "tags": [
+    "economics",
+    "money"
+  ],
+  "cards": [
+    {
+      "front": "Plan for what comes in and what goes out",
+      "back": "budget"
+    },
+    {
+      "front": "Money the bank pays you for saving",
+      "back": "interest"
+    },
+    {
+      "front": "Money you have borrowed and must pay back",
+      "back": "debt"
+    },
+    {
+      "front": "Simple interest on 200 at 5% for 2 years",
+      "back": "20"
+    },
+    {
+      "front": "Growth on your savings and on the growth already added",
+      "back": "compound interest"
+    },
+    {
+      "front": "General rise in prices over time",
+      "back": "inflation"
+    },
+    {
+      "front": "Price 80, now 25% off. New price?",
+      "back": "60"
+    },
+    {
+      "front": "Pay before any tax is taken",
+      "back": "gross pay"
+    },
+    {
+      "front": "Pay you actually receive",
+      "back": "net pay"
+    },
+    {
+      "front": "Money people pay to the state for shared services",
+      "back": "tax"
+    },
+    {
+      "front": "Money left after a business pays its costs",
+      "back": "profit"
+    },
+    {
+      "front": "Something you must have, such as food",
+      "back": "a need"
+    },
+    {
+      "front": "Something you would like but can live without",
+      "back": "a want"
+    },
+    {
+      "front": "What you give up by choosing one thing over another",
+      "back": "opportunity cost"
+    },
+    {
+      "front": "A debit card takes money from",
+      "back": "your own account, straight away"
+    },
+    {
+      "front": "A credit card spends",
+      "back": "borrowed money, billed later"
+    },
+    {
+      "front": "Money put aside for surprises",
+      "back": "an emergency fund"
+    },
+    {
+      "front": "Paying to share the risk of a loss",
+      "back": "insurance"
+    },
+    {
+      "front": "One of the equal parts that ownership of a company is split into",
+      "back": "a share (stock)"
+    },
+    {
+      "front": "Why not put all your savings in one thing?",
+      "back": "If it fails you lose everything"
+    }
+  ]
+}

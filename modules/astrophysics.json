@@ -1,0 +1,98 @@
+{
+  "id": "astrophysics",
+  "title": "Astrophysics",
+  "description": "How stars hold themselves up, and what happens when they cannot.",
+  "icon": "🌟",
+  "level": "advanced",
+  "tags": [
+    "physics",
+    "space",
+    "science"
+  ],
+  "cards": [
+    {
+      "front": "Equation of hydrostatic equilibrium",
+      "back": "dP/dr = −Gm(r)ρ/r²"
+    },
+    {
+      "front": "Virial theorem for a self-gravitating gas in equilibrium",
+      "back": "2K + U = 0"
+    },
+    {
+      "front": "Main way the Sun fuses hydrogen",
+      "back": "The proton–proton chain"
+    },
+    {
+      "front": "Main way stars much heavier than the Sun fuse hydrogen",
+      "back": "The CNO cycle"
+    },
+    {
+      "front": "Process that makes carbon from helium",
+      "back": "The triple-alpha process"
+    },
+    {
+      "front": "Why does fusion stop releasing energy near iron?",
+      "back": "Binding energy per nucleon peaks there"
+    },
+    {
+      "front": "What holds up a white dwarf?",
+      "back": "Electron degeneracy pressure"
+    },
+    {
+      "front": "Chandrasekhar limit, roughly",
+      "back": "1.4 solar masses"
+    },
+    {
+      "front": "Event thought to make a type Ia supernova",
+      "back": "Thermonuclear explosion of a white dwarf"
+    },
+    {
+      "front": "Why are type Ia supernovae useful?",
+      "back": "They can be standardised as candles for distance"
+    },
+    {
+      "front": "Schwarzschild radius",
+      "back": "2GM/c²"
+    },
+    {
+      "front": "Schwarzschild radius of the Sun, roughly",
+      "back": "3 km"
+    },
+    {
+      "front": "What sets the Eddington luminosity?",
+      "back": "Radiation pressure on electrons balancing gravity"
+    },
+    {
+      "front": "Mass–luminosity relation on the main sequence, roughly",
+      "back": "L ∝ M³·⁵"
+    },
+    {
+      "front": "Jeans mass marks",
+      "back": "the mass above which a gas cloud collapses under its own gravity"
+    },
+    {
+      "front": "Evidence for dark matter in spiral galaxies",
+      "back": "Rotation curves stay flat far from the centre"
+    },
+    {
+      "front": "Object at the centre of the Milky Way",
+      "back": "Sagittarius A*, a black hole of about 4 million solar masses"
+    },
+    {
+      "front": "What did LIGO detect in 2015?",
+      "back": "Gravitational waves from two merging black holes"
+    },
+    {
+      "front": "Where are many heavy elements such as gold thought to be made?",
+      "back": "In neutron star mergers, by the r-process"
+    },
+    {
+      "front": "Luminosity of a black-body sphere",
+      "back": "4πR²σT⁴"
+    },
+    {
+      "front": "Evidence of fusion that reaches us from the Sun's core within minutes",
+      "back": "Neutrinos"
+    }
+  ]
+}

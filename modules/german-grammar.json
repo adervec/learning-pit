@@ -1,0 +1,97 @@
+{
+  "id": "german-grammar",
+  "title": "German Grammar",
+  "description": "Three genders, four cases and where the verb goes.",
+  "icon": "🥨",
+  "level": "secondary",
+  "tags": [
+    "language",
+    "german"
+  ],
+  "cards": [
+    {
+      "front": "Article of Haus, nominative",
+      "back": "das"
+    },
+    {
+      "front": "Article of Frau, nominative",
+      "back": "die"
+    },
+    {
+      "front": "Article of Mann, nominative",
+      "back": "der"
+    },
+    {
+      "front": "Ich sehe … Mann (definite article)",
+      "back": "den"
+    },
+    {
+      "front": "Ich helfe … Frau (definite article)",
+      "back": "der"
+    },
+    {
+      "front": "The four German cases",
+      "back": "Nominative, accusative, dative and genitive"
+    },
+    {
+      "front": "Which case follows mit, bei, von and zu?",
+      "back": "Dative"
+    },
+    {
+      "front": "Which case follows für, ohne, durch and gegen?",
+      "back": "Accusative"
+    },
+    {
+      "front": "In and auf can take two cases. What does the accusative show?",
+      "back": "Movement towards somewhere (wohin?)"
+    },
+    {
+      "front": "Gender of nouns ending in -chen",
+      "back": "Neuter"
+    },
+    {
+      "front": "Gender of nouns ending in -ung",
+      "back": "Feminine"
+    },
+    {
+      "front": "ich … (sein, present)",
+      "back": "bin"
+    },
+    {
+      "front": "er … (haben, present)",
+      "back": "hat"
+    },
+    {
+      "front": "du … (fahren, present)",
+      "back": "fährst"
+    },
+    {
+      "front": "Past participle of gehen",
+      "back": "gegangen"
+    },
+    {
+      "front": "Auxiliary for gehen in the perfect",
+      "back": "sein, as in ich bin gegangen"
+    },
+    {
+      "front": "Where does the verb stand in a main clause?",
+      "back": "In second position"
+    },
+    {
+      "front": "Where does the verb go after weil?",
+      "back": "To the end of the clause"
+    },
+    {
+      "front": "Ich stehe um sieben Uhr … (aufstehen)",
+      "back": "auf"
+    },
+    {
+      "front": "Plural of Kind",
+      "back": "Kinder"
+    },
+    {
+      "front": "Plural of Buch",
+      "back": "Bücher"
+    }
+  ]
+}

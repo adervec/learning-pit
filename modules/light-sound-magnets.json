@@ -1,0 +1,79 @@
+{
+  "id": "light-sound-magnets",
+  "title": "Light, Sound and Magnets",
+  "description": "How we see, how we hear, and why magnets push each other away.",
+  "icon": "🔦",
+  "level": "primary",
+  "tags": [
+    "science",
+    "kids",
+    "physics"
+  ],
+  "cards": [
+    {
+      "front": "How do we see something that does not glow?",
+      "back": "Light bounces off it into our eyes"
+    },
+    {
+      "front": "Which travels faster, light or sound?",
+      "back": "Light",
+      "note": "That is why you see lightning before you hear thunder."
+    },
+    {
+      "front": "What is sound made of?",
+      "back": "Vibrations"
+    },
+    {
+      "front": "Can sound travel through empty space?",
+      "back": "No, it needs something to vibrate"
+    },
+    {
+      "front": "What do we call a material that lets light straight through?",
+      "back": "transparent"
+    },
+    {
+      "front": "What do we call a material that lets no light through?",
+      "back": "opaque"
+    },
+    {
+      "front": "What do we call bouncing of light from a mirror?",
+      "back": "reflection"
+    },
+    {
+      "front": "Two north poles of magnets, close together",
+      "back": "They push each other apart"
+    },
+    {
+      "front": "A north pole and a south pole, close together",
+      "back": "They pull together"
+    },
+    {
+      "front": "Which common metal do magnets pull strongly?",
+      "back": "iron"
+    },
+    {
+      "front": "Shorter string, same tightness: higher or lower note?",
+      "back": "higher"
+    },
+    {
+      "front": "What makes a sound louder?",
+      "back": "Bigger vibrations"
+    },
+    {
+      "front": "What force pulls things towards the Earth?",
+      "back": "gravity"
+    },
+    {
+      "front": "What force slows things that rub together?",
+      "back": "friction"
+    },
+    {
+      "front": "When is your shadow shortest?",
+      "back": "Around midday, when the Sun is highest"
+    },
+    {
+      "front": "What does a compass needle line up with?",
+      "back": "The Earth's magnetic field"
+    }
+  ]
+}

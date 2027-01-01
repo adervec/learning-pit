@@ -1,0 +1,97 @@
+{
+  "id": "evolution-ecology",
+  "title": "Evolution and Ecology",
+  "description": "Selection, drift, and the arithmetic of populations.",
+  "icon": "🐢",
+  "level": "undergrad",
+  "tags": [
+    "science",
+    "biology"
+  ],
+  "cards": [
+    {
+      "front": "Three conditions for natural selection",
+      "back": "Variation, heritability, and differences in reproductive success"
+    },
+    {
+      "front": "Hardy–Weinberg genotype frequencies for alleles p and q",
+      "back": "p², 2pq and q²"
+    },
+    {
+      "front": "Random change in allele frequencies, strongest in small populations",
+      "back": "genetic drift"
+    },
+    {
+      "front": "Loss of diversity when a few individuals start a new population",
+      "back": "founder effect"
+    },
+    {
+      "front": "Spread of alleles between populations by migration",
+      "back": "gene flow"
+    },
+    {
+      "front": "Speciation with geographical separation",
+      "back": "allopatric speciation"
+    },
+    {
+      "front": "Speciation without geographical separation",
+      "back": "sympatric speciation"
+    },
+    {
+      "front": "Independent evolution of similar structures in unrelated lineages facing similar problems",
+      "back": "convergent evolution"
+    },
+    {
+      "front": "Body parts alike because of common ancestry, such as a bat's wing and a human arm",
+      "back": "homologous structures"
+    },
+    {
+      "front": "A group consisting of an ancestor and all its descendants",
+      "back": "clade"
+    },
+    {
+      "front": "Hamilton's rule for altruism towards kin",
+      "back": "rB > C"
+    },
+    {
+      "front": "What did Kimura propose about most molecular changes in evolution?",
+      "back": "They are neutral and fixed by drift"
+    },
+    {
+      "front": "Logistic growth equation",
+      "back": "dN/dt = rN(1 − N/K)"
+    },
+    {
+      "front": "Meaning of K in population models",
+      "back": "Carrying capacity"
+    },
+    {
+      "front": "Lotka–Volterra equations describe",
+      "back": "predators and prey, or competing species"
+    },
+    {
+      "front": "Competitive exclusion principle",
+      "back": "Two species cannot coexist for ever on exactly the same limiting resource"
+    },
+    {
+      "front": "Species with an effect far larger than its abundance suggests",
+      "back": "keystone species"
+    },
+    {
+      "front": "Share of energy passed to the next trophic level, by rule of thumb",
+      "back": "About 10%"
+    },
+    {
+      "front": "Species–area relationship",
+      "back": "S = cAᶻ"
+    },
+    {
+      "front": "What keeps the sickle-cell allele common where malaria is?",
+      "back": "heterozygote advantage"
+    },
+    {
+      "front": "Process that favours a trait because mates prefer it",
+      "back": "sexual selection"
+    }
+  ]
+}

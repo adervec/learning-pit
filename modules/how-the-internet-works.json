@@ -1,0 +1,89 @@
+{
+  "id": "how-the-internet-works",
+  "title": "How the Internet Works",
+  "description": "What happens between a click and a page.",
+  "icon": "🌐",
+  "level": "secondary",
+  "tags": [
+    "computing",
+    "networks"
+  ],
+  "cards": [
+    {
+      "front": "Protocol a browser uses to ask for a page",
+      "back": "HTTP"
+    },
+    {
+      "front": "What does the S in HTTPS add?",
+      "back": "Encryption and a check of who the server is"
+    },
+    {
+      "front": "System that turns a name into an IP address",
+      "back": "DNS"
+    },
+    {
+      "front": "Number that identifies a device on a network",
+      "back": "IP address"
+    },
+    {
+      "front": "Small chunks that data is split into",
+      "back": "packets"
+    },
+    {
+      "front": "Device that passes packets between networks",
+      "back": "router"
+    },
+    {
+      "front": "Language that gives a web page its structure",
+      "back": "HTML"
+    },
+    {
+      "front": "Language that gives a web page its look",
+      "back": "CSS"
+    },
+    {
+      "front": "Language that makes a web page do things in the browser",
+      "back": "JavaScript"
+    },
+    {
+      "front": "HTTP status code for \"not found\"",
+      "back": "404"
+    },
+    {
+      "front": "HTTP status code for \"OK\"",
+      "back": "200"
+    },
+    {
+      "front": "What is a cookie?",
+      "back": "A small piece of data a site asks your browser to keep"
+    },
+    {
+      "front": "What is phishing?",
+      "back": "A fake message that tricks you into giving away secrets"
+    },
+    {
+      "front": "Why use a different password on every site?",
+      "back": "A leak at one site does not open the others"
+    },
+    {
+      "front": "What does two-factor login add?",
+      "back": "Proof of something you have or are, besides the password"
+    },
+    {
+      "front": "What is the cloud?",
+      "back": "Other people's computers, rented over the internet"
+    },
+    {
+      "front": "What is the difference between the internet and the web?",
+      "back": "The web is pages and links; the internet is the network that carries them"
+    },
+    {
+      "front": "Who invented the World Wide Web?",
+      "back": "Tim Berners-Lee"
+    },
+    {
+      "front": "What is open source software?",
+      "back": "Software whose code anyone may read, use and change under its licence"
+    }
+  ]
+}

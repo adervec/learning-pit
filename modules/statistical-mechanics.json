@@ -1,0 +1,93 @@
+{
+  "id": "statistical-mechanics",
+  "title": "Statistical Mechanics",
+  "description": "How averages over states become temperature and pressure.",
+  "icon": "🎲",
+  "level": "advanced",
+  "tags": [
+    "physics",
+    "science"
+  ],
+  "cards": [
+    {
+      "front": "Boltzmann's entropy",
+      "back": "S = k ln Ω"
+    },
+    {
+      "front": "Probability of a state of energy E in the canonical ensemble",
+      "back": "e^(−βE)/Z"
+    },
+    {
+      "front": "Meaning of β",
+      "back": "1/(kT)"
+    },
+    {
+      "front": "Partition function",
+      "back": "Z = Σ e^(−βEᵢ)"
+    },
+    {
+      "front": "Helmholtz free energy from Z",
+      "back": "F = −kT ln Z"
+    },
+    {
+      "front": "Mean energy from Z",
+      "back": "−∂ ln Z/∂β"
+    },
+    {
+      "front": "What is fixed in the microcanonical ensemble?",
+      "back": "Energy, volume and particle number"
+    },
+    {
+      "front": "What may fluctuate in the grand canonical ensemble?",
+      "back": "Energy and particle number"
+    },
+    {
+      "front": "Classical equipartition theorem",
+      "back": "Each quadratic degree of freedom has mean energy ½kT"
+    },
+    {
+      "front": "Fermi–Dirac mean occupation",
+      "back": "1/(e^(β(ε − μ)) + 1)"
+    },
+    {
+      "front": "Bose–Einstein mean occupation",
+      "back": "1/(e^(β(ε − μ)) − 1)"
+    },
+    {
+      "front": "Gibbs entropy",
+      "back": "−k Σ pᵢ ln pᵢ"
+    },
+    {
+      "front": "Energy fluctuations in the canonical ensemble are tied to which response?",
+      "back": "The heat capacity"
+    },
+    {
+      "front": "Does the one-dimensional Ising model have a phase transition at nonzero temperature?",
+      "back": "No"
+    },
+    {
+      "front": "Who solved the two-dimensional Ising model in zero field?",
+      "back": "Lars Onsager"
+    },
+    {
+      "front": "Which quantity gives the size of the typical fluctuating patch, and diverges at a continuous phase transition?",
+      "back": "The correlation length"
+    },
+    {
+      "front": "What explains why different systems share critical exponents?",
+      "back": "Universality, through the renormalisation group"
+    },
+    {
+      "front": "Chemical potential of photons in thermal equilibrium",
+      "back": "Zero"
+    },
+    {
+      "front": "What does the third law say about a perfect crystal at absolute zero?",
+      "back": "Its entropy goes to zero"
+    },
+    {
+      "front": "Low-temperature heat capacity of a solid from phonons goes as",
+      "back": "T³"
+    }
+  ]
+}

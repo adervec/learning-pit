@@ -4,8 +4,11 @@
     "items": [
       "Voice control: run the whole app without touching it. Tap the microphone at the top once, then say the name of anything on screen, or its number. Every game can be played this way, the map included.",
       "It keeps music and chatter out: only a voice clearly louder than the room gets through. On phones, where the browser does not allow that filter, say “computer” first. Say “help” for everything you can say.",
-      "Pure mathematics is now one path, from counting to postgraduate. Open it from the home screen: it shows what each topic builds on, how far you are, and what to do next.",
-      "45 new maths modules with over 850 cards: first sums, fractions, trigonometry, calculus, Galois theory, algebraic topology, category theory and more. There is a new Postgraduate level."
+      "45 new maths modules with over 850 cards: first sums, fractions, trigonometry, calculus, Galois theory, algebraic topology, category theory and more. There is a new Postgraduate level.",
+      "The learning tree: every subject drawn as a tree, from the early years to postgraduate. See what builds on what, where you are, and what to do next.",
+      "Exams: pass a module by getting 80% right. Different questions each time, and a certificate when you pass.",
+      "“I know this already” skips a module without an exam. Everything it builds on counts as known too.",
+      "58 more modules in science, computing, languages, history, art, music, economics, philosophy and statistics."
     ]
   },
   {

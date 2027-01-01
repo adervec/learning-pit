@@ -1,0 +1,58 @@
+{
+  "id": "push-and-pull",
+  "title": "Push and Pull",
+  "description": "What makes things move, float, roll and stop.",
+  "icon": "🧲",
+  "level": "early",
+  "tags": [
+    "science",
+    "kids",
+    "physics"
+  ],
+  "cards": [
+    {
+      "front": "You open a drawer. Push or pull?",
+      "back": "pull"
+    },
+    {
+      "front": "You kick a ball. Push or pull?",
+      "back": "push"
+    },
+    {
+      "front": "What rolls better, a ball or a box?",
+      "back": "a ball"
+    },
+    {
+      "front": "What floats in the bath, a stone or a cork?",
+      "back": "a cork"
+    },
+    {
+      "front": "You let go of an apple. Which way does it go?",
+      "back": "down"
+    },
+    {
+      "front": "Which is faster, a snail or a car?",
+      "back": "a car"
+    },
+    {
+      "front": "What sticks to a magnet, a steel spoon or a wooden spoon?",
+      "back": "a steel spoon"
+    },
+    {
+      "front": "Which is easier to push, an empty cart or a full cart?",
+      "back": "an empty cart"
+    },
+    {
+      "front": "What makes a kite fly?",
+      "back": "the wind"
+    },
+    {
+      "front": "What makes a shadow?",
+      "back": "something blocking the light"
+    },
+    {
+      "front": "Is ice hot or cold?",
+      "back": "cold"
+    }
+  ]
+}

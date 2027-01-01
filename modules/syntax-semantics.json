@@ -1,0 +1,97 @@
+{
+  "id": "syntax-semantics",
+  "title": "Syntax and Semantics",
+  "description": "The structure of sentences and how it carries meaning.",
+  "icon": "🌳",
+  "level": "advanced",
+  "tags": [
+    "language",
+    "linguistics"
+  ],
+  "cards": [
+    {
+      "front": "What does a constituency test show?",
+      "back": "That a string of words acts as a unit"
+    },
+    {
+      "front": "Head of a noun phrase such as \"the old dog\"",
+      "back": "the noun (dog)"
+    },
+    {
+      "front": "What do specifiers and complements attach to in X-bar theory?",
+      "back": "Projections of a head"
+    },
+    {
+      "front": "Chomsky's distinction between knowing a language and using it",
+      "back": "Competence and performance"
+    },
+    {
+      "front": "Poverty of the stimulus argument",
+      "back": "Children know more than their input could teach, so something is innate"
+    },
+    {
+      "front": "What does \"Colourless green ideas sleep furiously\" show?",
+      "back": "A sentence can be grammatical and meaningless"
+    },
+    {
+      "front": "Principle A of binding theory concerns",
+      "back": "reflexives and reciprocals, which must be bound locally"
+    },
+    {
+      "front": "Principle C: why can \"he\" not be John in \"He likes John\"?",
+      "back": "A name must not be bound"
+    },
+    {
+      "front": "Movement that turns \"You saw who\" into \"Who did you see\"",
+      "back": "wh-movement"
+    },
+    {
+      "front": "Structures that block movement out of them",
+      "back": "islands"
+    },
+    {
+      "front": "Languages such as Italian that may leave out subject pronouns",
+      "back": "pro-drop languages"
+    },
+    {
+      "front": "Number of semantic roles the theta criterion gives each argument",
+      "back": "Exactly one"
+    },
+    {
+      "front": "Principle of compositionality",
+      "back": "The meaning of a whole comes from its parts and how they combine"
+    },
+    {
+      "front": "Semantic type of a predicate such as \"sleeps\"",
+      "back": "⟨e, t⟩, from individuals to truth values"
+    },
+    {
+      "front": "What survives when \"The king stopped smoking\" is negated?",
+      "back": "The presupposition that he used to smoke"
+    },
+    {
+      "front": "What kind of inference is \"not all\" from \"some\"?",
+      "back": "A scalar implicature"
+    },
+    {
+      "front": "Four maxims of Grice",
+      "back": "Quantity, quality, relation and manner"
+    },
+    {
+      "front": "\"Every student read a book\" is ambiguous in",
+      "back": "scope"
+    },
+    {
+      "front": "Austin's name for a verb such as \"I promise\", where saying it does it",
+      "back": "performative"
+    },
+    {
+      "front": "Words such as \"I\", \"here\" and \"now\" are",
+      "back": "indexicals"
+    },
+    {
+      "front": "What does \"donkey sentence\" test theories of?",
+      "back": "Pronouns bound by indefinites across clauses"
+    }
+  ]
+}
