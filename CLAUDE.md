@@ -117,6 +117,12 @@ state  = { active, settings: {clientId, lastSync, lastBackup, nudged}, custom: [
 - **A colour**: never a literal. `app.css` defines every surface as a token twice — once for
   the pit and once for daylight — and `applyTheme()` stamps `data-theme` on `<html>`, so a
   hard-coded hex is a bug that only shows up in one of the two.
+- **Voice control**: `voice.js` is the microphone (noise filter, then `voiceGate()`, then the recogniser);
+  `hearVoice()` → `voiceMeans()` in `app.js` decides what was meant. A new button needs nothing: its visible
+  name and a number already work. A new *game* should be playable with `next`, `check`, numbers and option
+  text; give answers one of the classes in `ANSWERS` so they are numbered first. New commands go in
+  `COMMANDS()` as "way / another way", translated as lists, and `core.test.js` fails if two clash in any
+  language. Whole utterances only: loosening that lets song lyrics press buttons.
 - **A keyboard shortcut**: the `keydown` handler at the bottom of `app.js` branches on
   `session.key`; add a branch there and a phrase to `ACT.shortcuts`. Everything reachable by
   key must also be reachable by tapping something.

@@ -632,3 +632,26 @@ ol.steps .step:disabled { opacity: 1; }
 .pics.found .cardimg { max-height: 90px; width: 100%; object-fit: cover; }
 
 .lede.sweep { color: var(--copper); }
+
+/* Voice control: a strip that says what was heard, and a number on everything that can be pressed */
+#voicebar {
+  position: fixed; inset-inline: 0; bottom: 0; z-index: 41; display: flex; align-items: center; gap: 8px;
+  padding: 6px 12px calc(6px + env(safe-area-inset-bottom)); background: var(--raised); border-top: 1px solid var(--line);
+}
+#vheard { flex: 1; min-width: 0; font-size: .9rem; line-height: 1.25; max-height: 2.5em; overflow: hidden; }
+#voicebar button { min-height: 44px; min-width: 44px; flex: none; }
+#vmeter {
+  --lvl: 0; width: 36px; height: 36px; flex: none; display: grid; place-items: center; border-radius: 50%; opacity: .6;
+  background: linear-gradient(to top, var(--line) calc(var(--lvl) * 100%), transparent 0);
+}
+#vmeter.open { opacity: 1; box-shadow: 0 0 0 2px var(--good); }
+body.voice #app { padding-bottom: 84px; }
+body.voice #toasts { bottom: calc(70px + env(safe-area-inset-bottom)); }
+body.voice .sheet { padding-bottom: 76px; }
+#vnums { position: fixed; inset: 0; z-index: 40; pointer-events: none; }
+#vnums b {
+  position: absolute; min-width: 22px; padding: 0 5px; border-radius: 11px; text-align: center;
+  font-size: .8rem; line-height: 22px; background: var(--cyan); color: var(--bg);
+}
+.map .squares rect { fill: none; stroke: var(--dim); stroke-width: 1; stroke-opacity: .5; vector-effect: non-scaling-stroke; }
+.map .squares text { fill: var(--ink); font-weight: 700; pointer-events: none; }

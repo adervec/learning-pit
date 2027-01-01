@@ -1,5 +1,5 @@
-import { STICKERS, auditModule, bestTime, bumpStreak, cardKey, cloze, counts, coverage, dayStr, deadlinePlan, decoys, distractors, dueAcross, duplicatesAcross, esc, examScore, examSet, fmt, forecast, growPrompt, hash, ident, judgeTyped,
-  letterTiles, mergeConfusions, mergeState, minutesFor, newCards, parseImport, pickSession, rankFor, reminderIcs, schedule, sharpenPrompt, shuffle, slowAfter, spellable, spreadDue, tagTotals, starred, toMarkdown, stickerEarned, troubleSpots,
+import { STICKERS, afterName, auditModule, bestTime, bumpStreak, cardKey, cloze, counts, coverage, dayStr, deadlinePlan, decoys, distractors, dueAcross, duplicatesAcross, esc, examScore, examSet, fmt, forecast, growPrompt, hash, hearCommand, hearNumber, ident, judgeTyped,
+  letterTiles, mergeConfusions, mergeState, minutesFor, newCards, parseImport, pickSaid, pickSession, plain, rankFor, reminderIcs, schedule, sharpenPrompt, shuffle, slowAfter, spellable, spreadDue, tagTotals, starred, toMarkdown, stickerEarned, troubleSpots,
   LEVELS, atLevel, distanceKm, kidSafe, lineFits, placeGrade, placePoints, stickersFor, validateModule, weekSummary, weeklyTotals, maskHint, diffChars, quickBefore, yearSummary, listItems, ladderRung, briefPayload, reviewRequest, reviewRows, attachReviews, detachReviews } from './core.js';
 
 // Every word on screen is written in English straight into the code as t('…') or t.n(one, other, n);
@@ -567,6 +567,7 @@ function renderBar() {
         : t.n('{n} day streak — see progress', '{n} day streak — see progress', p.stats.streak || 0))}">${
       opt().kid ? `${p.stats.stars || 0}★` : `${p.stats.streak || 0}🔥`}</button>
     ${sync}
+    ${SpeechRec ? `<button class="chip ${voiceOn() ? 'on' : ''}" data-act="voice" aria-pressed="${voiceOn()}" aria-label="${esc(t('Voice control'))}">🎤</button>` : ''}
     <button class="chip" data-act="settings" aria-label="${esc(t('Settings for {name}', { name: state.active }))}">
       <span aria-hidden="true">${opt().avatar}</span> ${esc(state.active)}</button>`;
 }
@@ -581,6 +582,7 @@ addEventListener('unhandledrejection', e => console.warn('unhandled:', e.reason?
 function render() {
   draw();
   drawModels();
+  voiceBar();
   // A pasted paragraph is a paragraph, not a poster: below poster size it stops shouting and
   // reads left-aligned. Done here rather than in sixteen game templates.
   for (const f of app.querySelectorAll('.face')) {
@@ -636,6 +638,7 @@ function draw() {
   app.className = 'screen ' + v.name;
   if (v.name === 'home') return home();
   if (v.name === 'module') return moduleView(v.id);
+  if (v.name === 'voice') return voiceScreen();
   if (v.name === 'session') {
     if (!session) { view = { name: 'home' }; return home(); }   // a stale entry in the history
     return session.game.frame();
@@ -2098,6 +2101,7 @@ function settings() {
       </select>
       <button class="ghost sm" data-act="tryvoice">${t('Try it')}</button>
     </label>` : ''}
+    ${SpeechRec ? `<div class="row"><button class="btn ghost" data-act="voicehelp">🎤 ${t('Voice control')}</button></div>` : ''}
     <label class="row"><input type="checkbox" data-opt="sound" ${opt().sound ? 'checked' : ''}> ${t('Sound effects')}</label>
     <div class="row housepick"><app-theme-picker label="${esc(t('Look'))}"></app-theme-picker></div>
     <label class="row">${t('Reading speed')}
@@ -2292,6 +2296,12 @@ let recog = null;
 function listen(onResult, lang) {
   if (!SpeechRec) return;
   if (recog) { recog.abort(); recog = null; }
+  if (voiceOn()) {                         // one microphone, one listener: voice control passes it on
+    const wait = recog = { abort() { ears?.speakIn(voiceLang()); },
+      take(said) { if (recog === wait) recog = null; ears?.speakIn(voiceLang()); onResult(said); } };
+    if (lang) ears.speakIn(lang);
+    return wait;
+  }
   const r = recog = new SpeechRec();
   r.lang = lang || navigator.language || 'en';
   r.interimResults = false;
@@ -2304,6 +2314,372 @@ function listen(onResult, lang) {
   r.onend = () => { if (recog === r) { recog = null; render(); } };
   try { r.start(); } catch { recog = null; }
   return r;
+}
+
+// ---------------- voice control ----------------
+// The whole app by voice. voice.js does the listening and keeps the room out; this decides what
+// was meant. Anything on screen can be said by its name, and anything without one has a number.
+// Each phrase is a list of ways to say it, split by "/", so every language has words of its own.
+
+const VOICE = 'pit.voice';             // per device: a microphone and a room, not a learner
+const voiceSet = () => { try { return JSON.parse(localStorage.getItem(VOICE)) || {}; } catch { return {}; } };
+const keepVoice = patch => { try { localStorage.setItem(VOICE, JSON.stringify({ ...voiceSet(), ...patch })); } catch { /* full */ } };
+const VOICE_LANGS = { en: 'en-US', fr: 'fr-FR', es: 'es-ES', pt: 'pt-BR', it: 'it-IT', hr: 'hr-HR', de: 'de-DE', zh: 'zh-CN',
+  uk: 'uk-UA', eo: 'eo', sw: 'sw-KE', hi: 'hi-IN', bn: 'bn-BD', id: 'id-ID', ur: 'ur-PK', fa: 'fa-IR', ar: 'ar-SA' };
+const voiceLang = () => {
+  const l = window.appFont?.lang?.() || 'en', own = navigator.language || '';
+  return own.toLowerCase().startsWith(l + '-') ? own : VOICE_LANGS[l] || l;
+};
+const voiceName = () => t('computer / hey computer');
+const voiceNumbers = () => t('zero / one / two / three / four / five / six / seven / eight / nine / ten / eleven / twelve / thirteen / fourteen / fifteen / sixteen / seventeen / eighteen / nineteen / twenty');
+const COMMANDS = () => ({
+  next: t('next / continue / carry on'), back: t('back / go back'), home: t('home / go home'),
+  flip: t('reveal / flip / show the answer'), again: t('again / missed it / not yet'), good: t('good / got it / I knew it'), easy: t('easy / too easy'),
+  yes: t('yes / true / OK'), no: t('no / false / cancel'), check: t('check / done / guess here'), skip: t("skip / skip this one / I don't know"),
+  play: t('play / start / surprise me'), review: t('review / review everything due'), undo: t('undo / undo that'), clear: t('clear / delete that'),
+  read: t('read it / read aloud / say it again'), hush: t('stop / be quiet / stop reading'),
+  down: t('down / scroll down'), up: t('up / scroll up'), left: t('left / go left / turn left'), right: t('right / go right / turn right'),
+  closer: t('zoom in / closer'), wider: t('zoom out / show more'),
+  numbers: t('show numbers / numbers'), nonumbers: t('hide numbers'), settings: t('settings / open settings'), progress: t('progress / my progress'),
+  help: t('help / what can I say'), off: t('stop listening / voice off'),
+  search: t('search for {words} / find {words}'), type: t('type {words} / write {words}'), number: t('number {words} / option {words}'), open: t('open {words} / go to {words}'),
+});
+
+let ears = null, earState = {}, awakeUntil = 0, numbered = [], numbersOn = false, heardLine = '', voiceRun = 0;
+const voiceOn = () => !!ears;
+
+async function voiceStart(ask = true) {
+  if (!SpeechRec) return toast(t('This browser cannot turn speech into words. Chrome, Edge and Safari can.'));
+  const run = ++voiceRun;
+  const engine = await import('./voice.js').catch(() => null);
+  if (!engine) return toast(t('Voice control could not be loaded. Try again online.'));
+  const lang = voiceLang(), can = await engine.voiceSupport(lang);
+  let via = voiceSet().via;
+  if (can === 'device') via = 'device';
+  else if (via === 'device' && can === 'online') via = '';
+  if (!via) {
+    if (!ask) return;
+    via = await dialog({
+      title: t('To hear you, this browser sends what the microphone picks up to its maker, which turns it into words. Learning Pit keeps none of it.'),
+      choices: [{ value: 'online', label: t('Use that, and start listening') },
+        ...(can === 'download' ? [{ value: 'device', label: t('Keep my voice on this device (downloads a language pack once)') }] : [])],
+    });
+    if (!via) return;
+  }
+  if (via === 'device' && can === 'download') {
+    if (!ask) return;
+    toast(t('Downloading the language pack…'));
+    if (!await engine.fetchVoice(lang)) return toast(t('The language pack could not be downloaded.'));
+  }
+  keepVoice({ on: 1, via });
+  if (run !== voiceRun) return;
+  ears?.stop();
+  earState = { state: 'wait' };
+  heardLine = '';
+  ears = engine.startVoice({ lang, local: via === 'device', margin: voiceSet().margin || 10,
+    talking: () => !!window.speechSynthesis?.speaking || !!(clip && !clip.paused && !clip.ended),
+    hear: (said, how) => { if (!document.hidden) hearVoice(said, how); },
+    show: now => {
+      const redraw = 'state' in now;
+      Object.assign(earState, now);
+      if (now.state === 'blocked') { voiceStop(); return toast(t('The microphone or the speech service is blocked for this page.')); }
+      if (redraw) { render(); return; }
+      const m = document.getElementById('vmeter');
+      if (m) { m.style.setProperty('--lvl', now.level.toFixed(2)); m.classList.toggle('open', now.open); }
+    } });
+  render();
+}
+function voiceStop(forget = true) {
+  voiceRun++;
+  ears?.stop();
+  ears = null;
+  numbersOn = false;
+  if (forget) keepVoice({ on: 0 });
+  render();
+}
+// Opened without a tap, the browser will not let the filter run. The first tap brings it in.
+addEventListener('pointerdown', () => { if (ears && earState.tapNeeded) { earState.tapNeeded = false; voiceStart(false); } });
+// Out of sight, the microphone is let go of; back in sight, it listens again.
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { if (ears) voiceStop(false); } else if (voiceSet().on && !ears) voiceStart(false);
+});
+
+const voiceSay = text => { heardLine = text; const el = document.getElementById('vheard'); if (el) el.textContent = text; };
+const nameFirst = () => ({ always: true, never: false })[voiceSet().name] ?? !earState.filtered;     // no filter: the name does its job
+const voiceHint = () => earState.state === 'offline' ? t('Speech needs a connection here. Trying again…')
+  : earState.state === 'wait' ? t('Starting to listen…')
+  : nameFirst() ? t('Say “{name}”, then what you want', { name: voiceName().split('/')[0].trim() }) : t('Listening. Say “help” for what you can say');
+
+function voiceBar() {
+  let el = document.getElementById('voicebar');
+  document.body.classList.toggle('voice', voiceOn());
+  if (!voiceOn()) { el?.remove(); document.getElementById('vnums')?.remove(); numbered = []; return; }
+  if (!el) { el = document.createElement('div'); el.id = 'voicebar'; document.body.append(el); }
+  el.innerHTML = `<span id="vmeter" aria-hidden="true">🎤</span><span id="vheard">${esc(heardLine || voiceHint())}</span>
+    <button class="ghost sm" data-act="voicehelp">${t('What can I say?')}</button>
+    <button class="ghost sm" data-act="voice" aria-label="${esc(t('Turn voice control off'))}">✕</button>`;
+  voiceNumbersDraw();
+}
+
+// What can be acted on right now: the sheet on top if there is one, else the page.
+const voiceScope = () => [...document.querySelectorAll('.sheet, [role="dialog"], dialog[open]')].filter(e => e.checkVisibility?.() ?? true).pop() || document;
+const ANSWERS = '.opt, .mtile, .pictile, .bin, .gap, .letter, [data-act="ostep"], .key';
+function voiceTargets(seenOnly) {
+  const all = [...voiceScope().querySelectorAll('button, a[href], summary, select, input, textarea')].filter(e =>
+    e.type !== 'hidden' && !e.closest('#voicebar')
+    // A used answer keeps its place in the count: "two" said a moment late must not become something else.
+    && (!e.disabled || (seenOnly && e.matches(ANSWERS))) && !(seenOnly && view.name === 'session' && e.closest('#bar')));
+  if (!seenOnly) return all;
+  const top = voiceScope() === document ? document.getElementById('bar').getBoundingClientRect().bottom - 6 : 0;
+  return all.filter(e => {
+    const r = e.getBoundingClientRect();
+    return r.width > 4 && r.height > 4 && r.top < innerHeight - 56 && (r.bottom > top + 12 || e.closest('#bar')) && (e.checkVisibility?.({ visibilityProperty: true }) ?? true);
+  }).sort((a, b) => b.matches(ANSWERS) - a.matches(ANSWERS));      // answers are 1, 2, 3…
+}
+// The name somebody would read off it. A picture, a face-down card or a blank must not be told apart by its hidden name.
+function voiceLabel(e) {
+  if (e.matches('.pictile, .mtile.down') || (e.matches('.mtile, .opt') && !e.textContent.trim())) return '';
+  const box = e.matches('input, select, textarea') && e.closest('label'), from = box || e;
+  if (!box && (e.getAttribute('aria-label') || e.placeholder)) return e.getAttribute('aria-label') || e.placeholder;
+  const title = e.querySelector('.tile-title');
+  if (title) return title.textContent;
+  const copy = from.cloneNode(true);
+  copy.querySelectorAll('small, em, select, input, .tile-sub, [aria-hidden="true"]').forEach(x => x.remove());
+  return copy.textContent.trim();
+}
+const voiceMap = () => view.name === 'session' && session?.key === 'place' && session.off == null && voiceScope() === document;
+function voiceNumbersDraw() {
+  let box = document.getElementById('vnums');
+  const show = voiceOn() && !voiceMap() && (numbersOn || view.name === 'session' || voiceScope() !== document);
+  numbered = show ? voiceTargets(true) : [];
+  if (!numbered.length) return void box?.remove();
+  const html = numbered.map((e, i) => {
+    const r = e.getBoundingClientRect();
+    return e.disabled ? '' : `<b style="left:${Math.round(Math.max(0, r.left - 9))}px;top:${Math.round(Math.max(0, r.top - 11))}px">${i + 1}</b>`;
+  }).join('');
+  if (!box) { box = document.createElement('div'); box.id = 'vnums'; box.setAttribute('aria-hidden', 'true'); document.body.append(box); }
+  if (box.dataset.was !== html) { box.innerHTML = html; box.dataset.was = html; }
+}
+setInterval(() => { if (voiceOn()) voiceNumbersDraw(); }, 300);      // sheets, scrolling and folds all move things
+
+function voicePress(e, led) {
+  if (e.disabled) return;
+  if (e.type === 'file' || e.querySelector?.('input[type=file]')) return voiceSay(t('The browser wants a tap for that one.'));
+  // A song must not be able to erase anything: the red buttons want the name said first.
+  if (e.matches('.sheet .again') && !led) return voiceSay(t('To be sure, say “{name}, {button}”', { name: voiceName().split('/')[0].trim(), button: voiceLabel(e) }));
+  if (e.matches('select')) {
+    return void dialog({ title: voiceLabel(e), choices: [...e.options].map(o => ({ value: o.value, label: o.text })) }).then(v => {
+      if (v == null) return;
+      e.value = v;
+      for (const kind of ['input', 'change']) e.dispatchEvent(new Event(kind, { bubbles: true }));
+    });
+  }
+  if (e.matches('textarea, input:not([type=checkbox], [type=radio])')) { e.focus(); return voiceSay(t('Say what to write.')); }
+  e.click();
+}
+// The first of these that is there and can be pressed.
+const voiceHit = (...sels) => {
+  for (const sel of sels) {
+    const e = [...voiceScope().querySelectorAll(sel)].find(x => !x.disabled);
+    if (e) return () => e.click();
+  }
+  return null;
+};
+
+const typingNow = () => {
+  const s = session, mode = s && (s.sub || s.key);
+  return view.name === 'session' && voiceScope() === document && !s.verdict && (mode === 'type' || mode === 'cloze') && s.queue[0] ? mode : '';
+};
+const bestSaid = (said, answer, also, wrong) => said.map(x => ({ x, v: judgeTyped(x, answer, also, wrong) }))
+  .sort((a, b) => ['exact', 'close', 'wrong'].indexOf(a.v) - ['exact', 'close', 'wrong'].indexOf(b.v))[0];
+const spokenAnswer = said => {
+  const s = session, c = s.queue[0], blank = (s.sub || s.key) === 'cloze';
+  return blank ? bestSaid(said, s.blank.answer, []) : bestSaid(said, c.back, c.alt, c.options);
+};
+
+// The map without a finger: numbered squares, each pick looking closer.
+function mapSquares(v, h) {
+  if (!voiceOn()) return '';
+  const w = v.w / 6, k = h / 4;
+  session.squares = Array.from({ length: 24 }, (_, i) => [v.x - v.w / 2 + w * (i % 6 + .5), v.y - h / 2 + k * (Math.floor(i / 6) + .5)]);
+  return `<g class="squares">${session.squares.map(([x, y], i) => `<rect x="${x - w / 2}" y="${y - k / 2}" width="${w}" height="${k}"/>
+    <text x="${x - w / 2 + w * .06}" y="${y - k / 2 + k * .34}" font-size="${k * .3}">${i + 1}</text>`).join('')}</g>`;
+}
+function mapPick(n) {
+  const s = session, at = s.squares?.[n - 1];
+  if (!at) return null;
+  return () => { movePin(...at); s.zw = s.zoom ? 18 : 72; s.zoom = s.pin; render(); };
+}
+const mapStep = (x, y) => () => { const s = session, by = s.zoom ? (s.zw || 72) / 36 : 5; if (!s.pin) s.pin = [0, 0]; movePin(s.pin[0] + x * by, s.pin[1] + y * by); if (s.zoom) s.zoom = s.pin; render(); };
+
+function voiceCommand({ cmd, words }, led) {
+  const inSession = view.name === 'session', sheet = voiceScope() !== document;
+  const scroll = by => () => {
+    const el = voiceScope().querySelector?.('.choices') || document.scrollingElement;
+    el.scrollBy({ top: by * innerHeight * .7, behavior: 'smooth' });
+  };
+  const nudge = (x, y) => voiceMap() ? mapStep(x, y) : turnModel && x ? () => turnModel(x * .6, 0) : null;
+  const danger = voiceScope().querySelector?.('[data-ok].again');
+  switch (cmd) {
+    case 'next': return voiceHit('[data-act="next"]', '[data-act="duelnext"]', '[data-act="studynext"]', '[data-ok]:not(.again)')
+      || (inSession && session.verdict && ['listen', 'sayit'].includes(session.key) ? () => ACT.handsnext() : null);
+    case 'back': return sheet ? voiceHit('[data-cancel]') : () => back();
+    case 'home': return sheet ? null : () => ACT.home();
+    case 'flip': return voiceHit('[data-act="flip"]', '[data-act="reveal"]', '[data-act="showword"]');
+    case 'again': case 'good': case 'easy': return voiceHit(`[data-g="${cmd}"]`);
+    case 'yes': return danger ? () => voicePress(danger, led) : voiceHit('[data-act="tf"][data-v="1"]', '[data-ok]');
+    case 'no': return voiceHit('[data-act="tf"][data-v="0"]', '[data-cancel]');
+    case 'check': return voiceHit('[data-act="mapguess"]', '#typef [type="submit"]', '[data-act="ocheck"]', '[data-act="checkspell"]', '[data-act="padok"]', '[data-act="reveal"]', '[data-ok]:not(.again)');
+    case 'skip': return voiceHit('[data-act="skip"]', '[data-act="handsgrade"][data-g="again"]', '[data-act="snooze"]');
+    case 'play': return voiceHit('[data-act="gospeed"]', '[data-act="kidplay"]', '[data-act="surprise"]');
+    case 'review': return sheet || inSession ? null : () => ACT.reviewall();
+    case 'undo': return [...document.querySelectorAll('#toasts button')].pop() ? () => [...document.querySelectorAll('#toasts button')].pop().click() : voiceHit('[data-act="undo"]');
+    case 'clear': {
+      const box = voiceBox();
+      return box ? () => voiceFill(box, '') : voiceHit('[data-act="padback"]', '[data-act="slateclear"]')
+        || (inSession && session.slots ? () => [...document.querySelectorAll('.slot.full')].pop()?.click() : null);
+    }
+    case 'read': return voiceRead;
+    case 'hush': return () => hushSpeech();
+    case 'down': return voiceMap() ? nudge(0, 1) : scroll(1);
+    case 'up': return voiceMap() ? nudge(0, -1) : scroll(-1);
+    case 'left': return nudge(-1, 0);
+    case 'right': return nudge(1, 0);
+    case 'closer': return voiceMap() && session.pin ? () => { const s = session; s.zw = s.zoom ? 18 : 72; s.zoom = s.pin; render(); } : null;
+    case 'wider': return voiceHit('[data-act="mapout"]', '[data-act="lookmore"]');
+    case 'numbers': return () => { numbersOn = true; voiceNumbersDraw(); };
+    case 'nonumbers': return () => { numbersOn = false; voiceNumbersDraw(); };
+    case 'settings': case 'progress': return sheet ? null : () => ACT[cmd]();
+    case 'help': return sheet ? null : () => ACT.voicehelp();
+    case 'off': return () => voiceStop();
+    case 'search': return sheet ? null : () => {
+      if (!document.getElementById('q')) ACT.home();
+      const q = document.getElementById('q');
+      if (q) voiceFill(q, words);
+    };
+    case 'type': { const box = voiceBox(); return box ? () => voiceFill(box, words, true) : null; }
+    case 'number': { const n = hearNumber(words, voiceNumbers()); return n ? voiceNumber(n, led) : null; }
+    case 'open': return voiceNamed(words, led) || (sheet ? null : voiceModule(words));
+  }
+  return null;
+}
+const voiceBox = () => {
+  const here = document.activeElement, ok = 'textarea, input:not([type=checkbox], [type=radio], [type=file])';
+  return here?.matches?.(ok) && !here.disabled ? here : [...voiceScope().querySelectorAll('#dlg, #ans, #dump')].find(e => !e.disabled) || null;
+};
+function voiceFill(box, words, add) {
+  box.focus();
+  box.value = (add && box.tagName === 'TEXTAREA' && box.value ? box.value.trimEnd() + ' ' : '') + words;
+  for (const kind of ['input', 'change']) box.dispatchEvent(new Event(kind, { bubbles: true }));
+}
+const voiceNumber = (n, led) => voiceMap() ? mapPick(n) : numbered[n - 1]?.isConnected ? () => voicePress(numbered[n - 1], led) : null;
+function voiceNamed(words, led) {
+  const all = voiceTargets(), hits = pickSaid(words, all.map(voiceLabel)).map(i => all[i]);
+  const seen = hits.filter(e => e.getBoundingClientRect().height > 0), list = seen.length ? seen : hits;
+  if (!list.length) return null;
+  if (list.length === 1 || new Set(list.map(e => e.dataset.act + e.dataset.id)).size === 1) return () => voicePress(list[0], led);
+  return () => { numbersOn = true; list[0].scrollIntoView({ block: 'center' }); voiceNumbersDraw(); voiceSay(t('Which one? Say its number.')); };
+}
+// A module can be asked for from anywhere, not only where its tile is showing.
+function voiceModule(words) {
+  const mods = visible(), hit = pickSaid(words, mods.map(m => m.title));
+  return hit.length === 1 ? () => go({ name: 'module', id: mods[hit[0]].id })
+    : hit.length ? () => { ACT.home(); const q = document.getElementById('q'); if (q) voiceFill(q, words); } : null;
+}
+function voiceRead() {
+  const s = view.name === 'session' && session, c = s && s.queue?.[0];
+  const ask = voiceScope() !== document ? voiceScope().querySelector('p')?.textContent
+    : c ? (s.flipped || s.key === 'point' ? c.back : c.front) + (s.claim ? `. ${s.claim.text}?` : '') : app.querySelector('h1')?.textContent;
+  const list = voiceTargets(true).filter(e => c ? e.matches(ANSWERS) : !e.closest('#bar')).slice(0, 12);
+  if (!c) { numbersOn = true; voiceNumbersDraw(); }
+  speak([ask, ...list.map(e => [voiceLabel(e), numbered.indexOf(e) + 1]).filter(([l, n]) => l && n).map(([l, n]) => `${n}: ${l}`)].filter(Boolean).join('. '), true);
+}
+
+// One thing that was heard, to one thing to do, or null. sure: the name was said, or the room is quiet.
+function voiceMeans(text, said, led, sure) {
+  const s = session, mode = typingNow();
+  // The right answer is the answer, even when it is also the name of a button.
+  if (mode && spokenAnswer([text]).v !== 'wrong') return () => ACT.spoken([text]);
+  const inGame = view.name === 'session' && voiceScope() === document && s.queue?.[0];
+  const n = hearNumber(text, voiceNumbers());
+  const all = voiceTargets(true), want = plain(text);
+  // A thing's own name comes before any command, on this screenful first and then further down it.
+  const named = list => want ? list.filter(e => !e.disabled && plain(voiceLabel(e)) === want) : [];
+  const exact = named(all).length ? named(all) : named(voiceTargets());
+  if (exact.length && !(n != null && voiceMap())) return () => voicePress(exact.sort((a, b) => b.matches(ANSWERS) - a.matches(ANSWERS))[0], led);
+  if (n != null) {
+    if (inGame && s.key === 'pad' && !s.verdict) return () => { s.entry = String(n).slice(0, 6); ACT.padok(); };
+    if (!mode) { const go1 = voiceNumber(n, led); if (go1) return go1; }
+  }
+  const cmd = hearCommand(text, COMMANDS()), act = cmd && voiceCommand(cmd, led);
+  if (act) return act;
+  if (inGame && s.slots && !s.verdict) {
+    // Spelling aloud: "C A T", or the capitals an engine writes when letters are what it heard.
+    const letters = plain(text).split(' ').every(w => [...w].length === 1) ? [...plain(text).replace(/ /g, '')]
+      : /^\p{Lu}{2,}$/u.test(text) ? [...text] : [];
+    if (letters.length) return () => { for (const ch of letters) [...document.querySelectorAll('.letter:not([disabled])')].find(e => plain(e.textContent) === plain(ch))?.click(); };
+  }
+  if (recog?.take) {
+    const c = s?.queue?.[0], right = c && (s.key === 'sayit' ? said.some(x => coverage(c.back, x).pct >= 70) : bestSaid(said, c.back, c.alt, c.options).v !== 'wrong');
+    return sure || right ? () => recog?.take(said) : null;
+  }
+  if (mode) return () => sure ? ACT.spoken(said) : (voiceFill(document.getElementById('ans'), text), voiceSay(t('I heard “{words}”. Say “check”, or try again.', { words: text })));
+  const box = voiceBox();
+  if (box && (sure || box.id !== 'dlg')) return () => voiceFill(box, text, true);
+  if (inGame && s.key === 'recall' && !s.flipped && bestSaid(said, s.queue[0].back, s.queue[0].alt).v !== 'wrong') return () => { ACT.flip(); voiceSay(t('Yes.')); };
+  // "I think it's Venus": one option, and only one, somewhere in what was said.
+  const opts = inGame && sure ? all.filter(e => e.matches('.opt, .bin') && voiceLabel(e).length > 2 && ` ${plain(text)} `.includes(` ${plain(voiceLabel(e))} `)) : [];
+  if (opts.length === 1) return () => voicePress(opts[0], led);
+  return voiceNamed(text, led) || (sure && view.name === 'home' ? voiceModule(text) : null);
+}
+
+function hearVoice(said, { filtered }) {
+  earState.filtered = filtered;
+  const cut = said.map(x => afterName(x, voiceName())), led = cut.some(x => x.led);
+  const talking = !!window.speechSynthesis?.speaking, quiet = !nameFirst();
+  // While the app is reading aloud it hears itself, so only something said to it by name counts.
+  if (!led && (talking || !(quiet || Date.now() < awakeUntil))) return voiceSay(voiceHint());
+  const list = (led ? cut.filter(x => x.led) : cut).map(x => x.rest).filter(Boolean);
+  if (led) { awakeUntil = Date.now() + 12000; if (talking) hushSpeech(); }
+  if (!list.length) return voiceSay(t('Yes?'));
+  for (const text of list) {
+    const act = voiceMeans(text, list, led, led || quiet);
+    if (!act) continue;
+    awakeUntil = Date.now() + 12000;      // in conversation now: the name can be left off for a while
+    voiceSay('“' + text + '”');
+    return act();
+  }
+  voiceSay(t('I heard “{words}”, which is nothing here. Say “help” for what you can say.', { words: list[0].slice(0, 60) }));
+}
+
+// Everything that can be said, and the few things worth adjusting for a room.
+function voiceScreen() {
+  const set = voiceSet(), name = voiceName().split('/')[0].trim();
+  const pick = (key, label, rows) => `<label class="row">${label} <select data-voice="${key}" data-tiles>${rows
+    .map(([v, l]) => `<option value="${v}" ${String(set[key] ?? rows[0][0]) === String(v) ? 'selected' : ''}>${l}</option>`).join('')}</select></label>`;
+  app.innerHTML = `
+    <button class="back" data-act="back">‹ ${t('back')}</button>
+    <h1>${t('Voice control')}</h1>
+    <p class="lede">${t('Say the name of anything you can see, or its number. Your answers work the same way.')}</p>
+    <div class="row"><button class="btn wide" data-act="voice">${voiceOn() ? t('Turn voice control off') : t('Turn voice control on')}</button></div>
+    ${voiceOn() && earState.state !== 'wait' ? `<p class="lede">${earState.filtered
+      ? t('Background filter: on. Only a voice clearly louder than the room gets through.')
+      : t('Background filter: this browser does not allow it, so say “{name}” first.', { name })}</p>` : ''}
+    <h2>${t('Music or noise around you')}</h2>
+    ${pick('margin', t('Background filter'), [[10, t('Normal')], [15, t('Strong, for loud music')], [6, t('Light, for a quiet voice')]])}
+    ${pick('name', t('Say “{name}” first', { name }), [['auto', t('Only without the filter')], ['always', t('Always')], ['never', t('Never')]])}
+    <p class="lede">${t('After the name you have twelve seconds to go on without it. While a card is being read aloud, only the name is heard.')}</p>
+    <h2>${t('What you can say')}</h2>
+    <div class="list">${Object.values(COMMANDS()).map(c => `<div class="li"><span>${c.split('/').map(w =>
+      `<b>${esc(w.trim().replace(/\{\w+\}/, '…'))}</b>`).join(' · ')}</span></div>`).join('')}</div>
+    <p class="lede">${t('In the map game, say the number of a square, then “check”. In Spell it, say the letters or their numbers.')}</p>
+    <p class="lede">${t('Choosing a file, signing in to Google and drawing with a finger still need a hand.')}</p>`;
+  for (const el of app.querySelectorAll('[data-voice]')) {
+    el.addEventListener('change', () => {
+      keepVoice({ [el.dataset.voice]: el.dataset.voice === 'margin' ? +el.value : el.value });
+      if (voiceOn()) voiceStart(false); else render();
+    });
+  }
 }
 
 // ponytail: two oscillator beeps beat shipping audio files — nothing to load, nothing to cache.
@@ -2471,6 +2847,7 @@ function clearCardState(s) {
   s.sub = null;
   s.steps = null;
   s.pin = s.zoom = s.off = null;
+  s.zw = 0;
   s.look = 0;
 }
 
@@ -2825,7 +3202,7 @@ const GAMES = {
             grade(c, s.verdict === 'wrong' ? 'again' : 'good');
             render();
             const on = () => { if (session === s && s.queue[0] === c) ACT.handsnext(); };
-            if (s.verdict === 'wrong') speak(c.back, true, on, c); else setTimeout(on, 900);
+            if (s.verdict === 'wrong') speak(c.back, true, on, c); else setTimeout(on, voiceOn() ? 4000 : 900);    // time to say "home" in one's own language
           }, s.module.lang);
         }, c);
       }
@@ -3032,7 +3409,7 @@ const GAMES = {
       if (done && !across) {
         const w = Math.max(60, Math.abs(there[0] - pin[0]) * 1.7, Math.abs(there[1] - pin[1]) * 2.6);
         if (w < 360) v = { x: (there[0] + pin[0]) / 2, y: (there[1] + pin[1]) / 2, w };
-      } else if (s.zoom) v = { x: s.zoom[0], y: s.zoom[1], w: 72 };
+      } else if (s.zoom) v = { x: s.zoom[0], y: s.zoom[1], w: s.zw || 72 };
       const h = v.w * 2 / 3, px = v.w / 360, dot = (p, cls) =>
         `<circle class="${cls}" cx="${p[0]}" cy="${p[1]}" r="${5 * px}"/>`;
       app.innerHTML = `
@@ -3042,7 +3419,7 @@ const GAMES = {
           viewBox="${v.x - v.w / 2} ${v.y - h / 2} ${v.w} ${h}">
           ${world ? `<path class="land" d="${world.LAND}"/><path class="borders" d="${world.BORDERS}"/>` : ''}
           ${done && !across ? `<path class="off" d="M${pin}L${there}"/>` : ''}
-          ${done ? dot(there, 'there') : ''}${pin ? dot(pin, 'pin') : ''}
+          ${done ? dot(there, 'there') : mapSquares(v, h)}${pin ? dot(pin, 'pin') : ''}
         </svg>
         ${done ? `<div class="verdict ${placeGrade(s.off, opt().kid) === 'again' ? 'wrong' : 'exact'}" role="status"><b>${fmt(c.back)}</b>
             <p>${t('{distance} away', { distance: esc(farText(s.off)) })} · ${t('{n} points', { n: numText(placePoints(s.off)) })}
@@ -3523,7 +3900,7 @@ const ACT = {
       + 'digits and enter — the number pad · '
       + 'ctrl/⌘ + enter — check a write-up · s — star this card · u — undo the last answer · '
       + 'arrows — turn a 3D model · - — zoom out · 1–6 — a gap on the timeline · arrows, + and enter — the map · 1–8 — place the next step · swipe a revealed card left or right · '
-      + '/ — search the library · esc — back · ? — this list',
+      + '/ — search the library · v — voice control · esc — back · ? — this list',
     ok: 'Got it',
   }),
   import: () => go({ name: 'import' }),
@@ -4448,24 +4825,20 @@ ${toMarkdown(visible())}`;
   },
   mic: () => {
     if (recog) { recog.abort(); recog = null; return render(); }
-    listen(alternatives => {
-      const s = session;
-      const card = s.queue[0];
-      const blank = (s.sub || s.key) === 'cloze';
-      const target = blank ? s.blank.answer : card.back;
-      const also = blank ? [] : card.alt;
-      // Take the alternative the speech engine offered that scores best — "for" vs "four".
-      const best = alternatives
-        .map(t => ({ t, v: judgeTyped(t, target, also) }))
-        .sort((a, b) => ['exact', 'close', 'wrong'].indexOf(a.v) - ['exact', 'close', 'wrong'].indexOf(b.v))[0];
-      s.guess = best.t;
-      render();
-      const el = document.getElementById('ans');
-      if (el) el.value = best.t;
-      ACT[blank ? 'checkblank' : 'check']();
-    });
+    listen(said => ACT.spoken(said));
     render();
   },
+  // Take the alternative the speech engine offered that scores best — "for" vs "four".
+  spoken: said => {
+    const s = session;
+    s.guess = spokenAnswer(said).x;
+    render();
+    const el = document.getElementById('ans');
+    if (el) el.value = s.guess;
+    ACT[(s.sub || s.key) === 'cloze' ? 'checkblank' : 'check']();
+  },
+  voice: () => voiceOn() ? voiceStop() : voiceStart(),
+  voicehelp: () => view.name === 'voice' ? undefined : go({ name: 'voice' }),
   handsgrade: el => {                      // the manual override, for when speech misfires
     const s = session, c = s.queue[0];
     hushSpeech();
@@ -4651,7 +5024,7 @@ ${toMarkdown(visible())}`;
     render();
   },
   sayback: () => { const c = session?.queue[0]; if (c) speak(c.back, true, null, c); },
-  mapout: () => { session.zoom = null; render(); },
+  mapout: () => { session.zoom = null; session.zw = 0; render(); },
   mapguess: () => {
     const s = session, c = s.queue[0];
     if (!s.pin || s.off != null) return;
@@ -4845,6 +5218,7 @@ document.addEventListener('keydown', e => {
   const typing = e.target instanceof Element && e.target.matches('input, textarea');
   if (e.key === 'Escape' && !typing) return back();
   if (e.key === '?' && !typing) return ACT.shortcuts();
+  if (e.key === 'v' && !typing && SpeechRec) return ACT.voice();
   if (e.key === '/' && !typing && document.getElementById('q')) { e.preventDefault(); return document.getElementById('q').focus(); }
   if (view.name !== 'session') return;
   const s = session, k = e.key, mode = s.sub || s.key;   // the ladder draws another game's frame
@@ -4982,6 +5356,7 @@ if (opt().kid) document.querySelector('meta[name="app-whatsnew"]')?.remove();
   }
   render();
   if (params.get('go') === 'due') ACT.reviewall();
+  if (voiceSet().on && SpeechRec) voiceStart(false);
 
   if (clientId() && localStorage.getItem('pit.wasSignedIn')) {
     auth(false).then(() => sync()).then(render).catch(() => renderBar());

@@ -1371,3 +1371,108 @@ export function detachReviews(sessions = [], prev = {}) {
     if (prev[String(s.t)]) s.ai = prev[String(s.t)]; else delete s.ai;
   }
 }
+
+// ---- voice ----
+// Everything voice control decides without a microphone: what was said, what it refers to, and
+// whether the sound coming in is the learner or the room.
+
+const ZEROS = [0x660, 0x6f0, 0x966, 0x9e6];        // Arabic, Persian/Urdu, Hindi, Bengali digits
+export const plain = s => String(s ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').normalize('NFC')
+  .replace(/[\u0660-\u09ef]/g, ch => {
+    const zero = ZEROS.find(z => ch.charCodeAt(0) >= z && ch.charCodeAt(0) < z + 10);
+    return zero ? ch.charCodeAt(0) - zero : ch;
+  })
+  .toLowerCase().replace(/['’ʼ]/g, '').replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ').trim();
+const tight = s => plain(s).replace(/ /g, '');
+const ways = s => String(s).split('/').map(x => x.trim()).filter(Boolean);
+const literal = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+// "…some lyric, computer, next" → { led: true, rest: 'next' }. The last mention wins: whatever
+// came before the name was not meant for us.
+export function afterName(heard, name) {
+  const text = String(heard ?? '').normalize('NFC');
+  const re = new RegExp(`(?<![\\p{L}\\p{N}])(?:${ways(name).map(literal).join('|')})(?![a-zA-Z\\u00c0-\\u04ff])[\\s\\p{P}]*`, 'giu');
+  let end = -1;
+  for (const m of text.matchAll(re)) end = m.index + m[0].length;
+  return end < 0 ? { led: false, rest: text.trim() } : { led: true, rest: text.slice(end).trim() };
+}
+
+// commands: { next: 'next / continue', open: 'open {words}' }. Only a whole utterance counts, so a
+// song that happens to contain "next" is not an order.
+export function hearCommand(heard, commands) {
+  const said = tight(heard);
+  if (!said) return null;
+  for (const [cmd, list] of Object.entries(commands)) {
+    if (ways(list).some(w => !w.includes('{') && tight(w) === said)) return { cmd };
+  }
+  const text = String(heard).normalize('NFC').trim().replace(/[\s.!?。！？؟।]+$/u, '');
+  for (const [cmd, list] of Object.entries(commands)) {
+    for (const w of ways(list).filter(x => x.includes('{'))) {
+      const [before, after] = w.normalize('NFC').split(/\s*\{\w+\}\s*/).map(literal);
+      const gap = /[\u3040-\u9fff]/.test(w) ? '\\s*' : '\\s+';
+      const m = text.match(new RegExp(`^${before ? before + gap : ''}(.+?)${after ? gap + after : ''}$`, 'iu'));
+      if (m) return { cmd, words: m[1].trim() };
+    }
+  }
+  return null;
+}
+
+// words: 'zero / one / … / twenty' in the reader's language. Engines write most numbers as digits;
+// the small ones come as words, and in English as their sound-alikes.
+const SOUNDS = { won: 1, to: 2, too: 2, free: 3, for: 4, fore: 4, ate: 8 };
+export function hearNumber(heard, words) {
+  const said = plain(heard);
+  if (/^\d{1,6}$/.test(said.replace(/ /g, ''))) return +said.replace(/ /g, '');
+  const list = ways(words).map(tight), at = list.indexOf(said.replace(/ /g, ''));
+  if (at >= 0) return at;
+  return list[1] === 'one' && said in SOUNDS ? SOUNDS[said] : null;
+}
+
+// Which of the things on screen was named? Indexes: one is an answer, several is "which one?".
+// Every word said has to be in the label, so a sentence from the radio matches nothing.
+export function pickSaid(heard, labels) {
+  const said = tight(heard), all = labels.map(tight);
+  if (!said) return [];
+  const where = test => all.flatMap((l, i) => l && test(l, i) ? [i] : []);
+  const same = where(l => l === said);
+  if (same.length) return same;
+  const near = said.length < 5 ? [] : where(l => Math.abs(l.length - said.length) < 3
+    && levenshtein(l, said) <= Math.floor(said.length / 6));
+  if (near.length) return near;
+  if (/[\u3040-\u9fff]/.test(said)) return said.length > 1 ? where(l => l.includes(said)) : [];
+  const spoken = plain(heard).split(' ').filter(w => !STOP.has(w));
+  if (!spoken.some(w => w.length > 2)) return [];
+  return where((_, i) => { const has = plain(labels[i]).split(' '); return spoken.every(w => has.includes(w)); });
+}
+
+// Is this the learner, or the room? Fed the loudness in the speech band every few milliseconds.
+// The room is what it hears while shut; a voice close to the microphone stands `margin` dB clear
+// of it. People pause for breath and music does not, so sound that runs on for eight seconds
+// without a gap is the new background, however loud it came in.
+export function voiceGate({ margin = 10, hold = 600, least = -58 } = {}) {
+  let room = [], roomMs = 0, span = [], open = false, loud = 0, below = 0, since = 0, bg = -90;
+  const learn = (list = room) => {
+    const sorted = list.map(x => x[0]).sort((a, b) => a - b);
+    bg = sorted.length ? sorted[Math.floor(sorted.length * 0.9)] : -90;
+  };
+  const step = (db, ms, frozen = false) => {      // frozen: the app itself is talking
+    const line = Math.max(bg + margin, least);
+    if (!open) {
+      if (!frozen) {
+        room.push([db, ms]); roomMs += ms;
+        while (roomMs > 6000) roomMs -= room.shift()[1];
+        learn();
+      }
+      loud = db > line ? loud + ms : 0;
+      if (loud >= 60 && (roomMs >= 500 || frozen)) { open = true; loud = below = since = 0; span = []; }
+    } else {
+      below = db < Math.max(bg + margin / 2, least) ? below + ms : 0;
+      if (below >= 150 || frozen) { since = 0; span = []; }
+      else { since += ms; span.push([db, ms]); }
+      if (below >= hold) { open = false; loud = 0; }
+      if (since >= 8000) { room = span; roomMs = since; learn(); open = false; loud = 0; span = []; }
+    }
+    return { open, bg };
+  };
+  return step;
+}

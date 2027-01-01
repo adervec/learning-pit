@@ -42,7 +42,7 @@ const themesWere = Object.keys(localStorage).filter(k => k.startsWith('maker-the
 const fontAtStart = localStorage.getItem('maker-font');   // put back even if a case is cut short
 localStorage.setItem('maker-lang', 'en');
 // Every pit.* key there now, plus the ones a run may create — the erase case removes them all.
-const KEYS = [...new Set(['pit.v1', 'pit.session', 'pit.wasSignedIn', 'pit.mockdrive', 'pit.cowork', 'pit.coachreply',
+const KEYS = [...new Set(['pit.v1', 'pit.session', 'pit.wasSignedIn', 'pit.mockdrive', 'pit.cowork', 'pit.coachreply', 'pit.voice',
   ...Object.keys(localStorage).filter(k => k.startsWith('pit.'))])];
 const backup = Object.fromEntries(KEYS.map(k => [k, localStorage.getItem(k)]));
 const restore = () => KEYS.forEach(k => backup[k] === null ? localStorage.removeItem(k) : localStorage.setItem(k, backup[k]));
@@ -1714,6 +1714,56 @@ try {
   await click('details.shelf[open] [data-act="open"]', 200);
   await click('[data-act="back"]', 200);
   check(!!$('details.shelf[open]'), 'and is still open on the way back');
+
+  // ---- 74c2. the whole app by voice, with a scripted recogniser in place of Chrome's ----
+  if (frame.contentWindow.webkitSpeechRecognition) {
+    await boot();
+    const w = frame.contentWindow, P = w.webkitSpeechRecognition.prototype;
+    let ear = null;
+    P.start = function () { ear = this; };
+    P.abort = function () { w.setTimeout(() => this.onend?.(), 5); };
+    w.webkitSpeechRecognition.available = async () => 'unavailable';
+    const hear = async (...said) => {
+      ear.onresult({ resultIndex: 0, results: [Object.assign(said.map(transcript => ({ transcript })), { isFinal: true })] });
+      await wait(250);
+    };
+    const on = cls => doc().getElementById('app').className.includes(cls);
+    await click('#bar [data-act="voice"]', 300);
+    check(!!$('.sheet [data-choice="online"]'), 'voice control says where the sound goes before it listens');
+    $('.sheet [data-choice="online"]').click();
+    check(await until(() => $('#voicebar') && ear), 'and then listens');
+    await hear('settings');
+    check(on('home'), 'with no noise filter, a stray word does nothing');
+    await hear('la la la computer open world capitals');
+    check(on('module'), 'the name first, and it obeys');
+    await hear('true or false');
+    check(on('session'), 'a game starts by its name, and the name can now be left off');
+    check($$('#vnums b').length > 2, 'what can be pressed is numbered');
+    await hear('true');
+    check(!!$('.verdict'), 'an answer is taken');
+    await hear('next');
+    check(!$('.verdict'), 'and so is next');
+    await hear('go back');
+    await hear('write it');
+    const asked = $('.face').textContent.trim(), deck = await fetch('./modules/world-capitals.json').then(r => r.json());
+    await hear('nothing like it');
+    check(!$('.verdict') && $('#ans').value === 'nothing like it', 'a wrong answer out of the noise is written down, not marked');
+    await hear(deck.cards.find(c => asked.startsWith(c.front)).back);
+    check(!!$('.verdict.exact'), 'the right one is marked at once');
+    Object.defineProperty(w.speechSynthesis, 'speaking', { configurable: true, get: () => true });
+    await hear('home');
+    check(on('session'), 'while it reads aloud it does not listen to itself');
+    await hear('computer home');
+    check(on('home'), 'unless it is called by name');
+    delete w.speechSynthesis.speaking;
+    await hear('computer settings');
+    await hear('erase everything on this device');
+    await hear('yes');
+    check(!!$('.sheet'), 'nothing is erased on a stray yes');
+    await hear('cancel');
+    await hear('computer stop listening');
+    check(!$('#voicebar') && !JSON.parse(localStorage.getItem('pit.voice')).on, 'and it stops when told to');
+  }
 
   // ---- 74d. 3D models, and the three games that came with them ----
   {

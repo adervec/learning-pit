@@ -201,6 +201,13 @@ needs six cards, *Duel* needs two learners, *Sort* needs a second module to conf
 *Order it* needs sequence answers and *Say it* needs a module with a language.
 Sessions are sampled from the cards each exercise can actually use.
 
+**Voice control** (🎤 in the top bar, or `v`) runs the whole app by voice: say the name of anything on
+screen, or its number, and answer the same way. Before the recogniser hears anything the sound goes through
+echo cancelling, noise suppression and a gate that learns how loud the room is and opens only for a voice
+clearly above it. Chrome on Android and Safari do not let a page clean the sound, so there you say
+"computer" first. Where the browser can recognise speech on the device it does; otherwise it asks before
+sending sound to the browser's maker. Choosing a file and signing in to Google still need a tap.
+
 *Hands free* and the 🎤 button in the typed games use the browser's speech recognition, so they
 appear only where it exists (Chrome). Chrome sends that audio to Google's speech service — the
 mic button and starting *Hands free* are the consent points, and both games have manual

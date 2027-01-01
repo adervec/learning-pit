@@ -1137,4 +1137,64 @@ assert.equal(listItems({ front: 'Repeat', back: 'a; b; a' }), null, 'repeated it
   }
 }
 
+// ---- voice ----
+{
+  const { afterName, hearCommand, hearNumber, pickSaid, plain, voiceGate } = await import('./core.js');
+  const C = { next: 'next / carry on', back: 'go back', open: 'open {words} / go to {words}' };
+  assert.deepEqual(hearCommand('Next.', C), { cmd: 'next' });
+  assert.deepEqual(hearCommand('Carry on', C), { cmd: 'next' });
+  assert.deepEqual(hearCommand('Open World Capitals.', C), { cmd: 'open', words: 'World Capitals' });
+  assert.equal(hearCommand('the next time I see your face', C), null);          // a lyric is not an order
+  assert.deepEqual(hearCommand('打开世界地图', { open: '打开{words}' }), { cmd: 'open', words: '世界地图' });
+  assert.deepEqual(hearCommand('Plus.Codes aufmachen', { open: '{words} aufmachen' }), { cmd: 'open', words: 'Plus.Codes' });
+  assert.deepEqual(afterName('oh baby baby, Computer, next', 'computer'), { led: true, rest: 'next' });
+  assert.deepEqual(afterName('computer science', 'computer'), { led: true, rest: 'science' });
+  assert.equal(afterName('supercomputers', 'computer').led, false);
+  assert.deepEqual(afterName('电脑，下一个', '电脑'), { led: true, rest: '下一个' });
+  assert.deepEqual(afterName('電腦下一个', '電腦'), { led: true, rest: '下一个' });
+  const N = 'zero / one / two / three / four';
+  assert.equal(hearNumber('four', N), 4); assert.equal(hearNumber('For', N), 4); assert.equal(hearNumber('12', N), 12);
+  assert.equal(hearNumber('1 2', N), 12); assert.equal(hearNumber('٣', N), 3); assert.equal(hearNumber('fourteen', N), null);
+  assert.equal(hearNumber('for', 'null / eins / zwei'), null);
+  const L = ['World Capitals', 'World History Timeline', 'The Sun', 'São Tomé', 'Check'];
+  assert.deepEqual(pickSaid('world capitals', L), [0]);
+  assert.deepEqual(pickSaid('capitals', L), [0]);
+  assert.deepEqual(pickSaid('world', L), [0, 1]);                               // "which one?"
+  assert.deepEqual(pickSaid('sao tome', L), [3]);
+  assert.deepEqual(pickSaid('the', L), []);
+  assert.deepEqual(pickSaid('here comes the sun', L), []);
+  assert.equal(plain("It's  ÉTÉ!"), 'its ete');
+
+  // Every language has its own commands: each way of saying one must be heard as that one and no other.
+  const { readFileSync, readdirSync } = await import('node:fs');
+  const src = readFileSync(new URL('./app.js', import.meta.url), 'utf8');
+  const english = Object.fromEntries([...src.match(/const COMMANDS = \(\) => \(\{([\s\S]*?)\n\}\);/)[1]
+    .matchAll(/(\w+): t\((['"])(.*?)\2\)/g)].map(m => [m[1], m[3]]));
+  assert.equal(Object.keys(english).length, 33);
+  for (const f of ['en.json', ...readdirSync(new URL('./locales/', import.meta.url)).filter(x => /^[a-z]{2}\.json$/.test(x) && x !== 'en.json')]) {
+    const dict = f === 'en.json' ? {} : JSON.parse(readFileSync(new URL('./locales/' + f, import.meta.url), 'utf8'));
+    const mine = Object.fromEntries(Object.entries(english).map(([k, v]) => [k, dict[v] || v]));
+    for (const [k, v] of Object.entries(mine)) for (const way of v.split('/')) {
+      assert.equal(hearCommand(way.replace('{words}', 'Topology').trim(), mine)?.cmd, k, `${f}: “${way.trim()}” is ${k}`);
+    }
+  }
+
+  // The gate, on made-up loudness. 20 ms a step.
+  const run = (step, secs, db) => { let on = 0, n = secs * 50; for (let i = 0; i < n; i++) on += step(db(i), 20).open; return on / n; };
+  const wobble = (mid, by) => i => mid + by * Math.sin(i * 1.7) * Math.sin(i * 0.31);
+  const talk = i => i % 40 < 28 ? -25 + 4 * Math.sin(i) : -42;                   // words, with gaps between them
+  let g = voiceGate();
+  assert.equal(run(g, 20, wobble(-42, 5)), 0, 'steady music never opens it');
+  assert.ok(run(g, 3, talk) > 0.9, 'a voice over the music does');
+  run(g, 1, wobble(-42, 5));
+  assert.equal(run(g, 10, wobble(-42, 5)), 0, 'and it shuts again after');
+  assert.ok(run(g, 40, talk) > 0.97, 'a long answer is not mistaken for background');
+  run(g, 1, wobble(-42, 5));
+  run(g, 10, wobble(-22, 3));                                                    // somebody turns it up
+  assert.ok(run(g, 10, wobble(-22, 3)) < 0.01, 'louder music is learnt as the new background');
+  g = voiceGate();
+  assert.equal(run(g, 5, wobble(-75, 4)), 0, 'a quiet room stays shut');
+  assert.ok(run(g, 2, i => talk(i) - 20) > 0.5, 'and a soft voice opens it');
+}
+
 console.log('core.js ok');
