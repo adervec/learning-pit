@@ -29,6 +29,18 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png"
  },
+ "african-elephant.webp": {
+  "title": "Majestic African elephant wild",
+  "author": "Unknown",
+  "licence": "CC0",
+  "source": "https://www.rawpixel.com/image/6043116/photo-image-public-domain-nature-free"
+ },
+ "african-wild-dog.webp": {
+  "title": "African wild dog (22640057727).jpg",
+  "author": "Mathias Appel",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:African_wild_dog_(22640057727).jpg"
+ },
  "akbar.webp": {
   "title": "Govardhan. Akbar With Lion and Calf ca. 1630, Metmuseum (cropped).jpg",
   "author": "Govardhan / Mir Ali Heravi",
@@ -107,6 +119,18 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Kazimir_Malevich,_1915,_Black_Suprematic_Square,_oil_on_linen_canvas,_79.5_x_79.5_cm,_Tretyakov_Gallery,_Moscow.jpg"
  },
+ "bottlenose-dolphin.webp": {
+  "title": "Tursiops truncatus 01.jpg",
+  "author": "NASA",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg"
+ },
+ "brown-bear.webp": {
+  "title": "Bear unsplash.jpg",
+  "author": "Jessica Weiller",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bear_unsplash.jpg"
+ },
  "cafe-terrace-at-night.webp": {
   "title": "Van Gogh - Terrace of a Café at Night (Place du Forum) 1888.jpg",
   "author": "Vincent van Gogh",
@@ -119,6 +143,12 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg"
  },
+ "channel-billed-toucan.webp": {
+  "title": "Channel-billed Toucan (30488649591).jpg",
+  "author": "Mathias Appel",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Channel-billed_Toucan_(30488649591).jpg"
+ },
  "charles-darwin.webp": {
   "title": "Charles Darwin seated crop.jpg",
   "author": "Charles_Darwin_seated.jpg: Henry Maull (1829–1914) and John Fox (1832–1907) (Maull & Fox) ",
@@ -130,6 +160,30 @@
   "author": "Jeremiah Gurney",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg"
+ },
+ "cheetah.webp": {
+  "title": "Cheetah (21594483626).jpg",
+  "author": "Mathias Appel",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cheetah_(21594483626).jpg"
+ },
+ "chichen-itza.webp": {
+  "title": "Chichén Itzá - Castillo y alrededores 23.jpg",
+  "author": "Álvaro de la Paz Franco",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chich%C3%A9n_Itz%C3%A1_-_Castillo_y_alrededores_23.jpg"
+ },
+ "clownfish.webp": {
+  "title": "Swimming clownfish close up",
+  "author": "Unknown",
+  "licence": "CC0",
+  "source": "https://www.rawpixel.com/image/6041471/photo-image-public-domain-ocean-tropical"
+ },
+ "colosseum.webp": {
+  "title": "001Rome 1.jpg",
+  "author": "Orgio89",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:001Rome_1.jpg"
  },
  "crab-nebula.webp": {
   "title": "Crab Nebula.jpg",
@@ -185,11 +239,23 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Emmy_Noether_(3x4_cropped).jpg"
  },
+ "emu.webp": {
+  "title": "Emu (25645652734).jpg",
+  "author": "Mathias Appel",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Emu_(25645652734).jpg"
+ },
  "enceladus.webp": {
   "title": "PIA17202 - Approaching Enceladus.jpg",
   "author": "National Aeronautics and Space Administration (NASA) / Jet Propulsion Laboratory (JPL)",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:PIA17202_-_Approaching_Enceladus.jpg"
+ },
+ "flamingo.webp": {
+  "title": "Flamingo Bird",
+  "author": "Travel Photographer",
+  "licence": "CC0",
+  "source": "https://stocksnap.io/photo/flamingo-bird-0QSKDVRG8S"
  },
  "florence-nightingale.webp": {
   "title": "Florence Nightingale (H Hering NPG x82368).jpg",
@@ -227,17 +293,35 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"
  },
+ "giant-panda.webp": {
+  "title": "A Panda eating.jpg",
+  "author": "PhotoStockEditor",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:A_Panda_eating.jpg"
+ },
  "giants-causeway.webp": {
   "title": "The Giant's Causeway landscape.jpg",
   "author": "Yujin",
   "licence": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:The_Giant%27s_Causeway_landscape.jpg"
  },
+ "giraffe.webp": {
+  "title": "Giraffa giraffa giraffa 340652681.jpg",
+  "author": "Erwin Sieben",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Giraffa_giraffa_giraffa_340652681.jpg"
+ },
  "girl-with-a-pearl-earring.webp": {
   "title": "1665 Girl with a Pearl Earring.jpg",
   "author": "Johannes Vermeer",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg"
+ },
+ "gorilla.webp": {
+  "title": "Gorilla",
+  "author": "JOHN K THORNE",
+  "licence": "CC0",
+  "source": "https://www.flickr.com/photos/89918055@N05/53944484705"
  },
  "grand-canyon.webp": {
   "title": "Rain over Grand Canyon.jpg",
@@ -365,6 +449,12 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png"
  },
+ "kangaroo.webp": {
+  "title": "Big kiss - red kangaroo",
+  "author": "CazzJj",
+  "licence": "CC0",
+  "source": "https://www.flickr.com/photos/64249609@N08/51335127996"
+ },
  "karl-marx.webp": {
   "title": "Karl Marx by John Jabez Edwin Mayall 1875 - Restored.png",
   "author": "John Jabez Edwin Mayall",
@@ -376,6 +466,12 @@
   "author": "Rebeccananonof",
   "licence": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_mountain_from_a_far.jpg"
+ },
+ "koala.webp": {
+  "title": "Koala 2026.jpg",
+  "author": "MapStaringEnthusiast",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Koala_2026.jpg"
  },
  "lady-with-an-ermine.webp": {
   "title": "Lady with an Ermine - Leonardo da Vinci (adjusted levels).jpg",
@@ -401,6 +497,12 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg"
  },
+ "lion.webp": {
+  "title": "African Lion (18576284415).jpg",
+  "author": "Mathias Appel",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:African_Lion_(18576284415).jpg"
+ },
  "louis-pasteur.webp": {
   "title": "Louis Pasteur, foto av Paul Nadar, Crisco edit.jpg",
   "author": "Paul Nadar",
@@ -418,6 +520,12 @@
   "author": "Pierre-Auguste Renoir",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg"
+ },
+ "lynx.webp": {
+  "title": "Lynx (16132000168).jpg",
+  "author": "Mathias Appel",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lynx_(16132000168).jpg"
  },
  "machu-picchu.webp": {
   "title": "Machu Picchu clouds.jpg",
@@ -454,6 +562,12 @@
   "author": "NASA Goddard Space Flight Center, LRO",
   "licence": "Public domain",
   "source": "https://svs.gsfc.nasa.gov/4720"
+ },
+ "marabou-stork.webp": {
+  "title": "Stork (25526593044).jpg",
+  "author": "Mathias Appel",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Stork_(25526593044).jpg"
  },
  "marie-curie.webp": {
   "title": "Marie Curie c. 1920s.jpg",
@@ -545,6 +659,12 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg"
  },
+ "nile-at-night.webp": {
+  "title": "Earth Observations taken by Expedition 30 crewmember",
+  "author": "NASA",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/iss030e112823"
+ },
  "orion-nebula.webp": {
   "title": "Orion Nebula - Hubble 2006 mosaic 18000.jpg",
   "author": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telesc",
@@ -557,11 +677,29 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated_(cropped).jpg"
  },
+ "ostrich.webp": {
+  "title": "Ostrich standing in park.jpg",
+  "author": "Anonymous0006",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ostrich_standing_in_park.jpg"
+ },
  "paris-street-rainy-day.webp": {
   "title": "Gustave Caillebotte - Paris Street; Rainy Day - Google Art Project.jpg",
   "author": "Gustave Caillebotte",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Paris_Street;_Rainy_Day_-_Google_Art_Project.jpg"
+ },
+ "parthenon.webp": {
+  "title": "Colonnade Parthenon Acropolis, Athens, Greece.jpg",
+  "author": "Jebulon",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Colonnade_Parthenon_Acropolis,_Athens,_Greece.jpg"
+ },
+ "peacock.webp": {
+  "title": "Peacock (26409923420).jpg",
+  "author": "Mathias Appel",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Peacock_(26409923420).jpg"
  },
  "petra.webp": {
   "title": "PetraAymx.JPG",
@@ -587,6 +725,12 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.png"
  },
+ "polar-bear.webp": {
+  "title": "Polar bear watches USCGC Healy 230922-D-GO191-1052.jpg",
+  "author": "Carter Acton",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Polar_bear_watches_USCGC_Healy_230922-D-GO191-1052.jpg"
+ },
  "pompeii.webp": {
   "title": "Pompeii Ruins Forum (City Business Center) & Mt. Vesuvius (48440863097).jpg",
   "author": "Gary Todd from Xinzheng, China",
@@ -605,11 +749,23 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg"
  },
+ "pyramids-of-giza.webp": {
+  "title": "BRIGHT STAR 25 Military Freefall Over The Great Pyramids of Giza (9297660).jpg",
+  "author": "Staff Sgt. Christopher Stolze",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:BRIGHT_STAR_25_Military_Freefall_Over_The_Great_Pyramids_of_Giza_(9297660).jpg"
+ },
  "queen-victoria.webp": {
   "title": "Queen Victoria by Bassano.jpg",
   "author": "Alexander Bassano",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_by_Bassano.jpg"
+ },
+ "raccoon.webp": {
+  "title": "Raccoon on Log.jpg",
+  "author": "Alexas_Fotos",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Raccoon_on_Log.jpg"
  },
  "rain-steam-and-speed-the-great-western-railway.webp": {
   "title": "Rain Steam and Speed the Great Western Railway.jpg",
@@ -617,11 +773,47 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Rain_Steam_and_Speed_the_Great_Western_Railway.jpg"
  },
+ "red-panda.webp": {
+  "title": "Red Panda (15073772103).jpg",
+  "author": "Mathias Appel",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Red_Panda_(15073772103).jpg"
+ },
+ "red-ruffed-lemur.webp": {
+  "title": "Red Ruffed Lemur (15931518693).jpg",
+  "author": "Mathias Appel",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Red_Ruffed_Lemur_(15931518693).jpg"
+ },
+ "red-squirrel.webp": {
+  "title": "Red squirrel (52870194200).jpg",
+  "author": "U.S. Fish and Wildlife Service - Midwest Region",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Red_squirrel_(52870194200).jpg"
+ },
  "rembrandt.webp": {
   "title": "Rembrandt van Rijn - Self-Portrait - Google Art Project.jpg",
   "author": "Rembrandt",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg"
+ },
+ "rhinoceros.webp": {
+  "title": "Rhinoceros Animal",
+  "author": "Joel Herzog",
+  "licence": "CC0",
+  "source": "https://stocksnap.io/photo/rhinoceros-animal-0EUJZX7RIR"
+ },
+ "richat-structure.webp": {
+  "title": "The Richat Structure also known as the \"Eye of the Sahara\"",
+  "author": "NASA",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/iss075e0274930"
+ },
+ "ring-tailed-lemur.webp": {
+  "title": "Ring Tailed Lemur (17016514378).jpg",
+  "author": "Mathias Appel",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ring_Tailed_Lemur_(17016514378).jpg"
  },
  "rosa-luxemburg.webp": {
   "title": "Rosa Luxemburg (cropped).jpg",
@@ -670,6 +862,12 @@
   "author": "NASA; edited by jjron (tilt corrected)",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:STS120LaunchHiRes-edit1.jpg"
+ },
+ "spotted-hyena.webp": {
+  "title": "Spotted Hyena (19897001696).jpg",
+  "author": "Mathias Appel",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Spotted_Hyena_(19897001696).jpg"
  },
  "statue-of-liberty.webp": {
   "title": "Front view of Statue of Liberty (cropped).jpg",
@@ -875,6 +1073,12 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg"
  },
+ "tiger.webp": {
+  "title": "Radio collared Tiger satpura NP.jpg",
+  "author": "Davidvraju",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Radio_collared_Tiger_satpura_NP.jpg"
+ },
  "toussaint-louverture.webp": {
   "title": "Toussaint Louverture - Girardin.jpg",
   "author": "Alexandre-François-Louis, comte de Girardin",
@@ -910,6 +1114,12 @@
   "author": "National Aeronautics and Space Administration (NASA)",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_model.png"
+ },
+ "vulture.webp": {
+  "title": "Vulture (26077694524).jpg",
+  "author": "Mathias Appel",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vulture_(26077694524).jpg"
  },
  "wanderer-above-the-sea-of-fog.webp": {
   "title": "Caspar David Friedrich - Wanderer above the Sea of Fog.jpeg",
@@ -947,6 +1157,12 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor,_edited.jpg"
  },
+ "wolf.webp": {
+  "title": "Hudson Bay Wolf (25352262967).jpg",
+  "author": "Mathias Appel",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hudson_Bay_Wolf_(25352262967).jpg"
+ },
  "wolfgang-amadeus-mozart.webp": {
   "title": "The Mozart Family - Wolfgang Amadeus Mozart headshot.jpg",
   "author": "Johann Nepomuk della Croce",
@@ -964,5 +1180,11 @@
   "author": "YellowstoneNPS",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:People_explore_the_boardwalks_at_Grand_Prismatic_Spring_(54642491836).jpg"
+ },
+ "zebra.webp": {
+  "title": "Zebra Animal",
+  "author": "Dave Meier",
+  "licence": "CC0",
+  "source": "https://stocksnap.io/photo/zebra-animal-95D241D39F"
  }
 }

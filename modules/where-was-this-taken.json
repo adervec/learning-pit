@@ -306,6 +306,72 @@
         28.98
       ],
       "source": "https://commons.wikimedia.org/wiki/File:The_Hagia_Sophia_Grand_Mosque,_Istanbul,_T%C3%BCrkiye_(53807697806).jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Colosseum, Italy",
+      "note": "Rome. Opened in AD 80, with room for some 50,000 people.",
+      "image": "pics/colosseum.webp",
+      "at": [
+        41.89,
+        12.49
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:001Rome_1.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Parthenon, Greece",
+      "note": "On the Acropolis of Athens. A temple to Athena from the 5th century BC.",
+      "image": "pics/parthenon.webp",
+      "at": [
+        37.97,
+        23.73
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Colonnade_Parthenon_Acropolis,_Athens,_Greece.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Pyramids of Giza, Egypt",
+      "note": "On the edge of Cairo. The parachutist is taking part in a 2025 military exercise.",
+      "image": "pics/pyramids-of-giza.webp",
+      "at": [
+        29.98,
+        31.13
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:BRIGHT_STAR_25_Military_Freefall_Over_The_Great_Pyramids_of_Giza_(9297660).jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Chichén Itzá, Mexico",
+      "note": "Yucatán. A Maya pyramid with 365 steps, by the usual count.",
+      "image": "pics/chichen-itza.webp",
+      "at": [
+        20.68,
+        -88.57
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Chich%C3%A9n_Itz%C3%A1_-_Castillo_y_alrededores_23.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Richat Structure, Mauritania",
+      "note": "The Eye of the Sahara, about 40 km across, seen from space. Worn-down layers of rock, not a crater.",
+      "image": "pics/richat-structure.webp",
+      "at": [
+        21.12,
+        -11.4
+      ],
+      "source": "https://images.nasa.gov/details/iss075e0274930"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "The Nile at night, Egypt",
+      "note": "City lights follow the river to the sea, seen from the International Space Station.",
+      "image": "pics/nile-at-night.webp",
+      "at": [
+        29.5,
+        31.1
+      ],
+      "source": "https://images.nasa.gov/details/iss030e112823"
     }
   ]
 }

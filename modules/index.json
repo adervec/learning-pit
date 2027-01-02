@@ -196,6 +196,7 @@
     "data-and-charts.json",
     "numerical-methods.json",
     "mathematical-statistics.json",
-    "stochastic-processes.json"
+    "stochastic-processes.json",
+    "name-that-animal.json"
   ]
 }

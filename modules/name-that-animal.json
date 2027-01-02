@@ -1,0 +1,263 @@
+{
+  "id": "name-that-animal",
+  "title": "Name That Animal",
+  "description": "A photograph of an animal. Which one is it?",
+  "icon": "🦁",
+  "level": "primary",
+  "tags": [
+    "kids",
+    "animals",
+    "nature",
+    "pictures"
+  ],
+  "cards": [
+    {
+      "front": "Which animal is this?",
+      "back": "lion",
+      "hint": "Lives in family groups called prides.",
+      "note": "Only the males grow a mane.",
+      "image": "pics/lion.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:African_Lion_(18576284415).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "tiger",
+      "hint": "The largest of the big cats.",
+      "note": "Every tiger has its own pattern of stripes. This wild one wears a tracking collar.",
+      "image": "pics/tiger.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Radio_collared_Tiger_satpura_NP.jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "cheetah",
+      "hint": "Look for the black lines running down from its eyes.",
+      "note": "The fastest animal on land.",
+      "image": "pics/cheetah.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cheetah_(21594483626).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "lynx",
+      "hint": "A wild cat with tufts on its ears.",
+      "note": "It has a very short tail with a black tip.",
+      "image": "pics/lynx.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lynx_(16132000168).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "African elephant",
+      "hint": "The largest animal on land.",
+      "note": "Its trunk is a nose and an upper lip in one.",
+      "image": "pics/african-elephant.webp",
+      "source": "https://www.rawpixel.com/image/6043116/photo-image-public-domain-nature-free"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "rhinoceros",
+      "hint": "Its horn is made of the same stuff as your fingernails.",
+      "note": "Oxpecker birds often ride on its back and pick off ticks.",
+      "image": "pics/rhinoceros.webp",
+      "source": "https://stocksnap.io/photo/rhinoceros-animal-0EUJZX7RIR"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "giraffe",
+      "hint": "The tallest animal in the world.",
+      "note": "Its long neck has only seven bones, the same number as yours.",
+      "image": "pics/giraffe.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Giraffa_giraffa_giraffa_340652681.jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "zebra",
+      "hint": "A wild relative of the horse.",
+      "note": "No two have the same stripes.",
+      "image": "pics/zebra.webp",
+      "source": "https://stocksnap.io/photo/zebra-animal-95D241D39F"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "gorilla",
+      "hint": "The largest of the apes.",
+      "note": "It eats mostly leaves, stems and fruit.",
+      "image": "pics/gorilla.webp",
+      "source": "https://www.flickr.com/photos/89918055@N05/53944484705"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "African wild dog",
+      "hint": "Big round ears and a patchy coat.",
+      "note": "It hunts in packs, and every coat has a different pattern.",
+      "image": "pics/african-wild-dog.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:African_wild_dog_(22640057727).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "spotted hyena",
+      "hint": "Famous for a call that sounds like laughing.",
+      "note": "In its clans the females are in charge.",
+      "image": "pics/spotted-hyena.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Spotted_Hyena_(19897001696).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "wolf",
+      "hint": "The ancestor of every dog.",
+      "note": "This white one is a Hudson Bay wolf, from northern Canada.",
+      "image": "pics/wolf.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hudson_Bay_Wolf_(25352262967).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "brown bear",
+      "hint": "Look for the hump of muscle on its shoulders.",
+      "note": "In cold places it sleeps through much of the winter.",
+      "image": "pics/brown-bear.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bear_unsplash.jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "polar bear",
+      "hint": "Hunts seals from the sea ice.",
+      "note": "Under its pale fur the skin is black.",
+      "image": "pics/polar-bear.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Polar_bear_watches_USCGC_Healy_230922-D-GO191-1052.jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "giant panda",
+      "hint": "Black and white, and hungry for bamboo.",
+      "note": "It can spend 12 hours a day eating.",
+      "image": "pics/giant-panda.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Panda_eating.jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "red panda",
+      "hint": "A climber with a long ringed tail that likes bamboo.",
+      "note": "In spite of its name it is not a bear.",
+      "image": "pics/red-panda.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_Panda_(15073772103).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "raccoon",
+      "hint": "Wears a black mask.",
+      "note": "It feels for food with its clever front paws.",
+      "image": "pics/raccoon.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Raccoon_on_Log.jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "red squirrel",
+      "hint": "Stores cones and nuts for the winter.",
+      "note": "This one is the American kind. Europe has a different species, with long ear tufts in winter.",
+      "image": "pics/red-squirrel.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_squirrel_(52870194200).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "koala",
+      "hint": "Sleeps up to 20 hours a day in a gum tree.",
+      "note": "It carries its young in a pouch, so it is not a bear.",
+      "image": "pics/koala.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Koala_2026.jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "kangaroo",
+      "hint": "Gets about by hopping.",
+      "note": "This is a red kangaroo, the largest animal with a pouch.",
+      "image": "pics/kangaroo.webp",
+      "source": "https://www.flickr.com/photos/64249609@N08/51335127996"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "ring-tailed lemur",
+      "hint": "Lives wild only on Madagascar.",
+      "note": "It holds its striped tail up like a flag so the group stays together.",
+      "image": "pics/ring-tailed-lemur.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ring_Tailed_Lemur_(17016514378).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "red ruffed lemur",
+      "hint": "A rusty-red climber from the forests of Madagascar.",
+      "note": "It lives in one small corner of the island and is critically endangered.",
+      "image": "pics/red-ruffed-lemur.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_Ruffed_Lemur_(15931518693).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "bottlenose dolphin",
+      "hint": "Breathes air, though it lives in the sea.",
+      "note": "It finds fish by sending out clicks and listening for the echo.",
+      "image": "pics/bottlenose-dolphin.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "ostrich",
+      "hint": "The largest bird in the world.",
+      "note": "It cannot fly, but it can run at about 70 km/h.",
+      "image": "pics/ostrich.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ostrich_standing_in_park.jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "emu",
+      "hint": "A tall Australian bird that cannot fly.",
+      "note": "The father sits on the eggs, which are dark green.",
+      "image": "pics/emu.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Emu_(25645652734).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "peacock",
+      "hint": "Opens a fan of feathers to impress a mate.",
+      "note": "The female, the peahen, is mostly brown.",
+      "image": "pics/peacock.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Peacock_(26409923420).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "flamingo",
+      "hint": "Eats with its head upside down.",
+      "note": "Its pink colour comes from its food.",
+      "image": "pics/flamingo.webp",
+      "source": "https://stocksnap.io/photo/flamingo-bird-0QSKDVRG8S"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "channel-billed toucan",
+      "hint": "A rainforest bird from South America with a huge beak.",
+      "note": "The beak is light, because it is mostly hollow.",
+      "image": "pics/channel-billed-toucan.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Channel-billed_Toucan_(30488649591).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "marabou stork",
+      "hint": "A tall African bird with a bare head.",
+      "note": "It eats scraps and dead animals, often next to vultures.",
+      "image": "pics/marabou-stork.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Stork_(25526593044).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "vulture",
+      "hint": "Cleans up by eating dead animals.",
+      "note": "This is a griffon vulture, which soars for hours on warm rising air.",
+      "image": "pics/vulture.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Vulture_(26077694524).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "clownfish",
+      "hint": "Lives among the stinging arms of a sea anemone.",
+      "note": "A layer of slime protects it from the stings.",
+      "image": "pics/clownfish.webp",
+      "source": "https://www.rawpixel.com/image/6041471/photo-image-public-domain-ocean-tropical"
+    }
+  ]
+}
