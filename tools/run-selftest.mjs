@@ -7,8 +7,10 @@ const require = createRequire(new URL('../../CoworkSyncHub/', import.meta.url));
 const { chromium } = require('playwright-core');
 
 const base = process.argv[2] || 'http://127.0.0.1:8002';
-const browser = await chromium.launch({ channel: 'chrome' });
+// Tests make no sound (house standard): Chrome muted, and speech at volume 0 (Windows speech ignores the mute).
+const browser = await chromium.launch({ channel: 'chrome', args: ['--mute-audio'] });
 const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+await page.addInitScript(() => { const s = globalThis.speechSynthesis; if (!s) return; const say = s.speak.bind(s); s.speak = (u) => { try { u.volume = 0; } catch {} return say(u); }; });
 page.on('pageerror', e => console.log('page error:', e.message));
 await page.goto(`${base}/selftest.html?v=${Date.now()}`);
 await page.waitForFunction(() => !/running/.test(document.getElementById('summary')?.textContent || 'running'),
