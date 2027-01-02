@@ -372,6 +372,83 @@
         31.1
       ],
       "source": "https://images.nasa.gov/details/iss030e112823"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Venice, Italy",
+      "note": "The Grand Canal. The city stands on more than a hundred small islands.",
+      "image": "pics/venice.webp",
+      "at": [
+        45.44,
+        12.33
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Lost_in_Venice_(Unsplash).jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Big Ben, England",
+      "note": "London. Big Ben is really the name of the great bell inside the tower.",
+      "image": "pics/big-ben.webp",
+      "at": [
+        51.5,
+        -0.12
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Two_black_cabs_with_Big_Ben_in_the_background.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Golden Gate Bridge, United States",
+      "note": "San Francisco. Opened in 1937, then the longest suspension bridge in the world.",
+      "image": "pics/golden-gate-bridge.webp",
+      "at": [
+        37.82,
+        -122.48
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_in_2012_as_seen_from_Battery_Spencer.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Matterhorn, Switzerland and Italy",
+      "note": "On the border between the two countries. 4,478 m high, and first climbed in 1865.",
+      "image": "pics/matterhorn.webp",
+      "at": [
+        45.98,
+        7.66
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Matterhorn_sunset_2016_(Unsplash).jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Neuschwanstein Castle, Germany",
+      "note": "Bavaria. Built from 1869 for King Ludwig II, long after the age of castles.",
+      "image": "pics/neuschwanstein.webp",
+      "at": [
+        47.56,
+        10.75
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_2024-02.jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Sydney Opera House, Australia",
+      "note": "Opened in 1973, after 14 years of building.",
+      "image": "pics/sydney-opera-house.webp",
+      "at": [
+        -33.86,
+        151.22
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:The_Sydney_Opera_House_(9342488636).jpg"
+    },
+    {
+      "front": "Where was this picture taken?",
+      "back": "Sugarloaf Mountain, Brazil",
+      "note": "Rio de Janeiro. A cable car runs to the top, 396 m above the sea.",
+      "image": "pics/sugarloaf-mountain.webp",
+      "at": [
+        -22.95,
+        -43.16
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Sugarloaf_Mountain,_Rio_de_Janeiro,_Brazil.jpg"
     }
   ]
 }

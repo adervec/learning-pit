@@ -12,12 +12,10 @@ const t = window.t || Object.assign((k, p) => fill(k, p),
   { n: (one, other, n, p) => fill(n === 1 ? one : other, { n, ...p }) });
 // A moment as the reader writes it — their language, their clock (font.js's shared settings).
 const stamp = ms => window.appFont?.fmt?.dateTime ? window.appFont.fmt.dateTime(ms)
-  : new Date(ms).toLocaleString(window.appFont?.locale?.() || undefined);
-// A short weekday and a short date in the reader's language (Intl, through font.js when present).
+  : `${dayStr(+ms)} ${new Date(ms).toTimeString().slice(0, 5)}`;
+// A short weekday in the reader's language (through font.js; English without it, like the rest).
 const weekday = ms => window.appFont?.fmt?.custom ? window.appFont.fmt.custom(ms, { weekday: 'short' })
-  : new Date(ms).toLocaleDateString(undefined, { weekday: 'short' });
-const shortDate = ms => window.appFont?.fmt?.custom ? window.appFont.fmt.custom(ms, { month: 'short', day: 'numeric' })
-  : new Date(ms).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+  : new Date(ms).toString().slice(0, 3);
 // A stored day ('YYYY-MM-DD', the learner's local day) as the reader writes dates.
 const dayLabel = d => window.appFont?.fmt?.date ? window.appFont.fmt.date(d + 'T00:00:00') : d;
 // The dictionary arrives after the first screen is drawn; draw it again in the reader's language.
@@ -1909,7 +1907,7 @@ function yearLine() {
   if (y.active < 30) return '';
   const busiest = y.busiest ? new Date(y.busiest.month + '-15T12:00:00') : null;
   const month = busiest ? (window.appFont?.fmt?.custom ? window.appFont.fmt.custom(busiest, { month: 'long' })
-    : busiest.toLocaleDateString(undefined, { month: 'long' })) : '';
+    : y.busiest.month) : '';
   return `<p class="lede">${t('Last twelve months: {reviews} reviews on {days} days, {pct} right',
     { reviews: `<b>${y.reviews}</b>`, days: y.active, pct: `<b>${y.pct}%</b>` })}${
     month ? ', ' + t('busiest in {month}', { month: esc(month) }) : ''}.</p>`;
@@ -2002,7 +2000,7 @@ function progressView() {
       <b>${n || ''}</b></span>`).join('')}</div>
     ${monthTotal ? `<p class="lede small-note">${t.n('Next 30 days: {n} review', 'Next 30 days: {n} reviews', monthTotal)},
       ${heaviest === 0 ? t('heaviest today ({n}).', { n: month[heaviest] })
-        : t('heaviest on {date} ({n}).', { date: esc(shortDate(now + heaviest * 86400000)), n: month[heaviest] })}</p>` : ''}
+        : t('heaviest on {date} ({n}).', { date: esc(dayLabel(dayStr(now + heaviest * 86400000))), n: month[heaviest] })}</p>` : ''}
     <h2>${t('Mastery')}</h2>
     ${mastery.length ? mastery.map(({ m, c }) => `<div class="bar-row">
       <span>${esc(m.title)}<small>${c.learned}/${c.total}</small></span>
@@ -2196,7 +2194,7 @@ function reviewFile() {
 }
 function reviewChannel() {
   const log = () => P().stats.sessions || [];
-  const name = id => { const s = log().find(x => String(x.t) === id); return s ? `${s.m}, ${new Date(s.t).toLocaleString()}` : id; };
+  const name = id => { const s = log().find(x => String(x.t) === id); return s ? `${s.m}, ${stamp(s.t)}` : id; };
   return {
     label: 'Sitting reviews',
     schedule: 'daily',
@@ -4296,7 +4294,7 @@ const ACT = {
         <p class="cert-what">${doneHow(m.id) === 'exam' ? t('has passed the exam in')
           : t('has learned every one of the {n} cards in', { n: `<b>${m.cards.length}</b>` })}</p>
         <p class="cert-module">${esc(m.title)}</p>
-        <p class="cert-meta">${new Date().toLocaleDateString()} · ${esc(r.name)} of the Learning Pit</p>
+        <p class="cert-meta">${dayLabel(dayStr())} · ${esc(r.name)} of the Learning Pit</p>
       </div>
       <div class="row">
         <button class="btn" data-act="certprint">${t('Print it')}</button>

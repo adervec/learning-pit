@@ -107,11 +107,23 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Renoir,_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette,_1876.jpg"
  },
+ "bald-eagle.webp": {
+  "title": "USFWS bald eagle (23770875811).jpg",
+  "author": "USFWS - Pacific Region",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:USFWS_bald_eagle_(23770875811).jpg"
+ },
  "benjamin-franklin.webp": {
   "title": "Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg",
   "author": "Joseph-Siffred Duplessis",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg"
+ },
+ "big-ben.webp": {
+  "title": "Two black cabs with Big Ben in the background.jpg",
+  "author": "Pedro Lastra",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Two_black_cabs_with_Big_Ben_in_the_background.jpg"
  },
  "black-square.webp": {
   "title": "Kazimir Malevich, 1915, Black Suprematic Square, oil on linen canvas, 79.5 x 79.5 cm, Tretyakov Gallery, Moscow.jpg",
@@ -142,6 +154,12 @@
   "author": "After Alexander Roslin",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg"
+ },
+ "chameleon.webp": {
+  "title": "Lizard in the Wild (Unsplash).jpg",
+  "author": "Viktor Kern viktorkern",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lizard_in_the_Wild_(Unsplash).jpg"
  },
  "channel-billed-toucan.webp": {
   "title": "Channel-billed Toucan (30488649591).jpg",
@@ -317,6 +335,12 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg"
  },
+ "golden-gate-bridge.webp": {
+  "title": "Golden Gate Bridge in 2012 as seen from Battery Spencer.jpg",
+  "author": "Choinowski",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_in_2012_as_seen_from_Battery_Spencer.jpg"
+ },
  "gorilla.webp": {
   "title": "Gorilla",
   "author": "JOHN K THORNE",
@@ -394,6 +418,12 @@
   "author": "NASA and the European Space Agency. Edited by Noodle snacks",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field_high_rez_edit1.jpg"
+ },
+ "humpback-whale.webp": {
+  "title": "HIHWNMS - humpback whale breaching (31458927013).jpg",
+  "author": "National Marine Sanctuaries",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:HIHWNMS_-_humpback_whale_breaching_(31458927013).jpg"
  },
  "impression-sunrise.webp": {
   "title": "Monet - Impression, Sunrise.jpg",
@@ -581,6 +611,12 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley_(cropped_2).jpg"
  },
+ "matterhorn.webp": {
+  "title": "Matterhorn sunset 2016 (Unsplash).jpg",
+  "author": "Sam Ferrara samferrara",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Matterhorn_sunset_2016_(Unsplash).jpg"
+ },
  "mercury.webp": {
   "title": "Mercury in true color.jpg",
   "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State University/Carnegie",
@@ -641,6 +677,12 @@
   "licence": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png"
  },
+ "neuschwanstein.webp": {
+  "title": "Neuschwanstein Castle 2024-02.jpg",
+  "author": "Wilfredo Rodríguez (Wilfredor)",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_2024-02.jpg"
+ },
  "niagara.webp": {
   "title": "Canadian Horseshoe Falls with city of Niagara Falls, Ontario in background.jpg",
   "author": "Ujjwal Kumar",
@@ -664,6 +706,12 @@
   "author": "NASA",
   "licence": "Public domain",
   "source": "https://images.nasa.gov/details/iss030e112823"
+ },
+ "octopus.webp": {
+  "title": "Enteroctopus dolfeini.jpg",
+  "author": "NOAA/R. N. Lea [1]",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Enteroctopus_dolfeini.jpg"
  },
  "orion-nebula.webp": {
   "title": "Orion Nebula - Hubble 2006 mosaic 18000.jpg",
@@ -700,6 +748,12 @@
   "author": "Mathias Appel",
   "licence": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:Peacock_(26409923420).jpg"
+ },
+ "penguin.webp": {
+  "title": "Penguin (26152863504).jpg",
+  "author": "Mathias Appel",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Penguin_(26152863504).jpg"
  },
  "petra.webp": {
   "title": "PetraAymx.JPG",
@@ -833,6 +887,12 @@
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png"
  },
+ "sea-turtle.webp": {
+  "title": "Sea turtle swimming (Unsplash).jpg",
+  "author": "Randall Ruiz ruizra",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sea_turtle_swimming_(Unsplash).jpg"
+ },
  "sigmund-freud.webp": {
   "title": "Sigmund Freud, by Max Halberstadt (cropped).jpg",
   "author": "Max Halberstadt",
@@ -881,6 +941,12 @@
   "licence": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:TJDW_Stonehenge_20111107.tif"
  },
+ "sugarloaf-mountain.webp": {
+  "title": "Sugarloaf Mountain, Rio de Janeiro, Brazil.jpg",
+  "author": "Wilfredo Rodríguez (Wilfredor)",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sugarloaf_Mountain,_Rio_de_Janeiro,_Brazil.jpg"
+ },
  "sunflowers.webp": {
   "title": "Vincent Willem van Gogh 127.jpg",
   "author": "Vincent van Gogh",
@@ -892,6 +958,12 @@
   "author": "Unknown",
   "licence": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:SB_Anthony_from_RoRaWW.jpg"
+ },
+ "sydney-opera-house.webp": {
+  "title": "The Sydney Opera House (9342488636).jpg",
+  "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Sydney_Opera_House_(9342488636).jpg"
  },
  "table-mountain.webp": {
   "title": "View of Cape Town from halfway up the Table Mountain 02.jpg",
@@ -1090,6 +1162,12 @@
   "author": "Ardenau4",
   "licence": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png"
+ },
+ "venice.webp": {
+  "title": "Lost in Venice (Unsplash).jpg",
+  "author": "Riccardo Chiarini riccardoch",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lost_in_Venice_(Unsplash).jpg"
  },
  "venus.webp": {
   "title": "Venus Mariner 10 true color.png",

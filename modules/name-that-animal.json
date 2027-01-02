@@ -258,6 +258,54 @@
       "note": "A layer of slime protects it from the stings.",
       "image": "pics/clownfish.webp",
       "source": "https://www.rawpixel.com/image/6041471/photo-image-public-domain-ocean-tropical"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "humpback whale",
+      "hint": "Leaps right out of the sea, and the males sing.",
+      "note": "It weighs about 30 tonnes and eats tiny shrimp-like krill and small fish.",
+      "image": "pics/humpback-whale.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:HIHWNMS_-_humpback_whale_breaching_(31458927013).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "penguin",
+      "hint": "A bird that swims instead of flying.",
+      "note": "This is a Humboldt penguin, from the warm coasts of Peru and Chile.",
+      "image": "pics/penguin.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Penguin_(26152863504).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "bald eagle",
+      "hint": "The national bird of the United States.",
+      "note": "It is not bald: its head is covered in white feathers.",
+      "image": "pics/bald-eagle.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:USFWS_bald_eagle_(23770875811).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "octopus",
+      "hint": "Eight arms and no bones.",
+      "note": "It has three hearts and blue blood.",
+      "image": "pics/octopus.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Enteroctopus_dolfeini.jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "sea turtle",
+      "hint": "Swims with flippers and comes ashore to lay its eggs.",
+      "note": "It cannot pull its head into its shell, as many land turtles can.",
+      "image": "pics/sea-turtle.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sea_turtle_swimming_(Unsplash).jpg"
+    },
+    {
+      "front": "Which animal is this?",
+      "back": "chameleon",
+      "hint": "Its eyes can look in two directions at once.",
+      "note": "It changes colour mostly to signal to others, and catches insects with a long sticky tongue.",
+      "image": "pics/chameleon.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lizard_in_the_Wild_(Unsplash).jpg"
     }
   ]
 }

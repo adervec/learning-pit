@@ -7,7 +7,8 @@
 - [x] (2026-12-26) More game modes: Find it on the map (with photo clues), Memory, Zoom out, Timeline.
 - [x] (2026-12-26) More public domain images: paintings, portraits, space and landmarks in `pics/`.
   - [x] (2027-01-01) 31 animal photographs, and 6 more places.
-  - [ ] Still to add: more landmarks (Wikimedia Commons limits how fast it can be searched), and animals still missing: whale, penguin, eagle, octopus, turtle, chameleon.
+  - [x] (2027-01-02) 6 more animals (whale, penguin, eagle, octopus, sea turtle, chameleon) and 7 more places.
+  - [ ] Still to add: more landmarks (Leaning Tower of Pisa, Uluru, Sagrada Família, Alhambra, Mount Everest), a few at a time: Wikimedia Commons is often too busy to search.
 - [x] (2026-12-26) Much more advanced content: 40 university modules, up to 4th year.
 - [x] (2026-12-26) 3D models: 105 of them in `models.js`, in eight modules.
 - [x] (2027-01-01) Voice control for the whole app, with background noise and music filtered out.
