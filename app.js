@@ -224,13 +224,16 @@ const shipped = f => once.get(f) || once.set(f, fetch('modules/' + f, { cache: '
 async function loadModules() {
   const errors = [];
   let files = [];
-  try {
+  // The deploy also writes every module into one file, so a start asks for one thing, not two hundred.
+  // A plain copy of the folder has no such file: then each is fetched on its own, as before.
+  const all = await shipped('all.json').then(a => Array.isArray(a) ? a : null, () => null);
+  if (!all) try {
     const idx = await shipped('index.json');
     files = Array.isArray(idx) ? idx : idx.modules || [];
   } catch { /* offline or served from file:// — custom modules still work */ }
   // Revalidated like the index: a bundled module that gains cards should not sit stale in a
   // browser cache. The service worker still answers when there is no network.
-  const fetched = await Promise.all(files.map(f =>
+  const fetched = all || await Promise.all(files.map(f =>
     shipped(f).catch(e => { errors.push(`${f}: ${e.message}`); return null; })));
   loadErrors = errors;
   const byId = new Map();

@@ -41,6 +41,8 @@ jobs:
     steps:
       # a fresh checkout, so nothing the test job installed is published
       - uses: actions/checkout@v4
+      # one file with every module, so a start makes one request and not two hundred
+      - run: node tools/bundle-modules.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

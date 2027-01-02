@@ -127,6 +127,9 @@ state  = { active, settings: {clientId, lastSync, lastBackup, nudged}, custom: [
 - **A bundled module**: also a line in `TREE` in `core.js` (`id strand what-it-builds-on…`, under its subject),
   after everything it builds on. `core.test.js` fails on a module that is missing, a loop, a step that goes down
   a level, or too few different answers for an exam.
+- **`modules/all.json`** is written by the deploy (`tools/bundle-modules.mjs`), never committed: the live app reads it
+  in one request and falls back to the separate files, which is what a local server uses. To test that path
+  locally, run the script, then delete the file.
 - **Passed, known, covered**: `profile.done` holds only what the learner did (`exam`, `known`, or `''` for an
   undo, which sync carries as a tombstone). `treeState()` works out the rest: done reaches down to everything a
   module builds on, and to whatever in the subject is two levels lower. Never store "covered".

@@ -4,3 +4,6 @@ desktop.ini
 
 # local launcher for resuming the Claude Code session in this folder
 RESUME CLAUDE*.ps1
+
+# written by the deploy (tools/bundle-modules.mjs)
+modules/all.json
